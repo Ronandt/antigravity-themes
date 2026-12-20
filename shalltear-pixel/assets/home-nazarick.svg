@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="skyGlow" cx="50%" cy="28%" r="58%">
+      <stop offset="0%" stop-color="#4A1128" stop-opacity="0.9"/>
+      <stop offset="32%" stop-color="#280D24" stop-opacity="0.85"/>
+      <stop offset="68%" stop-color="#170C1B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#120B14" stop-opacity="1"/>
+    </radialGradient>
+
+    <radialGradient id="moonCorona" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF4D6D" stop-opacity="0.65"/>
+      <stop offset="38%" stop-color="#D62849" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#7A1332" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#120B14" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="bloodMoon" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#FF8AA1"/>
+      <stop offset="35%" stop-color="#E62E52"/>
+      <stop offset="72%" stop-color="#9E1634"/>
+      <stop offset="100%" stop-color="#4A0B1C"/>
+    </radialGradient>
+
+    <linearGradient id="goldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5D487" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#E0B354" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FF5C7C" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <linearGradient id="violetRay" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#D62849" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#7B2CBF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#120B14" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="archFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A1432" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#1A0D20" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#120B14" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="bottomFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#120B14" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#120B14" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#120B14" stop-opacity="1"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes pulseCorona {
+      0%, 100% { opacity: 0.78; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.04); }
+    }
+    @keyframes petalFloatA {
+      0% { transform: translate(0px, -40px) rotate(0deg); opacity: 0; }
+      15% { opacity: 0.75; }
+      85% { opacity: 0.5; }
+      100% { transform: translate(-140px, 520px) rotate(140deg); opacity: 0; }
+    }
+    @keyframes petalFloatB {
+      0% { transform: translate(0px, -30px) rotate(20deg); opacity: 0; }
+      18% { opacity: 0.65; }
+      82% { opacity: 0.45; }
+      100% { transform: translate(110px, 480px) rotate(-120deg); opacity: 0; }
+    }
+    @keyframes moteRise {
+      0% { transform: translateY(30px); opacity: 0; }
+      30% { opacity: 0.8; }
+      80% { opacity: 0.35; }
+      100% { transform: translateY(-220px); opacity: 0; }
+    }
+
+    .ring-outer {
+      transform-origin: 800px 255px;
+      animation: spinCW 95s linear infinite;
+    }
+    .ring-mid {
+      transform-origin: 800px 255px;
+      animation: spinCCW 64s linear infinite;
+    }
+    .ring-inner {
+      transform-origin: 800px 255px;
+      animation: spinCW 42s linear infinite;
+    }
+    .corona {
+      transform-origin: 800px 255px;
+      animation: pulseCorona 7s ease-in-out infinite;
+    }
+    .pa1, .pa2, .pa3, .pb1, .pb2 { transform-box: fill-box; transform-origin: center; }
+    .pa1 { animation: petalFloatA 16s linear infinite; }
+    .pa2 { animation: petalFloatA 21s linear -6s infinite; }
+    .pa3 { animation: petalFloatA 18s linear -12s infinite; }
+    .pb1 { animation: petalFloatB 19s linear -3s infinite; }
+    .pb2 { animation: petalFloatB 24s linear -11s infinite; }
+    .m1 { animation: moteRise 10s ease-in-out infinite; }
+    .m2 { animation: moteRise 13s ease-in-out -4s infinite; }
+    .m3 { animation: moteRise 11s ease-in-out -7s infinite; }
+    .m4 { animation: moteRise 15s ease-in-out -2s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ring-outer, .ring-mid, .ring-inner, .corona,
+      .pa1, .pa2, .pa3, .pb1, .pb2, .m1, .m2, .m3, .m4 {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Deep gothic plum-obsidian backdrop -->
+  <rect width="1600" height="900" fill="url(#skyGlow)"/>
+
+  <!-- Abstract gothic stained-glass radial light shafts -->
+  <g opacity="0.85">
+    <polygon points="800,255 180,0 440,0" fill="url(#violetRay)"/>
+    <polygon points="800,255 640,0 960,0" fill="url(#violetRay)"/>
+    <polygon points="800,255 1160,0 1420,0" fill="url(#violetRay)"/>
+    <polygon points="800,255 0,210 0,430" fill="url(#violetRay)"/>
+    <polygon points="800,255 1600,210 1600,430" fill="url(#violetRay)"/>
+    <polygon points="800,255 240,820 560,820" fill="url(#violetRay)" opacity="0.5"/>
+    <polygon points="800,255 1040,820 1360,820" fill="url(#violetRay)" opacity="0.5"/>
+  </g>
+
+  <!-- Subtle abstract gothic cathedral arch framing on left & right -->
+  <g fill="none" stroke="url(#archFade)" stroke-width="2">
+    <path d="M 80 900 L 80 280 Q 80 80 280 20"/>
+    <path d="M 120 900 L 120 300 Q 120 120 300 60" stroke-opacity="0.55"/>
+    <path d="M 1520 900 L 1520 280 Q 1520 80 1320 20"/>
+    <path d="M 1480 900 L 1480 300 Q 1480 120 1300 60" stroke-opacity="0.55"/>
+    <!-- Geometric diamond tracery accents -->
+    <polygon points="100,190 112,210 100,230 88,210" stroke="#E0B354" stroke-opacity="0.28"/>
+    <polygon points="1500,190 1512,210 1500,230 1488,210" stroke="#E0B354" stroke-opacity="0.28"/>
+    <polygon points="100,320 108,334 100,348 92,334" stroke="#D62849" stroke-opacity="0.32"/>
+    <polygon points="1500,320 1508,334 1500,348 1492,334" stroke="#D62849" stroke-opacity="0.32"/>
+  </g>
+
+  <!-- Blood-moon outer crimson corona -->
+  <circle class="corona" cx="800" cy="255" r="320" fill="url(#moonCorona)"/>
+
+  <!-- Rotating Super-Tier Nazarick Magic Circles -->
+  <g class="ring-outer" fill="none">
+    <circle cx="800" cy="255" r="248" stroke="url(#goldRing)" stroke-width="1.4" stroke-dasharray="14 8 3 8"/>
+    <circle cx="800" cy="255" r="236" stroke="#E0B354" stroke-opacity="0.24" stroke-width="1"/>
+    <!-- Octagram geometry -->
+    <polygon points="800,19 967,88 1036,255 967,422 800,491 633,422 564,255 633,88" stroke="#E0B354" stroke-opacity="0.22" stroke-width="1.1"/>
+    <polygon points="890,37 1018,165 1018,345 890,473 710,473 582,345 582,165 710,37" stroke="#D62849" stroke-opacity="0.28" stroke-width="1.1"/>
+    <!-- Cardinal rune diamonds -->
+    <polygon points="800,1 808,13 800,25 792,13" fill="#E0B354" fill-opacity="0.55"/>
+    <polygon points="800,485 808,497 800,509 792,497" fill="#E0B354" fill-opacity="0.55"/>
+    <polygon points="546,255 558,247 570,255 558,263" fill="#E0B354" fill-opacity="0.55"/>
+    <polygon points="1030,255 1042,247 1054,255 1042,263" fill="#E0B354" fill-opacity="0.55"/>
+  </g>
+
+  <g class="ring-mid" fill="none">
+    <circle cx="800" cy="255" r="186" stroke="#FF5C7C" stroke-opacity="0.38" stroke-width="1.3" stroke-dasharray="6 10"/>
+    <circle cx="800" cy="255" r="172" stroke="#E0B354" stroke-opacity="0.34" stroke-width="1"/>
+    <!-- Hexagram / Tier-magic twin triangles -->
+    <polygon points="800,83 949,341 651,341" stroke="#E0B354" stroke-opacity="0.3" stroke-width="1.2"/>
+    <polygon points="800,427 949,169 651,169" stroke="#FF5C7C" stroke-opacity="0.3" stroke-width="1.2"/>
+    <!-- Orbiting rune nodes -->
+    <circle cx="800" cy="83" r="4" fill="#F5D487" fill-opacity="0.7"/>
+    <circle cx="949" cy="341" r="4" fill="#F5D487" fill-opacity="0.7"/>
+    <circle cx="651" cy="341" r="4" fill="#F5D487" fill-opacity="0.7"/>
+    <circle cx="800" cy="427" r="4" fill="#FF6B8A" fill-opacity="0.7"/>
+    <circle cx="949" cy="169" r="4" fill="#FF6B8A" fill-opacity="0.7"/>
+    <circle cx="651" cy="169" r="4" fill="#FF6B8A" fill-opacity="0.7"/>
+  </g>
+
+  <g class="ring-inner" fill="none">
+    <circle cx="800" cy="255" r="134" stroke="#F5D487" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="24 12 4 12"/>
+    <circle cx="800" cy="255" r="124" stroke="#D62849" stroke-opacity="0.45" stroke-width="0.9"/>
+  </g>
+
+  <!-- Abstract Blood-Moon Eclipse Core -->
+  <g filter="url(#softGlow)">
+    <circle cx="800" cy="255" r="102" fill="url(#bloodMoon)"/>
+    <!-- Obsidian eclipse crescent shadow for sleek abstract drama -->
+    <circle cx="816" cy="246" r="88" fill="#160A19" fill-opacity="0.78"/>
+    <!-- Thin silver-crimson eclipse rim highlight -->
+    <circle cx="800" cy="255" r="102" fill="none" stroke="#FF8AA1" stroke-opacity="0.55" stroke-width="1.6"/>
+  </g>
+
+  <!-- Abstract sweeping arcane ribbons -->
+  <g fill="none" opacity="0.42">
+    <path d="M -40 420 C 320 260, 560 440, 800 350 C 1040 260, 1280 420, 1640 280" stroke="#D62849" stroke-width="1.8"/>
+    <path d="M -40 460 C 360 320, 580 490, 800 390 C 1020 290, 1260 450, 1640 330" stroke="#E0B354" stroke-opacity="0.6" stroke-width="1.1"/>
+    <path d="M -40 390 C 280 230, 540 380, 800 315 C 1060 250, 1320 370, 1640 240" stroke="#9D4EDD" stroke-opacity="0.55" stroke-width="1.2"/>
+  </g>
+
+  <!-- Drifting abstract crimson rose petals -->
+  <g>
+    <path class="pa1" d="M 460,40 Q 470,32 478,42 Q 468,50 460,40 Z" fill="#FF4D6D"/>
+    <path class="pa2" d="M 1020,20 Q 1030,12 1038,22 Q 1028,30 1020,20 Z" fill="#D62849"/>
+    <path class="pa3" d="M 1280,60 Q 1288,53 1296,61 Q 1287,68 1280,60 Z" fill="#FF6B8A"/>
+    <path class="pb1" d="M 320,80 Q 329,72 337,81 Q 328,89 320,80 Z" fill="#D62849"/>
+    <path class="pb2" d="M 680,10 Q 688,4 695,12 Q 687,19 680,10 Z" fill="#FF4D6D"/>
+  </g>
+
+  <!-- Rising golden & crimson arcane motes (positioned above Home fade-out band) -->
+  <g>
+    <circle class="m1" cx="420" cy="380" r="2.2" fill="#F5D487"/>
+    <circle class="m2" cx="620" cy="405" r="1.8" fill="#FF6B8A"/>
+    <circle class="m3" cx="980" cy="395" r="2.2" fill="#F5D487"/>
+    <circle class="m4" cx="1180" cy="375" r="1.8" fill="#D49BFF"/>
+  </g>
+</svg>

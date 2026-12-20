@@ -1,0 +1,610 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <linearGradient id="colFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EDE7F6" stop-opacity="0.46"/>
+      <stop offset="4%" stop-color="#F7F4FA" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#F7F4FA" stop-opacity="0.06"/>
+      <stop offset="96%" stop-color="#F7F4FA" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#EDE7F6" stop-opacity="0.46"/>
+    </linearGradient>
+    <linearGradient id="arenaFloor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D61345" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#C82885" stop-opacity="0.52"/>
+      <stop offset="48%" stop-color="#D61345" stop-opacity="0.82"/>
+      <stop offset="52%" stop-color="#A81628" stop-opacity="0.82"/>
+      <stop offset="84%" stop-color="#403D46" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#18161A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="abyssPillar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DC2638" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#A81628" stop-opacity="0.68"/>
+      <stop offset="70%" stop-color="#261016" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft translucent reading-column veil (clean, no floating side bars) -->
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#colFade)"/>
+
+  <!-- Unified High-Res 32-Bit Articulated Boss Fight Arena: Shiraori vs. Gyuuri + Ariel, Sophia, Wrath -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 480 194" preserveAspectRatio="xMidYMax meet" shape-rendering="crispEdges">
+    <style>
+      /* 14.4s 6-Phase Choreographed Duel with Anticipation, Body Lean, Articulated Weapons and Knockback:
+         0-16%:  Direct Melee Clash (Shiraori Scythe vs Gyuuri Black Dragon Greatsword)
+         16-32%: 5-Pupil Evil Eye + Silk Beam vs Gyuuri Abyssal Dragon Wave
+         32-48%: Gyuuri Greatsword Slam -> Abyssal Administration Pillar
+         48-62%: Shiraori Aerial Overhead Scythe Slash + Mini-Me Spider Swarm Charge
+         62-79%: CAMEO 1: Demon Lord Ariel emerges from spatial rift and blasts Gyuuri
+         79-96%: CAMEO 2: Pincer Ambush! Sophia slashes from LEFT while Wrath ambushes behind Gyuuri on RIGHT
+         96-100%: Crisp stance reset
+      */
+      @keyframes shiraoriFight {
+        0%    { transform: translate(0px, 0px) rotate(0deg); }
+        2%    { transform: translate(-7px, 1px) rotate(-5deg); }
+        5%    { transform: translate(84px, -4px) rotate(7deg); }
+        8%    { transform: translate(92px, 0px) rotate(3deg); }
+        11%   { transform: translate(82px, 0px) rotate(-3deg); }
+        14%   { transform: translate(92px, -2px) rotate(6deg); }
+        18%   { transform: translate(-8px, -3px) rotate(-4deg); }
+        30%   { transform: translate(-10px, -1px) rotate(2deg); }
+        38%   { transform: translate(-26px, -16px) rotate(-9deg); }
+        46%   { transform: translate(-8px, -3px) rotate(-2deg); }
+        52%   { transform: translate(18px, -18px) rotate(7deg); }
+        60%   { transform: translate(34px, -6px) rotate(4deg); }
+        65%   { transform: translate(-20px, 0px) rotate(-2deg); }
+        94%   { transform: translate(-16px, 0px) rotate(0deg); }
+        100%  { transform: translate(0px, 0px) rotate(0deg); }
+      }
+      @keyframes shiraScytheSwing {
+        0%    { transform: rotate(0deg); }
+        2%    { transform: rotate(-38deg); }
+        6%    { transform: rotate(34deg); }
+        10%   { transform: rotate(-22deg); }
+        14%   { transform: rotate(38deg); }
+        18%   { transform: rotate(-10deg); }
+        49%   { transform: rotate(-12deg); }
+        53%   { transform: rotate(-58deg); }
+        58%   { transform: rotate(42deg); }
+        64%   { transform: rotate(0deg); }
+        100%  { transform: rotate(0deg); }
+      }
+      @keyframes gyuuriFight {
+        0%    { transform: translate(0px, 0px) rotate(0deg); }
+        2%    { transform: translate(8px, 1px) rotate(5deg); }
+        5%    { transform: translate(-82px, -2px) rotate(-7deg); }
+        8%    { transform: translate(-90px, 0px) rotate(-3deg); }
+        11%   { transform: translate(-82px, -1px) rotate(3deg); }
+        14%   { transform: translate(-90px, 0px) rotate(-6deg); }
+        18%   { transform: translate(10px, -2px) rotate(4deg); }
+        30%   { transform: translate(6px, 0px) rotate(-3deg); }
+        36%   { transform: translate(-22px, -6px) rotate(4deg); }
+        46%   { transform: translate(-26px, 0px) rotate(-4deg); }
+        54%   { transform: translate(-4px, -2px) rotate(2deg); }
+        64%   { transform: translate(4px, 0px) rotate(0deg); }
+        71%   { transform: translate(2px, 0px) rotate(2deg); }
+        74%   { transform: translate(26px, -8px) rotate(12deg); }
+        80%   { transform: translate(-12px, 0px) rotate(-2deg); }
+        86%   { transform: translate(-16px, -2px) rotate(-3deg); }
+        90%   { transform: translate(-36px, -7px) rotate(-11deg); }
+        95%   { transform: translate(-10px, 0px) rotate(0deg); }
+        100%  { transform: translate(0px, 0px) rotate(0deg); }
+      }
+      @keyframes gyuuriSwordSwing {
+        0%    { transform: rotate(0deg); }
+        2%    { transform: rotate(34deg); }
+        6%    { transform: rotate(-36deg); }
+        10%   { transform: rotate(24deg); }
+        14%   { transform: rotate(-32deg); }
+        19%   { transform: rotate(6deg); }
+        33%   { transform: rotate(58deg); }
+        38%   { transform: rotate(-28deg); }
+        47%   { transform: rotate(-18deg); }
+        54%   { transform: rotate(12deg); }
+        80%   { transform: rotate(8deg); }
+        87%   { transform: rotate(-30deg); }
+        94%   { transform: rotate(0deg); }
+        100%  { transform: rotate(0deg); }
+      }
+      @keyframes hairSway { 0%, 100% { transform: skewX(0deg); } 50% { transform: skewX(5deg) translateX(-1px); } }
+      @keyframes capeSway { 0%, 100% { transform: skewX(0deg); } 50% { transform: skewX(-5deg) translateX(1px); } }
+      @keyframes shiraEyeOpen {
+        0%, 3%   { opacity: 0; }
+        5%, 32%  { opacity: 1; }
+        34%, 48% { opacity: 0; }
+        50%, 61% { opacity: 1; }
+        63%, 100%{ opacity: 0; }
+      }
+      @keyframes cloneFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+      @keyframes dashTrailAnim { 0%, 1% { opacity: 0; } 3%, 6% { opacity: 0.85; } 9%, 100% { opacity: 0; } }
+      @keyframes scytheArcAnim {
+        0%, 5%   { opacity: 0; }
+        7%, 9%   { opacity: 0.95; }
+        11%      { opacity: 0; }
+        13%, 15% { opacity: 0.95; }
+        17%, 55% { opacity: 0; }
+        57%, 60% { opacity: 0.92; }
+        62%, 100%{ opacity: 0; }
+      }
+      @keyframes meleeClashAnim {
+        0%, 5%   { opacity: 0; }
+        7%       { opacity: 1; transform: scale(1.1); }
+        10%      { opacity: 0.6; transform: scale(0.85); }
+        14%      { opacity: 1; transform: scale(1.2); }
+        18%, 100%{ opacity: 0; }
+      }
+      @keyframes evilEyeHaloAnim { 0%, 16% { opacity: 0; } 19%, 31% { opacity: 0.92; } 34%, 100% { opacity: 0; } }
+      @keyframes shiraBeamAnim { 0%, 17% { opacity: 0; transform: scaleX(0.1); } 20%, 31% { opacity: 0.95; transform: scaleX(1); } 34%, 100% { opacity: 0; transform: scaleX(0.2); } }
+      @keyframes gyuuriWaveAnim { 0%, 18% { opacity: 0; transform: translateX(16px); } 21%, 31% { opacity: 0.95; transform: translateX(0px); } 34%, 100% { opacity: 0; transform: translateX(-10px); } }
+      @keyframes clashBurstAnim {
+        0%, 19%  { opacity: 0; transform: scale(0.6); }
+        22%      { opacity: 1; transform: scale(1.15); }
+        27%      { opacity: 0.85; transform: scale(0.92); }
+        30%      { opacity: 1; transform: scale(1.2); }
+        34%, 100%{ opacity: 0; transform: scale(0.5); }
+      }
+      @keyframes adminRingAnim { 0%, 32% { opacity: 0; transform: scaleX(0.3); } 35%, 47% { opacity: 0.92; transform: scaleX(1); } 50%, 100% { opacity: 0; transform: scaleX(0.3); } }
+      @keyframes abyssPillarAnim { 0%, 36% { opacity: 0; transform: scaleX(0.2); } 39%, 46% { opacity: 0.94; transform: scaleX(1); } 49%, 100% { opacity: 0; transform: scaleX(0.15); } }
+      @keyframes silkSpearAnim {
+        0%, 55%  { opacity: 0; transform: translate(0px, 0px); }
+        57%      { opacity: 1; transform: translate(0px, 0px); }
+        62%      { opacity: 1; transform: translate(118px, 5px); }
+        64%, 100%{ opacity: 0; transform: translate(128px, 5px); }
+      }
+      @keyframes spiderSwarmCharge {
+        0%, 49%  { opacity: 0; transform: translate(0px, 0px); }
+        52%      { opacity: 1; transform: translate(8px, 0px); }
+        61%      { opacity: 1; transform: translate(168px, -2px); }
+        64%, 100%{ opacity: 0; transform: translate(185px, -4px); }
+      }
+      @keyframes gyuuriShieldAnim {
+        0%, 55%  { opacity: 0; }
+        58%, 63% { opacity: 0.95; }
+        65%, 83% { opacity: 0; }
+        85%, 90% { opacity: 0.95; }
+        93%, 100%{ opacity: 0; }
+      }
+      @keyframes arielRiftAnim { 0%, 62% { opacity: 0; transform: scaleY(0.1); } 65%, 77% { opacity: 0.92; transform: scaleY(1); } 80%, 100% { opacity: 0; transform: scaleY(0.1); } }
+      @keyframes arielAppearAnim {
+        0%, 63%  { opacity: 0; transform: translate(-12px, -12px) rotate(-6deg); }
+        66%      { opacity: 1; transform: translate(6px, 0px) rotate(3deg); }
+        71%      { opacity: 1; transform: translate(14px, -2px) rotate(5deg); }
+        76%      { opacity: 1; transform: translate(6px, 0px) rotate(0deg); }
+        79%, 100%{ opacity: 0; transform: translate(-8px, -10px) rotate(-6deg); }
+      }
+      @keyframes arielBlastAnim {
+        0%, 68%  { opacity: 0; transform: translateX(0px); }
+        70%      { opacity: 1; transform: translateX(0px); }
+        74%      { opacity: 1; transform: translateX(142px); }
+        76%, 100%{ opacity: 0; transform: translateX(154px); }
+      }
+      @keyframes arielBoomAnim { 0%, 73% { opacity: 0; transform: scale(0.5); } 74%, 77% { opacity: 1; transform: scale(1.2); } 79%, 100% { opacity: 0; } }
+      @keyframes sophiaRiftAnim { 0%, 79% { opacity: 0; transform: scaleY(0.1); } 82%, 94% { opacity: 0.9; transform: scaleY(1); } 97%, 100% { opacity: 0; transform: scaleY(0.1); } }
+      @keyframes sophiaAppear {
+        0%, 80%  { opacity: 0; transform: translate(-12px, -6px) rotate(-5deg); }
+        83%      { opacity: 1; transform: translate(12px, 0px) rotate(4deg); }
+        88%      { opacity: 1; transform: translate(28px, -2px) rotate(6deg); }
+        93%      { opacity: 1; transform: translate(10px, 0px) rotate(0deg); }
+        96%, 100%{ opacity: 0; transform: translate(-10px, -6px) rotate(-5deg); }
+      }
+      @keyframes sophiaSwordSwing { 0%, 82% { transform: rotate(-44deg); } 86% { transform: rotate(38deg); } 92% { transform: rotate(-10deg); } 100% { transform: rotate(0deg); } }
+      @keyframes sophiaWaveAnim {
+        0%, 84%  { opacity: 0; transform: translateX(0px); }
+        86%      { opacity: 1; transform: translateX(0px); }
+        91%      { opacity: 1; transform: translateX(118px); }
+        94%, 100%{ opacity: 0; transform: translateX(128px); }
+      }
+      @keyframes wrathRiftAnim { 0%, 81% { opacity: 0; transform: scaleY(0.1); } 84%, 95% { opacity: 0.94; transform: scaleY(1); } 98%, 100% { opacity: 0; transform: scaleY(0.1); } }
+      @keyframes wrathAmbush {
+        0%, 82%  { opacity: 0; transform: translate(18px, -12px) rotate(6deg); }
+        85%      { opacity: 1; transform: translate(-4px, -2px) rotate(-4deg); }
+        89%      { opacity: 1; transform: translate(-24px, 0px) rotate(-8deg); }
+        93%      { opacity: 1; transform: translate(-12px, -2px) rotate(-3deg); }
+        96%, 100%{ opacity: 0; transform: translate(14px, -10px) rotate(6deg); }
+      }
+      @keyframes wrathBladeSwing { 0%, 84% { transform: rotate(44deg); } 88% { transform: rotate(-48deg); } 91% { transform: rotate(32deg); } 94% { transform: rotate(-38deg); } 100% { transform: rotate(0deg); } }
+      @keyframes wrathSlashBurst { 0%, 87% { opacity: 0; transform: scale(0.6); } 89%, 93% { opacity: 1; transform: scale(1.15); } 96%, 100% { opacity: 0; } }
+      @keyframes spark1Anim {
+        0%, 6%   { opacity: 0; transform: translate(0px, 0px); }
+        10%      { opacity: 1; transform: translate(-8px, -10px); }
+        17%      { opacity: 0; transform: translate(-26px, -28px); }
+        20%      { opacity: 0; transform: translate(0px, 0px); }
+        24%      { opacity: 1; transform: translate(-8px, -8px); }
+        32%      { opacity: 0; transform: translate(-28px, -26px); }
+        100%     { opacity: 0; }
+      }
+      @keyframes spark2Anim {
+        0%, 6%   { opacity: 0; transform: translate(0px, 0px); }
+        10%      { opacity: 1; transform: translate(10px, -12px); }
+        17%      { opacity: 0; transform: translate(28px, -26px); }
+        20%      { opacity: 0; transform: translate(0px, 0px); }
+        24%      { opacity: 1; transform: translate(8px, -8px); }
+        32%      { opacity: 0; transform: translate(28px, -24px); }
+        100%     { opacity: 0; }
+      }
+      @keyframes eyeGlow { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+
+      .shiraori      { transform-origin: 112px 136px; animation: shiraoriFight 14.4s cubic-bezier(0.35, 0, 0.25, 1) infinite; }
+      .shira-scythe  { transform-origin: 55px 45px; animation: shiraScytheSwing 14.4s cubic-bezier(0.35, 0, 0.25, 1) infinite; }
+      .hair-sway     { transform-origin: 34px 36px; animation: hairSway 1.6s ease-in-out infinite; }
+      .shira-eye     { animation: shiraEyeOpen 14.4s linear infinite; }
+      .gyuuri        { transform-origin: 356px 136px; animation: gyuuriFight 14.4s cubic-bezier(0.35, 0, 0.25, 1) infinite; }
+      .gyuuri-cape   { transform-origin: 72px 28px; animation: capeSway 1.5s ease-in-out infinite; }
+      .gyuuri-sword  { transform-origin: 54px 42px; animation: gyuuriSwordSwing 14.4s cubic-bezier(0.35, 0, 0.25, 1) infinite; }
+      .clone         { animation: cloneFloat 1.4s steps(2) infinite; }
+      .clone2        { animation: cloneFloat 1.8s steps(2) -0.7s infinite; }
+      .dash-trail    { animation: dashTrailAnim 14.4s linear infinite; }
+      .scythe-arc    { animation: scytheArcAnim 14.4s linear infinite; }
+      .melee-clash   { transform-origin: 222px 114px; animation: meleeClashAnim 14.4s linear infinite; }
+      .eye-halo      { animation: evilEyeHaloAnim 14.4s linear infinite; }
+      .beam-shira    { transform-origin: 132px 114px; animation: shiraBeamAnim 14.4s linear infinite; }
+      .wave-gyuuri   { animation: gyuuriWaveAnim 14.4s linear infinite; }
+      .clash         { transform-origin: 222px 114px; animation: clashBurstAnim 14.4s linear infinite; }
+      .admin-ring    { transform-origin: 326px 133px; animation: adminRingAnim 14.4s ease-out infinite; }
+      .pillar        { transform-origin: 118px 136px; animation: abyssPillarAnim 14.4s ease-out infinite; }
+      .spear         { animation: silkSpearAnim 14.4s linear infinite; }
+      .swarm         { animation: spiderSwarmCharge 14.4s linear infinite; }
+      .shield        { animation: gyuuriShieldAnim 14.4s linear infinite; }
+      .ariel-rift    { transform-origin: 170px 116px; animation: arielRiftAnim 14.4s ease-in-out infinite; }
+      .ariel         { transform-origin: 170px 136px; animation: arielAppearAnim 14.4s cubic-bezier(0.35, 0, 0.25, 1) infinite; }
+      .ariel-blast   { animation: arielBlastAnim 14.4s linear infinite; }
+      .ariel-boom    { transform-origin: 344px 114px; animation: arielBoomAnim 14.4s linear infinite; }
+      .sophia-rift   { transform-origin: 168px 116px; animation: sophiaRiftAnim 14.4s ease-in-out infinite; }
+      .sophia        { transform-origin: 168px 136px; animation: sophiaAppear 14.4s cubic-bezier(0.35, 0, 0.25, 1) infinite; }
+      .sophia-sword  { transform-origin: 24px 18px; animation: sophiaSwordSwing 14.4s cubic-bezier(0.35, 0, 0.25, 1) infinite; }
+      .sophia-wave   { animation: sophiaWaveAnim 14.4s linear infinite; }
+      .wrath-rift    { transform-origin: 404px 116px; animation: wrathRiftAnim 14.4s ease-in-out infinite; }
+      .wrath         { transform-origin: 400px 136px; animation: wrathAmbush 14.4s cubic-bezier(0.35, 0, 0.25, 1) infinite; }
+      .wrath-blades  { transform-origin: 16px 20px; animation: wrathBladeSwing 14.4s cubic-bezier(0.35, 0, 0.25, 1) infinite; }
+      .wrath-burst   { transform-origin: 357px 113px; animation: wrathSlashBurst 14.4s linear infinite; }
+      .sp1           { animation: spark1Anim 14.4s linear infinite; }
+      .sp2           { animation: spark2Anim 14.4s linear infinite; }
+      .eye           { animation: eyeGlow 1.0s steps(2) infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .shiraori, .shira-scythe, .hair-sway, .shira-eye, .gyuuri, .gyuuri-cape,
+        .gyuuri-sword, .clone, .clone2, .dash-trail, .scythe-arc, .melee-clash,
+        .eye-halo, .beam-shira, .wave-gyuuri, .clash, .admin-ring, .pillar,
+        .spear, .swarm, .shield, .ariel-rift, .ariel, .ariel-blast, .ariel-boom,
+        .sophia-rift, .sophia, .sophia-sword, .sophia-wave, .wrath-rift, .wrath,
+        .wrath-blades, .wrath-burst, .sp1, .sp2, .eye {
+          animation: none;
+        }
+        .dash-trail, .scythe-arc, .melee-clash, .eye-halo, .beam-shira,
+        .wave-gyuuri, .clash, .admin-ring, .pillar, .spear, .swarm, .shield,
+        .ariel-rift, .ariel, .ariel-blast, .ariel-boom, .sophia-rift, .sophia,
+        .sophia-wave, .wrath-rift, .wrath, .wrath-burst, .sp1, .sp2 {
+          opacity: 0;
+        }
+        .shira-eye { opacity: 1; }
+      }
+    </style>
+
+    <g opacity="0.94">
+      <rect x="36" y="136" width="408" height="1" fill="url(#arenaFloor)"/>
+      <rect x="64" y="137" width="352" height="1" fill="#D8CCE8" opacity="0.55"/>
+
+      <g class="dash-trail">
+        <rect x="108" y="106" width="34" height="2" fill="#4C1D95" opacity="0.65"/>
+        <rect x="124" y="114" width="40" height="2" fill="#FF70C2" opacity="0.62"/>
+        <rect x="312" y="106" width="32" height="2" fill="#DC2638" opacity="0.68"/>
+        <rect x="298" y="114" width="38" height="2" fill="#66636E" opacity="0.6"/>
+      </g>
+
+      <g class="eye-halo">
+        <rect x="76" y="90" width="26" height="26" fill="#C82885" opacity="0.28"/>
+        <rect x="80" y="94" width="18" height="18" fill="#FF1E56" opacity="0.45"/>
+        <rect x="88" y="102" width="2" height="2" fill="#FFFFFF"/>
+        <rect x="84" y="98" width="2" height="2" fill="#FF70C2"/>
+        <rect x="92" y="98" width="2" height="2" fill="#FF70C2"/>
+        <rect x="84" y="106" width="2" height="2" fill="#FF70C2"/>
+        <rect x="92" y="106" width="2" height="2" fill="#FF70C2"/>
+        <rect x="72" y="102" width="34" height="1" fill="#4C1D95" opacity="0.45"/>
+        <rect x="88" y="86" width="1" height="34" fill="#4C1D95" opacity="0.45"/>
+      </g>
+
+      <g class="admin-ring">
+        <rect x="298" y="132" width="56" height="2" fill="#DC2638"/>
+        <rect x="304" y="130" width="44" height="1" fill="#A81628" opacity="0.78"/>
+      </g>
+      <g class="pillar">
+        <rect x="100" y="60" width="36" height="76" fill="url(#abyssPillar)" opacity="0.48"/>
+        <rect x="109" y="60" width="18" height="76" fill="url(#abyssPillar)" opacity="0.8"/>
+        <rect x="115" y="60" width="6" height="76" fill="#E11D48" opacity="0.92"/>
+        <rect x="90" y="133" width="56" height="3" fill="#DC2638"/>
+        <rect x="100" y="131" width="36" height="2" fill="#FFFFFF"/>
+      </g>
+
+      <!-- ==================== LEFT: HIGH-RES 32-BIT HOODED SHIRAORI (CANON LN SCYTHE) ==================== -->
+      <g class="shiraori">
+        <g class="clone">
+          <rect x="74" y="102" width="6" height="4" fill="#241433"/>
+          <rect x="75" y="103" width="4" height="2" fill="#FFFFFF"/>
+          <rect class="eye" x="78" y="104" width="1" height="1" fill="#D61345"/>
+        </g>
+        <g class="clone2">
+          <rect x="78" y="122" width="5" height="4" fill="#241433"/>
+          <rect x="79" y="123" width="3" height="2" fill="#FAF7FC"/>
+          <rect class="eye" x="81" y="124" width="1" height="1" fill="#D61345"/>
+        </g>
+        <g transform="translate(86, 95) scale(0.49)">
+          <g class="hair-sway">
+            <path fill="#2E1E44" d="M28 31h1v1h-1zM25 32h1v1h-1zM27 32h1v1h-1zM29 32h1v1h-1zM23 33h2v1h-2zM26 33h1v1h-1zM30 33h1v1h-1zM22 34h1v2h-1zM31 34h8v1h-8zM30 35h1v1h-1zM39 35h1v4h-1zM20 36h2v1h-2zM19 37h1v2h-1zM18 39h1v1h-1zM38 39h1v11h-1zM17 40h1v2h-1zM15 42h2v1h-2zM14 43h1v2h-1zM12 45h2v1h-2zM11 46h1v2h-1zM10 48h1v2h-1zM9 50h1v1h-1zM37 50h1v8h-1zM8 51h1v2h-1zM13 52h3v1h-3zM7 53h1v1h-1zM12 53h1v2h-1zM14 53h1v1h-1zM6 54h1v1h-1zM13 54h1v2h-1zM5 55h1v1h-1zM11 55h1v1h-1zM4 56h1v1h-1zM10 56h1v1h-1zM12 56h1v1h-1zM5 57h1v2h-1zM9 57h1v1h-1zM11 57h1v1h-1zM4 58h1v1h-1zM10 58h1v2h-1zM36 58h1v9h-1zM3 59h1v2h-1zM9 59h1v3h-1zM2 60h1v1h-1zM8 60h1v1h-1zM1 61h1v1h-1zM7 61h1v1h-1zM2 62h2v1h-2zM5 62h2v1h-2zM8 62h1v2h-1zM4 63h1v1h-1zM7 64h1v3h-1zM6 67h1v2h-1zM35 67h1v8h-1zM5 69h1v4h-1zM6 73h2v1h-2zM7 74h1v1h-1zM8 75h2v1h-2zM34 75h1v4h-1zM9 76h1v1h-1zM10 77h2v1h-2zM11 78h1v1h-1zM12 79h2v1h-2zM31 79h3v1h-3zM14 80h6v1h-6zM28 80h3v1h-3zM20 81h8v1h-8z"/>
+            <path fill="#786E9A" d="M10 52h1v1h-1zM6 55h1v1h-1zM7 56h1v1h-1zM6 71h3v2h-3zM9 72h2v3h-2zM8 73h1v2h-1zM11 73h1v4h-1zM12 74h2v5h-2zM10 75h1v2h-1zM14 75h1v5h-1zM15 76h2v4h-2zM17 77h4v3h-4zM21 78h2v3h-2zM25 78h4v2h-4zM23 79h2v2h-2zM29 79h2v1h-2zM20 80h1v1h-1zM25 80h3v1h-3z"/>
+            <path fill="#9E8FB8" d="M28 34h1v1h-1zM26 36h1v1h-1zM22 39h1v1h-1zM21 42h1v1h-1zM17 45h1v1h-1zM33 46h5v4h-5zM15 48h1v1h-1zM32 48h1v31h-1zM33 50h4v8h-4zM11 51h1v1h-1zM31 52h1v27h-1zM10 54h1v1h-1zM30 56h1v23h-1zM33 58h3v9h-3zM29 60h1v19h-1zM6 61h1v1h-1zM28 64h1v14h-1zM33 67h2v8h-2zM12 68h1v1h-1zM27 68h1v10h-1zM9 70h2v1h-2zM10 71h3v1h-3zM16 71h1v1h-1zM12 72h3v1h-3zM14 73h2v1h-2zM20 73h1v1h-1zM26 73h1v5h-1zM16 74h2v1h-2zM18 75h2v1h-2zM24 75h1v1h-1zM33 75h1v4h-1zM19 76h3v1h-3zM21 77h3v1h-3zM25 77h1v1h-1zM23 78h2v1h-2z"/>
+            <path fill="#D2C7E5" d="M29 34h2v1h-2zM29 35h1v1h-1zM27 36h2v1h-2zM25 37h3v1h-3zM26 38h3v4h-3zM23 39h3v5h-3zM31 41h5v2h-5zM22 42h1v6h-1zM26 42h1v2h-1zM30 42h1v14h-1zM20 43h2v1h-2zM31 43h4v3h-4zM21 44h1v4h-1zM23 44h2v2h-2zM18 45h3v5h-3zM29 45h1v15h-1zM31 46h2v2h-2zM28 47h1v17h-1zM16 48h2v3h-2zM31 48h1v4h-1zM14 49h2v1h-2zM15 50h1v2h-1zM18 50h1v1h-1zM27 50h1v18h-1zM12 51h2v1h-2zM16 51h1v1h-1zM12 52h1v1h-1zM26 52h1v21h-1zM11 54h1v1h-1zM25 54h1v23h-1zM9 55h2v1h-2zM8 56h2v1h-2zM24 57h1v18h-1zM7 58h1v1h-1zM6 59h1v2h-1zM5 60h1v2h-1zM23 60h1v17h-1zM4 61h1v2h-1zM22 63h1v14h-1zM21 66h1v10h-1zM11 69h1v1h-1zM20 70h1v3h-1zM15 72h1v1h-1zM19 73h1v2h-1zM20 74h1v2h-1zM18 76h1v1h-1zM24 76h1v2h-1z"/>
+            <path fill="#F1EFF9" d="M28 35h1v1h-1zM31 35h8v1h-8zM23 36h3v1h-3zM34 36h5v3h-5zM33 37h1v4h-1zM25 38h1v1h-1zM32 38h1v3h-1zM19 39h1v1h-1zM21 39h1v1h-1zM34 39h4v2h-4zM31 40h1v1h-1zM30 41h1v1h-1zM36 41h2v5h-2zM18 42h3v1h-3zM29 43h1v2h-1zM35 43h1v3h-1zM20 44h1v1h-1zM15 45h2v1h-2zM28 45h1v2h-1zM17 46h1v2h-1zM27 46h1v4h-1zM11 48h4v1h-4zM26 48h1v4h-1zM12 49h2v1h-2zM25 49h1v5h-1zM13 50h2v1h-2zM9 51h2v1h-2zM14 51h1v1h-1zM24 51h1v6h-1zM11 52h1v2h-1zM16 52h1v1h-1zM23 52h1v8h-1zM15 53h1v1h-1zM8 54h2v1h-2zM14 54h1v2h-1zM22 54h1v9h-1zM21 55h1v11h-1zM5 56h2v1h-2zM13 56h1v2h-1zM20 56h1v14h-1zM12 57h1v2h-1zM11 58h1v3h-1zM19 58h1v15h-1zM18 59h1v16h-1zM10 60h1v3h-1zM17 60h1v14h-1zM9 62h1v3h-1zM16 62h1v9h-1zM15 63h1v9h-1zM8 64h1v2h-1zM14 64h1v8h-1zM13 66h1v6h-1zM7 67h1v1h-1zM12 67h1v1h-1zM11 68h1v1h-1zM6 69h5v1h-5zM12 69h1v2h-1zM6 70h3v1h-3zM11 70h1v1h-1zM9 71h1v1h-1zM11 72h1v1h-1zM16 72h1v2h-1zM12 73h2v1h-2zM14 74h2v1h-2zM15 75h3v1h-3zM17 76h1v1h-1z"/>
+            <path fill="#FFFFFF" d="M28 32h1v2h-1zM25 33h1v3h-1zM27 33h1v3h-1zM29 33h1v1h-1zM23 34h2v2h-2zM26 34h1v2h-1zM22 36h1v3h-1zM29 36h5v1h-5zM20 37h2v2h-2zM23 37h2v2h-2zM28 37h5v1h-5zM29 38h3v2h-3zM20 39h1v3h-1zM18 40h2v2h-2zM21 40h2v2h-2zM29 40h2v1h-2zM29 41h1v2h-1zM17 42h1v3h-1zM27 42h2v3h-2zM15 43h2v2h-2zM18 43h2v2h-2zM25 44h2v4h-2zM14 45h1v3h-1zM27 45h1v1h-1zM12 46h2v2h-2zM15 46h2v2h-2zM23 46h2v5h-2zM21 48h2v6h-2zM25 48h1v1h-1zM11 49h1v2h-1zM10 50h1v1h-1zM12 50h1v1h-1zM19 50h2v6h-2zM17 51h2v8h-2zM23 51h1v1h-1zM9 52h1v2h-1zM8 53h1v1h-1zM10 53h1v1h-1zM16 53h1v9h-1zM7 54h1v2h-1zM15 54h1v9h-1zM21 54h1v1h-1zM8 55h1v1h-1zM14 56h1v8h-1zM19 56h1v2h-1zM6 57h3v1h-3zM6 58h1v1h-1zM8 58h2v1h-2zM13 58h1v8h-1zM4 59h2v1h-2zM7 59h2v1h-2zM12 59h1v8h-1zM17 59h1v1h-1zM4 60h1v1h-1zM7 60h1v1h-1zM2 61h2v1h-2zM11 61h1v7h-1zM10 63h1v6h-1zM9 65h1v4h-1zM8 66h1v3h-1zM7 68h1v1h-1z"/>
+          </g>
+          <g>
+            <path fill="#2E1E44" d="M36 19h6v1h-6zM31 20h5v1h-5zM42 20h1v1h-1zM30 21h1v1h-1zM43 21h2v1h-2zM29 22h1v1h-1zM45 22h1v1h-1zM28 23h1v2h-1zM46 23h1v2h-1zM27 25h1v1h-1zM45 25h1v4h-1zM26 26h1v2h-1zM25 28h1v5h-1zM41 28h2v1h-2zM46 29h1v1h-1zM45 30h1v3h-1zM26 33h1v6h-1zM44 33h1v1h-1zM45 34h1v1h-1zM44 35h1v1h-1zM45 36h1v3h-1zM25 39h1v3h-1zM46 39h1v2h-1zM47 40h3v1h-3zM50 41h3v1h-3zM26 42h3v1h-3zM53 42h1v1h-1zM27 43h1v3h-1zM54 43h1v5h-1zM26 46h1v5h-1zM53 48h1v1h-1zM44 49h1v4h-1zM49 49h4v1h-4zM45 50h4v1h-4zM25 51h1v6h-1zM45 53h1v3h-1zM46 56h1v3h-1zM26 57h2v1h-2zM27 58h1v2h-1zM47 59h1v4h-1zM26 60h1v3h-1zM25 63h1v1h-1zM48 63h1v3h-1zM24 64h1v2h-1zM23 66h1v4h-1zM49 66h1v5h-1zM22 70h1v4h-1zM50 71h1v4h-1zM21 74h1v4h-1zM51 75h1v3h-1zM20 78h1v2h-1zM52 78h1v2h-1zM21 80h8v1h-8zM45 80h7v1h-7zM28 81h1v1h-1zM45 81h1v2h-1zM29 82h6v1h-6zM35 83h10v1h-10z"/>
+            <path fill="#4B3B6B" d="M43 28h1v1h-1zM39 45h2v1h-2zM40 46h2v1h-2zM42 47h2v1h-2zM43 48h2v1h-2z"/>
+            <path fill="#4E4273" d="M35 34h2v1h-2zM39 34h1v1h-1z"/>
+            <path fill="#786E9A" d="M37 29h1v2h-1zM35 30h1v4h-1zM36 33h1v1h-1zM36 51h7v1h-7zM24 79h1v1h-1zM28 79h1v1h-1zM32 79h1v1h-1zM36 79h1v1h-1zM40 79h1v1h-1zM44 79h1v1h-1zM48 79h1v1h-1zM35 82h10v1h-10z"/>
+            <path fill="#9E8FB8" d="M36 32h1v1h-1zM43 33h1v1h-1zM37 34h1v1h-1zM43 35h1v1h-1zM36 36h1v1h-1zM43 37h1v1h-1zM37 38h1v1h-1zM43 39h1v1h-1zM36 40h1v1h-1zM26 41h4v1h-4zM42 41h3v1h-3zM29 42h6v1h-6zM37 42h1v1h-1zM39 42h4v1h-4zM34 43h2v1h-2zM38 43h2v1h-2zM51 43h1v6h-1zM36 44h1v1h-1zM38 46h2v2h-2zM36 47h2v1h-2zM40 47h2v1h-2zM49 48h2v1h-2zM52 48h1v1h-1zM37 49h1v1h-1zM40 49h1v1h-1zM45 49h4v1h-4zM26 56h5v1h-5zM33 57h2v1h-2zM33 62h2v14h-2zM32 63h1v2h-1zM35 63h1v9h-1zM42 63h1v2h-1zM25 64h2v2h-2zM31 64h1v1h-1zM41 64h1v2h-1zM43 64h2v4h-2zM30 65h1v1h-1zM36 65h1v2h-1zM40 65h1v3h-1zM45 65h1v10h-1zM24 66h2v10h-2zM28 66h2v1h-2zM46 66h1v13h-1zM27 67h2v1h-2zM37 67h1v2h-1zM39 67h1v2h-1zM47 67h1v12h-1zM26 68h2v2h-2zM38 68h1v2h-1zM44 68h1v4h-1zM48 68h1v1h-1zM23 70h1v9h-1zM26 70h1v4h-1zM32 72h1v7h-1zM48 72h1v7h-1zM22 74h1v5h-1zM49 75h1v1h-1zM24 76h1v3h-1zM27 76h1v1h-1zM31 76h1v1h-1zM34 76h2v1h-2zM39 76h1v1h-1zM43 76h1v1h-1zM25 77h1v2h-1zM28 77h1v2h-1zM33 77h2v2h-2zM36 77h1v2h-1zM40 77h1v2h-1zM44 77h1v2h-1zM49 77h1v2h-1zM21 78h1v2h-1zM26 78h2v1h-2zM29 78h3v1h-3zM35 78h1v1h-1zM37 78h3v1h-3zM41 78h3v1h-3zM45 78h1v1h-1zM50 78h1v1h-1zM29 80h7v2h-7z"/>
+            <path fill="#D2C7E5" d="M40 21h1v1h-1zM41 22h2v1h-2zM37 24h1v4h-1zM43 26h1v1h-1zM36 28h1v3h-1zM30 29h2v7h-2zM28 30h2v6h-2zM27 31h1v5h-1zM37 32h1v1h-1zM44 32h1v1h-1zM38 34h1v1h-1zM44 34h1v1h-1zM37 36h1v1h-1zM44 36h1v1h-1zM38 38h1v3h-1zM44 38h1v3h-1zM39 39h4v2h-4zM37 40h1v1h-1zM39 41h3v1h-3zM38 42h1v1h-1zM32 43h2v14h-2zM34 44h2v13h-2zM37 44h1v1h-1zM36 45h1v2h-1zM41 45h6v1h-6zM42 46h9v1h-9zM52 46h1v2h-1zM44 47h7v1h-7zM37 48h2v1h-2zM40 48h3v1h-3zM45 48h4v1h-4zM36 49h1v1h-1zM38 49h2v1h-2zM41 49h2v2h-2zM37 50h2v1h-2zM40 50h1v1h-1zM40 52h4v3h-4zM44 54h1v10h-1zM27 55h4v1h-4zM41 55h3v4h-3zM31 56h1v1h-1zM45 57h1v8h-1zM42 59h2v3h-2zM27 61h1v2h-1zM46 61h1v5h-1zM43 62h1v1h-1zM47 64h1v2h-1zM29 65h1v1h-1zM42 65h1v7h-1zM30 66h1v2h-1zM41 66h1v1h-1zM29 67h1v6h-1zM36 67h1v10h-1zM38 67h1v1h-1zM28 68h1v9h-1zM43 68h1v8h-1zM48 69h1v3h-1zM27 70h1v6h-1zM35 72h1v4h-1zM44 72h1v5h-1zM49 72h1v3h-1zM26 74h1v4h-1zM45 75h1v3h-1zM50 75h1v3h-1zM25 76h1v1h-1zM29 76h1v1h-1zM33 76h1v1h-1zM37 76h1v1h-1zM41 76h1v1h-1zM49 76h1v1h-1zM27 77h1v1h-1zM35 77h1v1h-1zM51 78h1v2h-1zM22 79h2v1h-2zM25 79h3v1h-3zM29 79h3v1h-3zM33 79h3v1h-3zM37 79h3v1h-3zM41 79h3v1h-3zM45 79h3v1h-3zM49 79h2v1h-2zM43 80h2v2h-2zM36 81h7v1h-7z"/>
+            <path fill="#F1EFF9" d="M32 23h2v13h-2zM30 24h2v5h-2zM41 24h1v2h-1zM28 25h2v5h-2zM42 25h1v2h-1zM27 26h1v5h-1zM43 27h1v1h-1zM43 32h1v1h-1zM43 34h1v1h-1zM43 36h1v1h-1zM43 38h1v1h-1zM27 39h6v2h-6zM26 40h1v1h-1zM33 40h3v2h-3zM43 40h1v1h-1zM30 41h3v1h-3zM36 41h1v2h-1zM35 42h1v1h-1zM28 43h4v3h-4zM40 43h2v2h-2zM39 44h1v1h-1zM42 44h7v1h-7zM53 44h1v4h-1zM37 45h1v2h-1zM47 45h4v1h-4zM52 45h1v1h-1zM43 49h1v3h-1zM31 51h1v5h-1zM33 58h1v3h-1zM27 60h1v1h-1zM32 60h1v3h-1zM28 61h1v5h-1zM29 62h3v2h-3zM26 63h1v1h-1zM27 64h1v2h-1zM29 64h2v1h-2zM32 65h1v7h-1zM41 67h1v3h-1zM31 68h1v8h-1zM37 69h1v7h-1zM38 70h1v8h-1zM39 71h1v5h-1zM49 71h1v1h-1zM42 72h1v4h-1zM29 73h1v2h-1zM30 76h1v2h-1zM31 77h1v1h-1zM37 77h1v1h-1zM39 77h1v1h-1zM43 77h1v1h-1zM36 80h3v1h-3z"/>
+            <path fill="#FFFFFF" d="M36 20h6v1h-6zM31 21h9v2h-9zM41 21h2v1h-2zM30 22h1v2h-1zM40 22h1v5h-1zM43 22h2v4h-2zM29 23h1v2h-1zM31 23h1v1h-1zM34 23h6v1h-6zM41 23h2v1h-2zM45 23h1v2h-1zM34 24h3v4h-3zM38 24h2v3h-2zM42 24h1v1h-1zM41 26h1v1h-1zM44 26h1v1h-1zM38 27h1v1h-1zM26 28h1v5h-1zM34 28h2v2h-2zM37 28h1v1h-1zM34 30h1v10h-1zM36 31h2v1h-2zM37 33h2v1h-2zM41 34h2v3h-2zM35 35h4v1h-4zM27 36h7v3h-7zM35 36h1v4h-1zM38 36h3v1h-3zM36 37h3v1h-3zM44 37h1v1h-1zM36 38h1v2h-1zM26 39h1v1h-1zM33 39h1v1h-1zM37 39h1v1h-1zM45 39h1v5h-1zM37 41h2v1h-2zM46 41h4v3h-4zM43 42h2v2h-2zM50 42h3v1h-3zM36 43h2v1h-2zM42 43h1v1h-1zM50 43h1v2h-1zM52 43h2v1h-2zM38 44h1v2h-1zM49 44h1v1h-1zM52 44h1v1h-1zM27 46h5v5h-5zM36 48h1v1h-1zM39 48h1v1h-1zM36 50h1v1h-1zM39 50h1v1h-1zM26 51h5v4h-5zM36 52h4v13h-4zM44 53h1v1h-1zM26 55h1v1h-1zM40 55h1v10h-1zM45 56h1v1h-1zM35 57h1v6h-1zM34 58h1v4h-1zM41 59h1v5h-1zM46 59h1v2h-1zM28 60h1v1h-1zM33 61h1v1h-1zM42 62h1v1h-1zM27 63h1v1h-1zM43 63h1v1h-1zM47 63h1v1h-1zM31 65h1v3h-1zM37 65h3v2h-3zM26 66h2v1h-2zM47 66h2v1h-2zM26 67h1v1h-1zM48 67h1v1h-1zM30 68h1v8h-1zM40 68h1v9h-1zM39 69h1v2h-1zM41 70h1v6h-1zM29 75h1v1h-1zM42 76h1v2h-1zM29 77h1v1h-1zM41 77h1v1h-1zM39 80h4v1h-4z"/>
+            <path fill="#E6CAD6" d="M44 31h1v1h-1zM40 34h1v1h-1zM39 35h1v1h-1zM31 58h1v1h-1zM30 60h1v1h-1z"/>
+            <path fill="#FCF0F4" d="M39 27h4v1h-4zM44 27h1v4h-1zM38 28h3v5h-3zM45 29h1v1h-1zM41 30h3v2h-3zM41 32h2v2h-2zM39 33h2v1h-2zM40 35h1v1h-1zM28 57h5v1h-5zM28 58h3v2h-3zM32 58h1v2h-1zM31 59h1v3h-1zM29 60h1v2h-1zM30 61h1v1h-1z"/>
+            <path fill="#9A1034" d="M41 29h1v1h-1zM39 37h1v2h-1zM42 37h1v1h-1zM40 38h2v1h-2z"/>
+            <path class="eye" fill="#D61345" d="M42 29h1v1h-1zM40 37h1v1h-1z"/>
+            <path class="eye" fill="#FF85A6" d="M43 29h1v1h-1z"/>
+            <path fill="#DAA556" d="M41 37h1v1h-1zM42 38h1v1h-1z"/>
+          </g>
+          <g class="shira-eye">
+            <path fill="#D61345" d="M41 29h2v1h-2z"/>
+            <path fill="#FFFFFF" d="M43 29h1v1h-1z"/>
+          </g>
+          <g class="shira-scythe">
+            <path fill="#181224" d="M47 0h3v1h-3zM46 1h1v1h-1zM50 1h1v1h-1zM45 2h1v1h-1zM51 2h2v1h-2zM46 3h1v1h-1zM53 3h1v1h-1zM47 4h1v2h-1zM54 4h1v1h-1zM55 5h1v1h-1zM48 6h1v3h-1zM56 6h1v2h-1zM34 8h14v1h-14zM49 8h1v1h-1zM57 8h10v1h-10zM28 9h6v1h-6zM67 9h6v1h-6zM27 10h1v1h-1zM53 10h1v5h-1zM73 10h3v1h-3zM28 11h6v1h-6zM76 11h3v1h-3zM34 12h4v1h-4zM52 12h1v1h-1zM79 12h3v1h-3zM38 13h2v1h-2zM41 13h1v1h-1zM51 13h1v1h-1zM82 13h3v1h-3zM40 14h1v1h-1zM42 14h1v1h-1zM44 14h1v1h-1zM48 14h1v1h-1zM50 14h1v1h-1zM54 14h1v1h-1zM85 14h2v1h-2zM43 15h1v1h-1zM45 15h1v1h-1zM47 15h1v1h-1zM49 15h1v1h-1zM52 15h1v2h-1zM87 15h2v1h-2zM46 16h1v1h-1zM62 16h5v1h-5zM89 16h2v1h-2zM51 17h1v3h-1zM63 17h1v2h-1zM67 17h3v1h-3zM91 17h1v1h-1zM70 18h3v1h-3zM92 18h2v1h-2zM64 19h1v1h-1zM73 19h6v1h-6zM94 19h1v1h-1zM52 20h1v1h-1zM63 20h1v1h-1zM79 20h3v1h-3zM83 20h1v1h-1zM95 20h2v1h-2zM53 21h1v1h-1zM60 21h3v1h-3zM82 21h1v1h-1zM84 21h2v1h-2zM97 21h1v1h-1zM54 22h2v1h-2zM59 22h1v1h-1zM86 22h3v1h-3zM98 22h1v1h-1zM54 23h1v61h-1zM58 23h1v61h-1zM89 23h1v1h-1zM99 23h1v1h-1zM90 24h3v1h-3zM100 24h1v1h-1zM93 25h1v1h-1zM101 25h1v1h-1zM94 26h2v1h-2zM102 26h1v1h-1zM96 27h1v1h-1zM103 27h1v1h-1zM97 28h2v1h-2zM104 28h1v1h-1zM99 29h2v1h-2zM105 29h1v1h-1zM101 30h1v1h-1zM106 30h1v1h-1zM102 31h1v1h-1zM107 31h1v2h-1zM103 32h2v1h-2zM105 33h2v1h-2zM55 84h3v1h-3z"/>
+            <path fill="#2C2636" d="M47 1h1v1h-1zM49 1h1v1h-1zM46 2h1v1h-1zM48 2h1v1h-1zM50 2h1v1h-1zM51 3h2v1h-2zM52 4h2v1h-2zM48 5h1v1h-1zM50 5h1v1h-1zM53 5h2v1h-2zM51 6h1v1h-1zM54 6h2v2h-2zM49 7h1v1h-1zM52 7h1v5h-1zM50 8h1v1h-1zM53 8h1v2h-1zM55 8h2v3h-2zM34 9h6v1h-6zM54 9h1v5h-1zM57 9h10v1h-10zM40 10h12v1h-12zM57 10h1v1h-1zM63 10h10v1h-10zM34 11h12v1h-12zM48 11h2v1h-2zM51 11h1v2h-1zM55 11h1v4h-1zM60 11h2v1h-2zM70 11h6v1h-6zM38 12h6v1h-6zM47 12h1v1h-1zM50 12h1v2h-1zM56 12h3v3h-3zM66 12h3v1h-3zM74 12h3v2h-3zM42 13h1v1h-1zM45 13h2v1h-2zM49 13h1v2h-1zM60 13h5v1h-5zM69 13h5v1h-5zM77 13h2v1h-2zM43 14h1v1h-1zM45 14h1v1h-1zM59 14h4v1h-4zM64 14h3v1h-3zM46 15h1v1h-1zM55 23h3v1h-3zM57 24h1v1h-1zM55 25h2v1h-2zM55 27h1v1h-1zM57 27h1v1h-1zM55 30h1v1h-1zM57 30h1v1h-1zM55 33h1v1h-1zM57 33h1v1h-1zM55 36h1v1h-1zM57 36h1v1h-1z"/>
+            <path fill="#5E5670" d="M47 2h1v2h-1zM48 3h1v2h-1zM49 4h1v3h-1zM50 6h1v2h-1zM51 7h1v3h-1zM40 9h11v1h-11zM38 10h2v1h-2zM58 10h5v1h-5zM46 11h2v1h-2zM62 11h8v1h-8zM44 12h3v1h-3zM69 12h5v1h-5zM40 13h1v1h-1zM43 13h2v1h-2zM59 13h1v1h-1z"/>
+            <path fill="#B4B0C2" d="M49 2h1v2h-1zM50 3h1v2h-1zM51 4h1v2h-1zM52 5h1v2h-1zM53 6h1v2h-1zM54 8h1v1h-1zM29 10h9v1h-9zM50 11h1v1h-1zM56 11h4v1h-4zM48 12h2v1h-2zM59 12h7v1h-7zM47 13h2v1h-2zM65 13h4v1h-4zM46 14h2v1h-2z"/>
+            <path fill="#FFFFFF" d="M48 1h1v1h-1zM28 10h1v1h-1zM67 16h3v1h-3zM70 17h3v1h-3zM74 17h1v2h-1zM59 18h1v1h-1zM73 18h1v1h-1zM75 18h5v1h-5zM79 19h3v1h-3zM83 19h1v1h-1zM82 20h1v1h-1zM84 20h4v1h-4zM87 21h2v1h-2zM89 22h1v1h-1zM91 22h1v2h-1zM90 23h1v1h-1zM92 23h1v1h-1zM93 24h2v1h-2zM95 25h1v1h-1zM96 26h1v1h-1zM98 26h1v2h-1zM97 27h1v1h-1zM99 27h2v1h-2zM100 28h2v1h-2z"/>
+            <path fill="#721028" d="M54 17h8v1h-8zM53 20h9v1h-9zM54 21h6v1h-6zM56 22h3v1h-3zM55 24h1v1h-1zM57 25h1v2h-1zM57 28h1v2h-1zM57 31h1v2h-1zM57 34h1v2h-1zM57 37h1v1h-1z"/>
+            <path fill="#BE183A" d="M81 14h2v1h-2zM53 15h5v2h-5zM82 15h3v1h-3zM58 16h4v1h-4zM72 16h1v1h-1zM84 16h2v1h-2zM52 17h2v3h-2zM62 17h1v2h-1zM86 17h2v1h-2zM54 18h4v1h-4zM60 18h2v1h-2zM81 18h1v1h-1zM88 18h2v1h-2zM63 19h1v1h-1zM91 19h1v1h-1zM62 20h1v1h-1zM92 20h2v1h-2zM89 21h1v1h-1zM93 21h2v1h-2zM96 25h1v1h-1z"/>
+            <path class="eye" fill="#E11D48" d="M71 15h1v1h-1zM85 15h1v1h-1zM86 16h3v1h-3zM80 17h1v1h-1zM88 17h3v1h-3zM90 18h2v1h-2zM54 19h9v1h-9zM92 19h2v1h-2zM88 20h1v1h-1zM94 20h1v1h-1zM95 21h1v2h-1zM92 22h1v1h-1zM96 22h2v2h-2zM98 23h1v2h-1zM95 24h1v1h-1zM97 24h1v1h-1zM99 24h1v2h-1zM100 25h1v2h-1zM101 26h1v2h-1zM102 27h1v3h-1zM103 28h1v3h-1zM104 29h1v2h-1zM105 30h1v2h-1zM106 31h1v2h-1z"/>
+            <path fill="#F2A8B6" d="M63 14h1v1h-1zM76 14h1v1h-1zM77 15h3v1h-3zM79 16h4v1h-4zM73 17h1v1h-1zM82 17h4v1h-4zM85 18h3v1h-3zM82 19h1v1h-1zM88 19h3v1h-3zM90 20h2v1h-2zM91 21h2v1h-2zM90 22h1v1h-1zM93 22h2v1h-2zM94 23h2v1h-2zM96 24h1v1h-1zM97 25h2v1h-2zM97 26h1v1h-1zM99 26h1v1h-1z"/>
+            <path fill="#FFE0E8" d="M77 12h2v1h-2zM79 13h3v1h-3zM67 14h9v1h-9zM77 14h4v1h-4zM83 14h2v1h-2zM58 15h13v1h-13zM72 15h5v1h-5zM80 15h2v1h-2zM86 15h1v1h-1zM70 16h2v1h-2zM73 16h6v1h-6zM83 16h1v1h-1zM75 17h5v1h-5zM81 17h1v1h-1zM58 18h1v1h-1zM80 18h1v1h-1zM82 18h3v1h-3zM84 19h4v1h-4zM89 20h1v1h-1zM86 21h1v1h-1zM90 21h1v1h-1zM96 21h1v1h-1zM93 23h1v1h-1zM94 25h1v1h-1zM99 28h1v1h-1zM101 29h1v1h-1zM102 30h1v1h-1zM103 31h2v1h-2zM105 32h1v1h-1z"/>
+            <path fill="#A85C5C" d="M56 24h1v1h-1zM56 26h1v12h-1zM57 38h1v13h-1zM57 52h1v1h-1zM57 54h1v1h-1zM57 56h1v1h-1zM57 58h1v1h-1zM57 60h1v1h-1z"/>
+            <path fill="#D68C84" d="M55 26h1v1h-1zM55 28h1v2h-1zM55 31h1v2h-1zM55 34h1v2h-1zM55 37h1v1h-1zM56 38h1v12h-1zM56 51h2v1h-2zM56 53h2v1h-2zM56 55h2v1h-2zM56 57h2v1h-2zM56 59h2v1h-2zM56 61h2v1h-2zM57 62h1v22h-1z"/>
+            <path fill="#ECBCB2" d="M55 38h1v12h-1zM56 50h1v1h-1zM55 51h1v1h-1zM56 52h1v1h-1zM55 53h1v1h-1zM56 54h1v1h-1zM55 55h1v1h-1zM56 56h1v1h-1zM55 57h1v1h-1zM56 58h1v1h-1zM55 59h1v1h-1zM56 60h1v1h-1zM55 61h1v1h-1zM56 62h1v22h-1z"/>
+            <path fill="#FAECE8" d="M55 50h1v1h-1zM55 52h1v1h-1zM55 54h1v1h-1zM55 56h1v1h-1zM55 58h1v1h-1zM55 60h1v1h-1zM55 62h1v22h-1z"/>
+            <path fill="#2E1E44" d="M53 43h5v1h-5zM52 44h1v3h-1zM58 44h1v3h-1zM53 47h5v1h-5z"/>
+            <path fill="#E6CAD6" d="M55 45h1v1h-1zM57 45h1v1h-1zM53 46h1v1h-1z"/>
+            <path fill="#FCF0F4" d="M53 44h5v1h-5zM53 45h2v1h-2zM56 45h1v2h-1zM54 46h2v1h-2zM57 46h1v1h-1z"/>
+            <g class="scythe-arc">
+              <rect x="92" y="14" width="14" height="3" fill="#E11D48" opacity="0.72"/>
+              <rect x="102" y="20" width="8" height="16" fill="#D61345" opacity="0.68"/>
+              <rect x="98" y="34" width="6" height="12" fill="#FFFFFF" opacity="0.78"/>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- Charging Mini-Me Spider Swarm -->
+      <g class="swarm">
+        <rect x="134" y="131" width="6" height="4" fill="#241433"/>
+        <rect x="135" y="132" width="4" height="2" fill="#FFFFFF"/>
+        <rect x="138" y="133" width="1" height="1" fill="#FF1E56"/>
+        <rect x="120" y="132" width="5" height="4" fill="#241433"/>
+        <rect x="121" y="133" width="3" height="2" fill="#FAF7FC"/>
+        <rect x="146" y="126" width="5" height="4" fill="#241433"/>
+        <rect x="147" y="127" width="3" height="2" fill="#FFFFFF"/>
+        <rect x="108" y="131" width="5" height="4" fill="#241433"/>
+        <rect x="109" y="132" width="3" height="2" fill="#F3EFF7"/>
+      </g>
+
+      <!-- ==================== CAMEO 1: HIGH-RES 32-BIT DEMON LORD ARIEL ==================== -->
+      <g class="ariel-rift">
+        <rect x="160" y="92" width="20" height="44" fill="#3B0764" opacity="0.55"/>
+        <rect x="163" y="95" width="14" height="38" fill="#9D174D" opacity="0.65"/>
+        <rect x="166" y="98" width="8" height="32" fill="#12071A" opacity="0.9"/>
+        <rect x="162" y="92" width="16" height="2" fill="#FF66B2"/>
+        <rect x="162" y="134" width="16" height="2" fill="#FF66B2"/>
+      </g>
+      <g class="ariel">
+        <g transform="translate(158, 109) scale(0.55)">
+          <g><path fill="#09040F" d="M17 4h8v1h-8zM15 5h2v1h-2zM25 5h2v1h-2zM14 6h1v1h-1zM27 6h1v1h-1zM13 7h1v1h-1zM28 7h1v5h-1zM12 8h1v1h-1zM11 9h1v2h-1zM10 11h1v2h-1zM27 12h1v1h-1zM9 13h1v1h-1zM16 13h2v1h-2zM24 13h2v1h-2zM8 14h1v1h-1zM12 14h2v1h-2zM26 14h2v1h-2zM7 15h1v1h-1zM11 15h1v1h-1zM28 15h1v1h-1zM6 16h1v1h-1zM10 16h1v2h-1zM29 16h1v2h-1zM5 17h1v2h-1zM9 17h1v1h-1zM8 18h1v1h-1zM11 18h3v1h-3zM26 18h3v1h-3zM4 19h1v3h-1zM7 19h1v3h-1zM12 19h1v27h-1zM27 19h1v4h-1zM3 22h1v3h-1zM6 22h1v3h-1zM13 22h1v1h-1zM26 22h1v1h-1zM14 23h1v7h-1zM25 23h1v24h-1zM2 25h1v4h-1zM5 25h1v4h-1zM19 28h2v1h-2zM1 29h1v7h-1zM4 29h1v17h-1zM15 29h4v1h-4zM21 29h4v1h-4zM15 30h1v19h-1zM19 30h1v17h-1zM21 30h1v19h-1zM2 36h2v1h-2zM5 46h7v1h-7zM20 46h1v3h-1zM26 46h1v3h-1zM16 48h4v1h-4zM22 48h4v1h-4z"/>
+          <path fill="#150F1E" d="M17 5h8v1h-8zM15 6h2v1h-2zM18 6h6v1h-6zM26 6h1v1h-1zM14 7h2v1h-2zM27 7h1v1h-1zM13 8h2v1h-2zM16 8h1v1h-1zM12 9h2v2h-2zM15 9h1v5h-1zM11 11h2v2h-2zM14 11h1v3h-1zM10 13h2v1h-2zM13 13h1v1h-1zM9 14h2v1h-2zM8 15h2v1h-2zM7 16h2v1h-2zM6 17h2v2h-2zM5 19h2v3h-2zM4 22h2v3h-2zM3 25h2v4h-2zM2 29h2v7h-2z"/>
+          <path fill="#2D2140" d="M17 6h1v1h-1zM24 6h1v1h-1zM16 7h1v1h-1zM15 8h1v1h-1zM14 9h1v2h-1zM13 11h1v2h-1zM12 13h1v1h-1zM11 14h1v1h-1zM10 15h1v1h-1zM9 16h1v1h-1zM8 17h1v1h-1z"/>
+          <path fill="#FFFFFF" d="M25 6h1v4h-1zM26 7h1v6h-1zM27 8h1v4h-1zM14 14h12v1h-12zM12 15h4v1h-4zM18 15h4v2h-4zM24 15h4v1h-4zM11 16h2v1h-2zM14 16h4v1h-4zM22 16h4v1h-4zM27 16h2v1h-2zM12 17h2v1h-2zM26 17h2v1h-2z"/>
+          <path fill="#F5C542" d="M17 7h8v1h-8zM14 17h12v1h-12zM13 21h14v1h-14zM15 25h10v1h-10zM16 32h3v1h-3zM5 45h7v1h-7z"/>
+          <path fill="#FFF1F6" d="M17 8h8v2h-8zM16 9h1v4h-1zM17 10h1v3h-1zM20 10h2v4h-2zM24 10h2v3h-2zM18 11h2v1h-2zM22 11h2v1h-2zM19 12h1v2h-1zM22 12h1v2h-1zM18 13h1v1h-1zM23 13h1v1h-1zM14 22h2v1h-2zM17 22h6v1h-6zM24 22h2v1h-2zM15 23h2v2h-2zM18 23h4v2h-4zM23 23h2v2h-2zM16 30h2v2h-2zM22 30h2v4h-2zM16 33h2v1h-2z"/>
+          <path class="eye" fill="#FF3B9A" d="M18 10h2v1h-2zM22 10h2v1h-2zM5 44h7v1h-7z"/>
+          <path fill="#EBC8D8" d="M18 12h1v1h-1zM23 12h1v1h-1zM16 22h1v1h-1zM23 22h1v1h-1zM17 23h1v2h-1zM22 23h1v2h-1zM18 30h1v2h-1zM24 30h1v4h-1zM18 33h1v1h-1z"/>
+          <path fill="#DFD5EC" d="M16 15h2v1h-2zM22 15h2v1h-2zM13 16h1v1h-1zM26 16h1v1h-1zM11 17h1v1h-1zM28 17h1v1h-1z"/>
+          <path fill="#181224" d="M9 18h1v4h-1zM14 18h2v1h-2zM17 18h6v3h-6zM24 18h2v1h-2zM8 19h1v6h-1zM13 19h2v2h-2zM16 19h1v2h-1zM23 19h1v2h-1zM25 19h2v2h-2zM7 22h1v7h-1zM6 25h1v19h-1zM15 26h2v3h-2zM18 26h4v2h-4zM23 26h2v3h-2zM18 28h1v1h-1zM21 28h1v1h-1zM5 29h1v15h-1zM16 34h2v14h-2zM22 34h2v14h-2zM18 47h2v1h-2zM24 47h2v1h-2z"/>
+          <path fill="#9D174D" d="M10 18h1v26h-1zM11 19h1v25h-1zM9 22h1v22h-1zM8 25h1v19h-1zM7 29h1v15h-1z"/>
+          <path fill="#2F2347" d="M16 18h1v1h-1zM23 18h1v1h-1zM15 19h1v2h-1zM24 19h1v2h-1zM17 26h1v3h-1zM22 26h1v3h-1zM18 34h1v13h-1zM24 34h1v13h-1z"/></g>
+          <g><path fill="#09040F" d="M27 16h7v1h-7zM38 16h5v1h-5zM26 17h1v2h-1zM34 17h1v1h-1zM37 17h1v1h-1zM43 17h1v1h-1zM35 18h2v2h-2zM44 18h1v2h-1zM27 19h6v1h-6zM37 20h1v1h-1zM43 20h1v1h-1zM38 21h5v1h-5z"/>
+          <path fill="#181224" d="M27 17h2v2h-2zM30 17h4v1h-4zM29 18h4v1h-4z"/>
+          <path fill="#2F2347" d="M29 17h1v1h-1z"/>
+          <path class="eye" fill="#FF3B9A" d="M38 17h5v1h-5zM37 18h2v2h-2zM42 18h2v2h-2zM38 20h5v1h-5z"/>
+          <path fill="#FFF1F6" d="M33 18h2v2h-2z"/>
+          <path fill="#0D0514" d="M39 18h3v2h-3z"/></g>
+        </g>
+      </g>
+      <g class="ariel-blast">
+        <rect x="186" y="111" width="14" height="10" fill="#FF4DA6" opacity="0.78"/>
+        <rect x="188" y="113" width="10" height="6" fill="#1A0524"/>
+        <rect x="191" y="114" width="4" height="4" fill="#FF85C8"/>
+      </g>
+      <g class="ariel-boom">
+        <rect x="334" y="104" width="20" height="20" fill="#FF4DA6" opacity="0.6"/>
+        <rect x="338" y="108" width="12" height="12" fill="#1A0524"/>
+        <rect x="341" y="111" width="6" height="6" fill="#FFFFFF"/>
+      </g>
+
+      <!-- ==================== CAMEO 2A: HIGH-RES 32-BIT SOPHIA KEREN ==================== -->
+      <g class="sophia-rift">
+        <rect x="158" y="92" width="20" height="44" fill="#590D22" opacity="0.55"/>
+        <rect x="162" y="96" width="12" height="36" fill="#120612" opacity="0.88"/>
+        <rect x="160" y="92" width="16" height="2" fill="#FF4D6D"/>
+      </g>
+      <g class="sophia">
+        <g transform="translate(154, 108) scale(0.55)">
+          <g><path fill="#1A0D26" d="M11 2h14v1h-14zM9 3h2v1h-2zM25 3h2v1h-2zM8 4h1v1h-1zM27 4h1v1h-1zM7 5h1v3h-1zM28 5h1v3h-1zM10 6h1v6h-1zM25 6h1v6h-1zM8 8h2v1h-2zM26 8h2v1h-2zM9 12h1v1h-1zM14 12h1v1h-1zM21 12h1v1h-1zM26 12h1v2h-1zM8 13h1v1h-1zM12 13h1v1h-1zM15 13h1v1h-1zM20 13h1v1h-1zM23 13h1v1h-1zM7 14h1v1h-1zM11 14h1v1h-1zM24 14h2v1h-2zM6 15h1v1h-1zM10 15h1v1h-1zM25 15h1v1h-1zM5 16h1v12h-1zM9 16h1v13h-1zM26 16h1v26h-1zM12 22h1v20h-1zM23 22h1v20h-1zM6 28h3v1h-3zM8 29h1v13h-1zM13 30h2v1h-2zM17 30h2v21h-2zM21 30h2v1h-2zM14 31h1v18h-1zM21 31h1v18h-1zM9 42h3v1h-3zM24 42h2v1h-2zM13 49h1v2h-1zM22 49h1v2h-1zM14 50h3v1h-3zM19 50h3v1h-3z"/>
+          <path fill="#F7F1E3" d="M11 3h14v1h-14zM9 4h2v1h-2zM12 4h12v1h-12zM25 4h2v1h-2zM8 5h2v1h-2zM26 5h2v1h-2zM14 15h2v4h-2zM20 15h2v4h-2zM13 16h1v3h-1zM22 16h1v1h-1zM16 17h4v2h-4zM15 20h6v2h-6zM14 22h1v8h-1zM16 22h4v2h-4zM21 22h1v2h-1zM17 24h2v6h-2zM20 24h1v6h-1zM13 26h1v4h-1zM22 26h1v4h-1zM15 28h2v2h-2zM19 28h1v2h-1zM21 28h1v2h-1zM9 29h2v13h-2zM24 29h2v13h-2zM15 42h2v2h-2zM19 42h2v2h-2z"/>
+          <path fill="#E0D4BA" d="M11 4h1v1h-1zM24 4h1v1h-1zM10 5h1v1h-1zM25 5h1v1h-1zM22 17h1v2h-1zM14 20h1v2h-1zM21 20h1v2h-1zM15 22h1v6h-1zM20 22h1v2h-1zM21 24h1v4h-1zM11 29h1v13h-1z"/>
+          <path fill="#E0B354" d="M11 5h14v1h-14zM17 14h2v1h-2z"/>
+          <path fill="#181221" d="M8 6h2v2h-2zM26 6h2v2h-2zM15 36h2v6h-2zM19 36h2v6h-2z"/>
+          <path fill="#DDD2AA" d="M11 6h14v1h-14zM11 7h1v5h-1zM13 7h10v1h-10zM24 7h1v3h-1zM13 8h1v5h-1zM22 8h1v2h-1zM23 10h1v1h-1zM22 11h1v2h-1zM24 11h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM23 12h1v1h-1zM25 12h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM24 13h1v1h-1z"/>
+          <path fill="#BCAE84" d="M12 7h1v5h-1zM23 7h1v3h-1zM24 10h1v1h-1zM23 11h1v1h-1zM11 12h1v1h-1zM24 12h1v1h-1zM10 13h1v1h-1zM25 13h1v1h-1z"/>
+          <path fill="#FFF2F6" d="M14 8h8v2h-8zM14 10h3v2h-3zM18 10h2v3h-2zM22 10h1v1h-1zM17 11h1v2h-1zM20 11h2v1h-2zM15 12h2v1h-2zM20 12h1v1h-1zM15 30h2v6h-2zM19 30h2v6h-2z"/>
+          <path class="eye" fill="#FF1E56" d="M17 10h1v1h-1zM20 10h2v1h-2z"/>
+          <path fill="#6D28D9" d="M13 13h2v2h-2zM21 13h2v2h-2zM8 14h2v1h-2zM12 14h1v8h-1zM23 14h1v8h-1zM7 15h2v1h-2zM11 15h1v1h-1zM13 15h1v1h-1zM22 15h1v1h-1zM24 15h1v11h-1zM6 16h2v12h-2zM25 16h1v10h-1z"/>
+          <path fill="#E11D48" d="M16 13h4v1h-4zM15 14h2v1h-2zM19 14h2v1h-2zM17 15h2v2h-2zM15 45h2v1h-2zM19 45h2v1h-2z"/>
+          <path fill="#8B5CF6" d="M10 14h1v1h-1zM9 15h1v1h-1zM8 16h1v12h-1z"/>
+          <path fill="#FFFFFF" d="M16 15h1v2h-1zM19 15h1v2h-1z"/>
+          <path fill="#4C1D95" d="M10 16h2v10h-2z"/>
+          <path fill="#9F1239" d="M13 19h10v1h-10zM13 20h1v6h-1zM22 20h1v6h-1zM10 26h2v3h-2zM24 26h2v3h-2zM15 44h2v1h-2zM19 44h2v1h-2zM15 46h2v4h-2zM19 46h2v4h-2zM14 49h1v1h-1zM21 49h1v1h-1z"/>
+          <path fill="#C4B393" d="M16 24h1v4h-1zM19 24h1v4h-1z"/></g>
+          <g class="sophia-sword"><path fill="#1A0D26" d="M28 15h3v1h-3zM27 16h1v6h-1zM31 16h1v6h-1zM17 17h8v1h-8zM33 17h21v1h-21zM16 18h1v2h-1zM25 18h2v1h-2zM32 18h1v3h-1zM54 18h2v1h-2zM56 19h1v1h-1zM17 20h8v1h-8zM55 20h1v1h-1zM33 21h22v1h-22zM28 22h3v1h-3z"/>
+          <path fill="#E0B354" d="M28 16h3v1h-3zM28 17h1v5h-1zM30 17h1v5h-1zM29 21h1v1h-1z"/>
+          <path class="eye" fill="#FF1E56" d="M29 17h1v4h-1z"/>
+          <path fill="#F7F1E3" d="M17 18h2v2h-2zM20 18h5v2h-5zM19 19h1v1h-1z"/>
+          <path fill="#E0D4BA" d="M19 18h1v1h-1z"/>
+          <path fill="#FFFFFF" d="M33 18h21v1h-21zM25 19h2v2h-2zM55 19h1v1h-1z"/>
+          <path fill="#E2E8F0" d="M33 19h22v1h-22z"/>
+          <path fill="#94A3B8" d="M33 20h22v1h-22z"/></g>
+        </g>
+      </g>
+      <g class="sophia-wave">
+        <rect x="192" y="108" width="10" height="16" fill="#FF1E56" opacity="0.78"/>
+        <rect x="196" y="110" width="8" height="12" fill="#BAE6FD"/>
+        <rect x="200" y="112" width="4" height="8" fill="#FFFFFF"/>
+      </g>
+
+      <!-- ==================== RIGHT: HIGH-RES 32-BIT CANON GYUURI (CHARCOAL IRON, CRIMSON FUR & TATTERED WHITE COAT) ==================== -->
+      <g class="gyuuri">
+        <g transform="translate(324, 95) scale(0.49)">
+          <g class="gyuuri-cape">
+            <path fill="#121014" d="M69 23h10v1h-10zM68 24h1v7h-1zM79 24h2v1h-2zM81 25h1v2h-1zM82 26h1v1h-1zM83 27h1v2h-1zM84 28h1v1h-1zM85 29h1v2h-1zM86 30h1v1h-1zM69 31h1v15h-1zM87 31h1v2h-1zM88 32h1v1h-1zM89 33h1v2h-1zM90 34h1v1h-1zM91 35h1v2h-1zM92 36h1v1h-1zM93 37h1v2h-1zM94 39h1v1h-1zM95 40h1v1h-1zM96 41h1v1h-1zM97 42h1v2h-1zM98 44h1v1h-1zM99 45h1v1h-1zM70 46h1v15h-1zM100 46h1v1h-1zM101 47h1v1h-1zM99 48h2v1h-2zM97 49h2v1h-2zM95 50h2v1h-2zM97 51h1v2h-1zM98 52h1v1h-1zM99 53h1v2h-1zM100 54h1v1h-1zM101 55h1v2h-1zM100 57h1v1h-1zM95 58h5v1h-5zM93 59h2v1h-2zM94 60h1v2h-1zM71 61h1v7h-1zM95 62h1v2h-1zM96 64h1v2h-1zM87 65h1v1h-1zM86 66h1v2h-1zM88 66h6v1h-6zM97 66h1v1h-1zM94 67h3v1h-3zM72 68h1v1h-1zM85 68h1v2h-1zM73 69h2v1h-2zM75 70h2v1h-2zM84 70h1v2h-1zM77 71h2v1h-2zM79 72h2v1h-2zM83 72h1v1h-1zM81 73h2v1h-2z"/>
+            <path fill="#440C14" d="M69 24h1v7h-1zM75 24h4v1h-4zM70 25h2v21h-2zM80 25h1v1h-1zM72 27h2v3h-2zM82 27h1v1h-1zM74 29h2v1h-2zM84 29h1v1h-1zM75 30h1v1h-1zM86 31h1v1h-1zM88 33h1v2h-1zM72 35h1v33h-1zM89 35h2v1h-2zM90 36h1v1h-1zM91 37h2v1h-2zM92 38h1v1h-1zM93 39h1v1h-1zM94 40h1v1h-1zM95 41h1v1h-1zM88 42h1v1h-1zM96 42h1v2h-1zM89 43h1v1h-1zM73 44h1v25h-1zM90 44h1v2h-1zM97 44h1v1h-1zM91 45h1v2h-1zM98 45h1v1h-1zM71 46h1v15h-1zM92 46h1v3h-1zM99 46h1v1h-1zM93 47h1v3h-1zM95 47h3v2h-3zM100 47h1v1h-1zM94 48h1v3h-1zM98 48h1v1h-1zM95 49h2v1h-2zM95 51h2v2h-2zM96 53h3v1h-3zM74 54h1v15h-1zM97 54h2v4h-2zM96 55h1v3h-1zM99 55h2v2h-2zM94 56h2v2h-2zM92 57h2v2h-2zM99 57h1v1h-1zM91 58h1v1h-1zM94 58h1v1h-1zM92 59h1v2h-1zM93 60h1v4h-1zM94 62h1v5h-1zM75 63h1v7h-1zM84 64h4v1h-4zM95 64h1v3h-1zM82 65h5v1h-5zM88 65h6v1h-6zM80 66h6v2h-6zM96 66h1v1h-1zM78 67h2v4h-2zM76 68h2v2h-2zM80 68h5v2h-5zM77 70h1v1h-1zM80 70h4v2h-4zM79 71h1v1h-1zM81 72h2v1h-2z"/>
+            <path fill="#70101C" d="M72 30h3v5h-3zM75 31h3v32h-3zM78 32h1v35h-1zM79 33h1v34h-1zM80 34h1v32h-1zM73 35h2v9h-2zM81 35h1v31h-1zM82 36h1v29h-1zM83 37h1v28h-1zM84 38h1v26h-1zM85 39h1v25h-1zM86 40h1v24h-1zM87 41h1v23h-1zM88 43h1v22h-1zM74 44h1v10h-1zM89 44h1v21h-1zM90 46h1v19h-1zM91 47h1v11h-1zM92 49h1v8h-1zM93 50h1v7h-1zM94 51h1v5h-1zM95 53h1v3h-1zM96 54h1v1h-1zM91 59h1v6h-1zM92 61h1v4h-1zM76 63h2v5h-2zM93 64h1v1h-1z"/>
+            <path fill="#A81628" d="M91 44h1v1h-1zM92 45h2v1h-2zM93 46h3v1h-3zM94 47h1v1h-1z"/>
+            <path fill="#26242A" d="M70 24h2v1h-2zM73 24h2v1h-2zM72 25h1v2h-1zM76 25h4v1h-4zM73 26h1v1h-1zM77 26h4v1h-4zM74 27h1v2h-1zM79 27h3v1h-3zM75 28h1v1h-1zM80 28h3v1h-3zM76 29h2v2h-2zM81 29h3v1h-3zM78 30h1v2h-1zM82 30h3v1h-3zM79 31h1v2h-1zM83 31h3v1h-3zM80 32h1v2h-1zM84 32h3v1h-3zM81 33h1v2h-1zM85 33h3v1h-3zM82 34h2v2h-2zM86 34h2v1h-2zM84 35h1v3h-1zM87 35h2v1h-2zM83 36h1v1h-1zM85 36h1v3h-1zM88 36h2v1h-2zM86 37h1v3h-1zM89 37h2v1h-2zM87 38h1v3h-1zM90 38h2v1h-2zM88 39h2v3h-2zM91 39h2v1h-2zM90 40h1v4h-1zM93 40h1v1h-1zM91 41h1v3h-1zM94 41h1v1h-1zM89 42h1v1h-1zM92 42h1v3h-1zM95 42h1v1h-1zM93 43h1v2h-1zM94 44h2v2h-2zM96 45h2v2h-2zM98 46h1v2h-1zM99 47h1v1h-1z"/>
+            <path fill="#403D46" d="M72 24h1v1h-1zM73 25h2v1h-2zM74 26h2v1h-2zM75 27h2v1h-2zM76 28h2v1h-2zM78 29h1v1h-1zM79 30h1v1h-1zM80 31h1v1h-1zM81 32h1v1h-1zM82 33h1v1h-1zM86 36h1v1h-1zM87 37h1v1h-1zM88 38h2v1h-2zM90 39h1v1h-1zM91 40h2v1h-2zM92 41h2v1h-2zM93 42h2v1h-2zM94 43h2v1h-2zM96 44h1v1h-1z"/>
+            <path fill="#66636E" d="M75 25h1v1h-1zM76 26h1v1h-1zM77 27h2v1h-2zM78 28h2v1h-2zM79 29h2v1h-2zM80 30h2v1h-2zM81 31h2v1h-2zM82 32h2v1h-2zM83 33h2v1h-2zM84 34h2v1h-2zM85 35h2v1h-2zM87 36h1v1h-1zM88 37h1v1h-1z"/>
+          </g>
+          <g>
+            <path fill="#121014" d="M59 1h1v1h-1zM72 1h1v1h-1zM58 2h1v1h-1zM60 2h1v2h-1zM71 2h1v1h-1zM73 2h1v2h-1zM57 3h1v5h-1zM70 3h1v2h-1zM61 4h1v5h-1zM74 4h1v8h-1zM69 5h1v4h-1zM65 7h1v1h-1zM56 8h1v4h-1zM63 8h2v1h-2zM66 8h1v1h-1zM62 9h1v1h-1zM64 9h2v1h-2zM67 9h2v1h-2zM55 10h1v1h-1zM75 10h1v1h-1zM54 11h1v1h-1zM76 11h1v1h-1zM55 12h1v1h-1zM57 12h1v1h-1zM73 12h1v1h-1zM75 12h1v1h-1zM56 13h1v2h-1zM74 13h1v2h-1zM57 14h1v1h-1zM73 14h1v1h-1zM55 15h1v1h-1zM58 15h1v1h-1zM72 15h1v1h-1zM75 15h1v1h-1zM56 16h1v1h-1zM74 16h1v1h-1zM57 17h3v1h-3zM72 17h2v1h-2zM59 18h1v2h-1zM61 18h2v1h-2zM65 18h2v1h-2zM71 18h1v3h-1zM55 19h4v1h-4zM74 19h4v1h-4zM54 20h1v2h-1zM72 20h2v1h-2zM78 20h1v1h-1zM79 21h1v2h-1zM53 22h1v1h-1zM52 23h1v1h-1zM80 23h1v1h-1zM51 24h1v1h-1zM81 24h1v1h-1zM52 25h1v9h-1zM80 25h1v5h-1zM79 30h1v11h-1zM51 34h1v2h-1zM50 36h1v2h-1zM49 38h1v6h-1zM80 41h1v7h-1zM59 42h1v5h-1zM73 42h1v6h-1zM55 43h4v1h-4zM50 44h5v1h-5zM56 46h3v1h-3zM52 47h4v1h-4zM51 48h1v1h-1zM78 48h2v1h-2zM50 49h1v1h-1zM78 49h1v2h-1zM49 50h1v2h-1zM60 50h1v2h-1zM79 51h1v2h-1zM48 52h1v4h-1zM80 53h1v2h-1zM81 55h1v3h-1zM47 56h1v4h-1zM82 58h1v2h-1zM46 60h1v3h-1zM83 60h1v2h-1zM84 62h1v2h-1zM45 63h1v4h-1zM85 64h1v2h-1zM86 66h1v3h-1zM44 67h1v4h-1zM48 68h1v2h-1zM77 69h1v2h-1zM85 69h1v1h-1zM47 70h1v1h-1zM49 70h1v2h-1zM84 70h1v1h-1zM45 71h2v1h-2zM75 71h2v1h-2zM78 71h2v1h-2zM83 71h1v1h-1zM50 72h1v1h-1zM53 72h1v6h-1zM75 72h1v1h-1zM79 72h1v1h-1zM82 72h1v1h-1zM51 73h2v1h-2zM61 73h1v10h-1zM76 73h1v5h-1zM80 73h2v1h-2zM62 74h1v1h-1zM63 75h1v1h-1zM67 75h2v2h-2zM64 76h1v1h-1zM65 77h2v1h-2zM68 77h1v1h-1zM52 78h1v1h-1zM67 78h1v1h-1zM77 78h1v5h-1zM50 79h2v1h-2zM66 79h1v1h-1zM49 80h1v1h-1zM65 80h1v1h-1zM48 81h1v2h-1zM64 81h1v2h-1zM49 83h12v1h-12zM65 83h12v1h-12z"/>
+            <path fill="#70101C" d="M57 28h19v1h-19z"/>
+            <path fill="#A81628" d="M56 20h2v1h-2zM59 20h1v2h-1zM75 20h3v1h-3zM57 21h2v1h-2zM71 21h5v1h-5zM78 21h1v1h-1zM60 22h1v1h-1zM70 22h3v1h-3zM54 23h1v3h-1zM62 23h2v1h-2zM67 23h4v1h-4zM78 23h1v3h-1zM52 24h2v1h-2zM55 24h2v4h-2zM63 24h7v4h-7zM76 24h2v4h-2zM79 24h2v1h-2zM53 25h1v1h-1zM57 25h3v3h-3zM62 25h1v3h-1zM70 25h1v3h-1zM73 25h3v3h-3zM79 25h1v1h-1zM60 26h2v2h-2zM71 26h2v2h-2zM54 27h1v1h-1zM78 27h1v1h-1zM56 28h1v1h-1zM76 28h1v1h-1zM62 29h3v1h-3zM67 29h3v1h-3z"/>
+            <path fill="#DC2638" d="M55 20h1v4h-1zM58 20h1v1h-1zM74 20h1v1h-1zM56 21h1v3h-1zM76 21h2v3h-2zM54 22h1v1h-1zM57 22h3v3h-3zM73 22h3v3h-3zM78 22h1v1h-1zM53 23h1v1h-1zM60 23h2v3h-2zM71 23h2v3h-2zM79 23h1v1h-1zM62 24h1v1h-1zM70 24h1v1h-1zM54 26h1v1h-1zM78 26h1v1h-1zM66 29h1v1h-1z"/>
+            <path fill="#26242A" d="M62 11h7v1h-7zM53 33h7v1h-7zM72 33h7v1h-7zM52 34h2v4h-2zM55 34h5v8h-5zM72 34h3v8h-3zM76 34h3v6h-3zM51 36h1v8h-1zM60 37h1v4h-1zM71 37h1v4h-1zM50 38h1v6h-1zM52 38h1v2h-1zM54 38h1v6h-1zM77 40h2v8h-2zM52 41h1v3h-1zM75 41h1v7h-1zM79 41h1v7h-1zM53 42h1v2h-1zM55 42h4v1h-4zM60 42h1v8h-1zM71 42h2v6h-2zM74 42h1v6h-1zM61 45h10v2h-10zM61 47h1v6h-1zM63 47h2v1h-2zM66 47h2v1h-2zM69 47h2v1h-2zM62 48h1v2h-1zM64 48h2v2h-2zM67 48h2v2h-2zM70 48h2v3h-2zM51 49h1v2h-1zM63 49h1v2h-1zM66 49h1v2h-1zM69 49h1v2h-1zM50 50h1v3h-1zM52 50h1v3h-1zM64 50h1v7h-1zM67 50h1v6h-1zM62 51h1v2h-1zM65 51h1v2h-1zM68 51h1v2h-1zM70 51h1v2h-1zM49 52h1v5h-1zM63 52h1v2h-1zM66 52h1v2h-1zM69 52h1v2h-1zM75 52h1v1h-1zM78 52h1v2h-1zM76 53h1v2h-1zM51 54h1v3h-1zM55 54h5v2h-5zM62 54h1v1h-1zM65 54h1v1h-1zM68 54h1v1h-1zM70 54h4v2h-4zM79 54h1v3h-1zM66 55h1v2h-1zM69 55h1v1h-1zM77 55h1v2h-1zM48 56h1v5h-1zM59 56h1v7h-1zM65 56h1v1h-1zM72 56h2v8h-2zM78 57h1v2h-1zM80 57h1v2h-1zM50 58h1v2h-1zM79 59h1v2h-1zM81 59h1v2h-1zM47 60h1v5h-1zM74 60h1v23h-1zM80 61h1v3h-1zM82 61h1v2h-1zM49 62h1v2h-1zM46 63h1v8h-1zM83 63h1v2h-1zM81 64h1v2h-1zM84 65h1v5h-1zM48 66h1v2h-1zM82 66h1v2h-1zM45 67h1v3h-1zM58 67h1v16h-1zM73 67h1v16h-1zM83 67h1v2h-1zM85 67h1v2h-1zM47 68h1v2h-1zM75 73h1v10h-1zM59 74h2v9h-2zM53 78h5v1h-5zM68 78h5v1h-5zM76 78h1v5h-1zM52 79h3v1h-3zM57 79h1v4h-1zM67 79h4v1h-4zM50 80h2v1h-2zM55 80h2v3h-2zM66 80h2v1h-2zM71 80h2v3h-2zM49 81h1v2h-1zM52 81h3v2h-3zM65 81h1v2h-1zM68 81h3v2h-3zM50 82h2v1h-2zM66 82h2v1h-2z"/>
+            <path fill="#403D46" d="M58 3h1v4h-1zM71 3h1v9h-1zM60 4h1v10h-1zM73 4h1v8h-1zM70 5h1v9h-1zM59 7h1v5h-1zM57 8h1v4h-1zM61 9h1v6h-1zM69 9h1v7h-1zM63 12h5v1h-5zM58 13h1v1h-1zM64 13h3v1h-3zM72 13h1v1h-1zM65 14h1v1h-1zM59 15h1v1h-1zM64 15h1v1h-1zM66 15h1v1h-1zM71 15h1v1h-1zM53 26h1v7h-1zM79 26h1v4h-1zM54 28h2v2h-2zM77 28h2v3h-2zM56 29h3v1h-3zM73 29h4v1h-4zM58 30h1v1h-1zM62 30h8v2h-8zM76 30h1v1h-1zM54 31h3v2h-3zM73 31h2v2h-2zM57 32h4v1h-4zM65 32h2v1h-2zM70 32h3v1h-3zM75 32h4v1h-4zM60 33h4v3h-4zM67 33h5v3h-5zM64 34h3v3h-3zM75 34h1v7h-1zM62 36h2v1h-2zM67 36h3v1h-3zM65 37h2v1h-2zM70 37h1v4h-1zM61 38h3v3h-3zM67 38h3v4h-3zM64 39h3v3h-3zM62 41h2v1h-2zM76 41h1v11h-1zM65 42h2v1h-2zM70 42h1v3h-1zM61 43h3v2h-3zM67 43h3v2h-3zM64 44h3v1h-3zM63 48h1v1h-1zM66 48h1v1h-1zM69 48h1v1h-1zM74 48h2v4h-2zM77 48h1v4h-1zM63 51h1v1h-1zM66 51h1v1h-1zM69 51h1v1h-1zM63 54h1v1h-1zM66 54h1v1h-1zM69 54h1v1h-1zM55 56h1v8h-1zM57 56h2v8h-2zM70 56h2v8h-2zM54 67h1v11h-1zM57 67h1v11h-1zM71 67h2v11h-2zM56 68h1v10h-1zM69 73h1v5h-1z"/>
+            <path fill="#66636E" d="M58 11h1v2h-1zM72 11h1v2h-1zM59 12h1v3h-1zM71 12h1v3h-1zM60 14h1v2h-1zM70 14h1v2h-1zM56 15h2v1h-2zM73 15h2v1h-2zM57 16h2v1h-2zM69 16h1v2h-1zM72 16h2v1h-2zM69 19h1v4h-1zM54 30h4v1h-4zM73 30h3v1h-3zM57 31h2v1h-2zM75 31h4v1h-4zM61 32h4v1h-4zM67 32h3v1h-3zM64 33h1v1h-1zM66 33h1v1h-1zM54 34h1v4h-1zM60 36h2v1h-2zM70 36h2v1h-2zM61 37h4v1h-4zM67 37h3v1h-3zM53 38h1v4h-1zM64 38h1v1h-1zM66 38h1v1h-1zM76 40h1v1h-1zM60 41h2v1h-2zM70 41h2v1h-2zM61 42h4v1h-4zM67 42h3v1h-3zM64 43h1v1h-1zM66 43h1v1h-1zM62 47h1v1h-1zM65 47h1v1h-1zM68 47h1v1h-1zM62 50h1v1h-1zM65 50h1v1h-1zM68 50h1v1h-1zM51 51h1v3h-1zM76 52h2v1h-2zM50 53h1v5h-1zM62 53h1v1h-1zM65 53h1v1h-1zM68 53h1v1h-1zM77 53h1v2h-1zM78 54h1v3h-1zM56 56h1v8h-1zM69 56h1v7h-1zM49 57h1v5h-1zM79 57h1v2h-1zM80 59h1v2h-1zM48 61h1v5h-1zM81 61h1v3h-1zM82 63h1v3h-1zM57 64h2v3h-2zM71 64h3v3h-3zM47 65h1v3h-1zM83 65h1v2h-1zM54 66h3v1h-3zM70 66h1v12h-1zM55 67h2v1h-2zM55 68h1v10h-1zM55 79h2v1h-2zM71 79h2v1h-2zM52 80h3v1h-3zM68 80h3v1h-3zM50 81h1v1h-1zM66 81h2v1h-2z"/>
+            <path fill="#9895A0" d="M59 3h1v4h-1zM72 3h1v8h-1zM58 7h1v4h-1zM55 11h1v1h-1zM75 11h1v1h-1zM56 12h1v1h-1zM62 12h1v2h-1zM68 12h1v2h-1zM74 12h1v1h-1zM57 13h1v1h-1zM63 13h1v2h-1zM67 13h1v2h-1zM73 13h1v1h-1zM58 14h1v1h-1zM64 14h1v1h-1zM66 14h1v1h-1zM72 14h1v1h-1zM65 15h1v1h-1zM69 18h1v1h-1zM59 29h3v1h-3zM70 29h3v1h-3zM59 30h1v2h-1zM61 30h1v2h-1zM70 30h1v2h-1zM72 30h1v2h-1zM60 31h1v1h-1zM71 31h1v1h-1zM65 33h1v1h-1zM65 38h1v1h-1zM52 40h1v1h-1zM65 43h1v1h-1zM65 55h1v1h-1zM54 64h3v2h-3zM70 64h1v2h-1zM51 81h1v1h-1z"/>
+            <path fill="#CECCD4" d="M59 2h1v1h-1zM72 2h1v1h-1zM60 30h1v1h-1zM71 30h1v1h-1z"/>
+            <path fill="#928A84" d="M74 56h1v4h-1zM66 57h1v7h-1zM67 64h1v8h-1zM75 64h1v7h-1z"/>
+            <path fill="#CCC4BC" d="M56 47h4v2h-4zM52 48h4v1h-4zM72 48h2v2h-2zM52 49h1v1h-1zM59 49h1v5h-1zM73 50h1v1h-1zM58 51h1v3h-1zM78 51h1v1h-1zM70 53h2v1h-2zM79 53h1v1h-1zM68 55h1v17h-1zM80 55h1v2h-1zM67 56h1v8h-1zM51 57h1v1h-1zM65 57h1v17h-1zM81 58h1v1h-1zM50 60h1v4h-1zM82 60h1v1h-1zM83 62h1v1h-1zM49 64h1v6h-1zM66 64h1v10h-1zM84 64h1v1h-1zM76 66h1v5h-1zM85 66h1v1h-1zM50 67h2v5h-2zM77 67h1v2h-1zM52 68h2v4h-2zM78 68h5v3h-5zM83 69h1v2h-1zM45 70h1v1h-1zM80 71h3v1h-3zM51 72h2v1h-2zM67 72h1v1h-1zM80 72h2v1h-2z"/>
+            <path fill="#ECE6E0" d="M53 49h6v2h-6zM72 50h1v4h-1zM53 51h5v3h-5zM71 51h1v2h-1zM73 51h1v3h-1zM60 52h1v22h-1zM74 52h1v4h-1zM52 53h1v15h-1zM61 53h1v20h-1zM75 53h1v11h-1zM53 54h2v10h-2zM62 55h2v19h-2zM76 55h1v11h-1zM64 57h1v19h-1zM77 57h1v10h-1zM51 58h1v9h-1zM78 59h1v9h-1zM79 61h1v7h-1zM59 63h1v11h-1zM69 63h1v10h-1zM50 64h1v3h-1zM53 64h1v4h-1zM80 64h1v4h-1zM81 66h1v2h-1zM68 72h1v3h-1zM67 73h1v2h-1zM63 74h1v1h-1zM65 74h2v3h-2z"/>
+            <path fill="#18161A" d="M65 8h1v1h-1zM63 9h1v2h-1zM66 9h1v2h-1zM62 10h1v1h-1zM64 10h2v1h-2zM67 10h2v1h-2zM62 14h1v2h-1zM68 14h1v2h-1zM61 15h1v1h-1zM63 15h1v1h-1zM67 15h1v1h-1zM59 16h2v1h-2zM64 16h3v1h-3zM70 16h2v2h-2z"/>
+            <path fill="#B8A098" d="M68 20h1v1h-1zM61 22h1v1h-1z"/>
+            <path fill="#E0CCC4" d="M61 16h3v2h-3zM67 16h2v4h-2zM60 17h1v5h-1zM64 17h3v1h-3zM63 18h2v5h-2zM70 18h1v4h-1zM61 20h2v2h-2zM65 20h3v3h-3zM68 21h1v2h-1zM62 22h1v1h-1zM64 23h3v1h-3z"/>
+            <path class="eye" fill="#D61345" d="M61 19h1v1h-1zM65 19h1v1h-1z"/>
+            <path class="eye" fill="#FFA5B4" d="M62 19h1v1h-1zM66 19h1v1h-1zM65 29h1v1h-1z"/>
+          </g>
+          <g class="gyuuri-sword">
+            <path fill="#121014" d="M47 34h4v1h-4zM46 35h1v3h-1zM51 35h1v4h-1zM8 38h38v1h-38zM6 39h2v1h-2zM52 39h5v1h-5zM60 39h2v1h-2zM4 40h2v1h-2zM57 40h3v1h-3zM62 40h1v5h-1zM3 41h1v1h-1zM2 42h1v1h-1zM3 43h1v1h-1zM4 44h2v1h-2zM57 44h3v1h-3zM6 45h2v1h-2zM51 45h6v1h-6zM60 45h2v1h-2zM8 46h39v1h-39zM51 46h1v3h-1zM46 47h1v2h-1zM47 49h4v1h-4z"/>
+            <path fill="#70101C" d="M58 41h1v1h-1zM58 43h1v1h-1z"/>
+            <path fill="#A81628" d="M47 41h3v1h-3zM9 42h2v1h-2zM13 42h3v1h-3zM18 42h3v1h-3zM23 42h3v1h-3zM28 42h3v1h-3zM33 42h3v1h-3zM38 42h3v1h-3zM43 42h3v1h-3zM47 42h1v2h-1zM49 42h1v2h-1zM48 43h1v1h-1z"/>
+            <path fill="#DC2638" d="M12 42h1v1h-1zM17 42h1v1h-1zM22 42h1v1h-1zM27 42h1v1h-1zM32 42h1v1h-1zM37 42h1v1h-1zM42 42h1v1h-1z"/>
+            <path fill="#26242A" d="M9 40h37v2h-37zM7 41h2v1h-2zM51 41h1v3h-1zM57 41h1v3h-1zM59 41h1v3h-1zM5 42h2v1h-2zM8 42h1v2h-1zM58 42h1v1h-1zM7 43h1v1h-1zM9 43h37v2h-37z"/>
+            <path fill="#403D46" d="M47 35h4v1h-4zM47 36h1v5h-1zM49 36h2v5h-2zM46 38h1v8h-1zM51 39h1v2h-1zM50 41h1v8h-1zM52 41h5v1h-5zM52 42h2v3h-2zM55 42h2v3h-2zM54 43h1v2h-1zM47 44h1v5h-1zM49 44h1v5h-1zM51 44h1v1h-1z"/>
+            <path fill="#66636E" d="M60 40h2v1h-2zM60 41h1v4h-1zM54 42h1v1h-1zM61 42h1v3h-1zM10 45h36v1h-36z"/>
+            <path fill="#9895A0" d="M48 36h1v5h-1zM10 39h36v1h-36zM52 40h5v1h-5zM61 41h1v1h-1zM4 42h1v2h-1zM5 43h2v1h-2zM6 44h3v1h-3zM48 44h1v5h-1zM8 45h2v1h-2z"/>
+            <path fill="#CECCD4" d="M8 39h2v1h-2zM6 40h3v1h-3zM4 41h3v1h-3z"/>
+            <path fill="#ECE6E0" d="M3 42h1v1h-1z"/>
+            <path class="eye" fill="#D61345" d="M11 42h1v1h-1zM16 42h1v1h-1zM21 42h1v1h-1zM26 42h1v1h-1zM31 42h1v1h-1zM36 42h1v1h-1zM41 42h1v1h-1zM48 42h1v1h-1z"/>
+            <path class="eye" fill="#FFA5B4" d="M7 42h1v1h-1z"/>
+          </g>
+        </g>
+        <g class="shield">
+          <rect x="328" y="98" width="2" height="34" fill="#DC2638"/>
+          <rect x="330" y="102" width="2" height="26" fill="#70101C" opacity="0.88"/>
+          <rect x="326" y="102" width="2" height="26" fill="#9895A0" opacity="0.65"/>
+        </g>
+      </g>
+
+      <!-- ==================== CAMEO 2B: HIGH-RES 32-BIT WRATH AMBUSHING BEHIND GYUURI ==================== -->
+      <g class="wrath-rift">
+        <rect x="392" y="88" width="24" height="48" fill="#7C2D12" opacity="0.55"/>
+        <rect x="396" y="92" width="16" height="40" fill="#991B1B" opacity="0.68"/>
+        <rect x="399" y="95" width="10" height="34" fill="#14060A" opacity="0.9"/>
+        <rect x="394" y="88" width="20" height="2" fill="#F97316"/>
+        <rect x="394" y="134" width="20" height="2" fill="#EF4444"/>
+      </g>
+      <g class="wrath">
+        <g transform="translate(388, 106) scale(0.55)">
+          <g><path fill="#12081A" d="M12 1h3v1h-3zM22 1h2v1h-2zM11 2h1v1h-1zM14 2h1v1h-1zM21 2h1v3h-1zM24 2h1v3h-1zM12 3h1v1h-1zM15 3h1v1h-1zM13 4h1v1h-1zM16 4h5v1h-5zM12 5h1v1h-1zM25 5h1v1h-1zM11 6h1v1h-1zM26 6h1v1h-1zM10 7h1v3h-1zM27 7h1v3h-1zM11 10h1v1h-1zM26 10h1v1h-1zM12 11h2v1h-2zM17 11h1v1h-1zM22 11h2v1h-2zM25 11h1v2h-1zM13 12h2v1h-2zM21 12h2v1h-2zM24 12h1v2h-1zM11 13h2v1h-2zM23 13h1v1h-1zM10 14h1v1h-1zM25 14h2v1h-2zM9 15h1v2h-1zM27 15h1v10h-1zM10 17h1v30h-1zM28 25h1v1h-1zM29 26h1v1h-1zM30 27h1v1h-1zM31 28h1v5h-1zM13 33h2v1h-2zM18 33h2v1h-2zM23 33h8v1h-8zM14 34h1v17h-1zM16 34h1v13h-1zM20 34h1v15h-1zM22 34h1v7h-1zM25 34h1v7h-1zM23 41h2v1h-2zM9 47h1v2h-1zM15 47h1v4h-1zM8 49h1v2h-1zM21 49h1v2h-1zM9 50h5v1h-5zM16 50h5v1h-5z"/>
+          <path fill="#F59E0B" d="M12 2h2v1h-2zM22 2h2v1h-2zM13 22h12v1h-12z"/>
+          <path fill="#F8FAFC" d="M13 3h2v1h-2zM22 3h2v2h-2zM14 4h2v2h-2zM13 5h1v2h-1zM16 5h1v1h-1zM19 5h4v1h-4zM12 6h1v5h-1zM15 6h1v2h-1zM18 6h4v2h-4zM11 7h1v3h-1zM14 7h1v2h-1zM22 7h2v4h-2zM21 8h1v1h-1zM24 8h1v2h-1zM16 11h1v1h-1zM11 40h3v1h-3zM17 40h3v1h-3zM11 42h3v1h-3zM17 42h3v1h-3zM11 44h3v1h-3zM17 44h3v1h-3zM11 46h3v1h-3zM17 46h3v1h-3z"/>
+          <path fill="#22C55E" d="M17 5h2v1h-2zM23 5h2v1h-2zM16 6h2v1h-2zM22 6h2v1h-2z"/>
+          <path fill="#CBD5E1" d="M14 6h1v1h-1zM24 6h2v2h-2zM13 7h1v4h-1zM26 7h1v3h-1zM25 8h1v3h-1zM24 10h1v2h-1zM11 41h3v1h-3zM17 41h3v1h-3zM11 43h3v1h-3zM17 43h3v1h-3zM11 45h3v1h-3zM17 45h3v1h-3z"/>
+          <path fill="#F5E1E8" d="M16 7h2v2h-2zM15 8h1v1h-1zM18 8h3v5h-3zM14 9h1v3h-1zM17 9h1v2h-1zM21 9h1v3h-1zM15 10h2v1h-2zM15 11h1v2h-1zM16 12h2v1h-2z"/>
+          <path class="eye" fill="#DC2626" d="M15 9h1v1h-1zM11 21h16v1h-16zM11 22h2v2h-2zM25 22h2v2h-2zM13 23h12v1h-12zM24 32h7v1h-7z"/>
+          <path class="eye" fill="#FEF08A" d="M16 9h1v1h-1z"/>
+          <path fill="#332245" d="M13 13h2v1h-2zM21 13h2v1h-2zM11 14h2v1h-2zM23 14h2v1h-2zM10 15h2v1h-2zM25 15h2v1h-2zM14 24h2v9h-2zM22 24h2v9h-2zM13 47h1v1h-1zM19 47h1v1h-1z"/>
+          <path fill="#1E1428" d="M15 13h6v2h-6zM13 14h2v1h-2zM21 14h2v1h-2zM12 15h2v6h-2zM23 15h2v6h-2zM10 16h2v1h-2zM25 16h2v5h-2zM11 17h1v4h-1zM11 24h3v9h-3zM16 24h6v9h-6zM24 24h3v8h-3zM27 25h1v7h-1zM28 26h1v6h-1zM29 27h1v5h-1zM30 28h1v4h-1zM11 33h2v7h-2zM15 33h3v1h-3zM20 33h3v1h-3zM13 34h1v6h-1zM17 34h3v6h-3zM23 34h2v7h-2zM10 47h3v3h-3zM16 47h3v3h-3zM13 48h1v2h-1zM19 48h1v2h-1zM9 49h1v1h-1zM20 49h1v1h-1z"/>
+          <path fill="#6B0F24" d="M14 15h9v6h-9z"/></g>
+          <g class="wrath-blades"><path fill="#12081A" d="M-20 13h22v1h-22zM-22 14h2v1h-2zM2 14h2v1h-2zM-23 15h1v1h-1zM4 15h2v1h-2zM-22 16h2v1h-2zM6 16h2v1h-2zM-20 17h26v1h-26zM8 17h2v1h-2zM4 18h2v1h-2zM10 18h6v1h-6zM4 19h1v3h-1zM16 19h1v2h-1zM-16 21h20v1h-20zM5 21h1v1h-1zM10 21h6v1h-6zM-18 22h2v1h-2zM6 22h2v1h-2zM-20 23h2v1h-2zM7 23h2v1h-2zM-18 24h2v1h-2zM8 24h2v2h-2zM-16 25h24v1h-24z"/>
+          <path fill="#EF4444" d="M-20 14h22v1h-22zM-22 15h2v1h-2z"/>
+          <path fill="#F97316" d="M-20 15h24v1h-24z"/>
+          <path class="eye" fill="#FEF08A" d="M-20 16h26v1h-26z"/>
+          <path fill="#332245" d="M6 17h2v2h-2zM8 18h2v4h-2zM7 19h1v3h-1zM10 19h6v2h-6zM6 21h1v1h-1z"/>
+          <path fill="#F5E1E8" d="M5 19h2v2h-2z"/>
+          <path class="eye" fill="#86EFAC" d="M-16 22h22v1h-22zM-18 23h1v1h-1zM-16 24h24v1h-24z"/>
+          <path fill="#22C55E" d="M-17 23h24v1h-24z"/></g>
+        </g>
+      </g>
+      <g class="wrath-burst">
+        <rect x="348" y="102" width="18" height="22" fill="#F97316" opacity="0.65"/>
+        <rect x="352" y="106" width="10" height="14" fill="#FEF08A"/>
+        <rect x="342" y="111" width="30" height="3" fill="#EF4444"/>
+        <rect x="355" y="98" width="3" height="28" fill="#FDE047"/>
+      </g>
+
+      <!-- ==================== CLASH & PROJECTILE VFX ==================== -->
+      <g class="melee-clash">
+        <rect x="216" y="108" width="12" height="12" fill="#D61345" opacity="0.68"/>
+        <rect x="219" y="111" width="6" height="6" fill="#FFFFFF"/>
+        <rect x="211" y="113" width="22" height="2" fill="#FFFFFF"/>
+        <rect x="221" y="103" width="2" height="22" fill="#DC2638"/>
+      </g>
+      <g class="beam-shira">
+        <rect x="132" y="113" width="90" height="4" fill="#C82885" opacity="0.82"/>
+        <rect x="132" y="114" width="90" height="2" fill="#D61345"/>
+        <rect x="134" y="115" width="86" height="1" fill="#FFFFFF"/>
+        <rect x="148" y="111" width="12" height="1" fill="#4C1D95"/>
+        <rect x="174" y="118" width="14" height="1" fill="#4C1D95"/>
+      </g>
+      <g class="wave-gyuuri">
+        <rect x="220" y="110" width="16" height="10" fill="#70101C" opacity="0.86"/>
+        <rect x="216" y="112" width="14" height="6" fill="#DC2638"/>
+        <rect x="214" y="114" width="8" height="2" fill="#FFA5B4"/>
+      </g>
+      <g class="clash">
+        <rect x="214" y="108" width="14" height="14" fill="#C82885" opacity="0.58"/>
+        <rect x="217" y="104" width="8" height="22" fill="#DC2638" opacity="0.62"/>
+        <rect x="219" y="113" width="4" height="4" fill="#FFFFFF"/>
+      </g>
+      <g class="spear">
+        <rect x="190" y="106" width="18" height="2" fill="#4C1D95"/>
+        <rect x="206" y="106" width="5" height="2" fill="#D61345"/>
+        <rect x="180" y="114" width="16" height="2" fill="#4C1D95"/>
+        <rect x="194" y="114" width="5" height="2" fill="#D61345"/>
+      </g>
+      <g class="sp1">
+        <rect x="221" y="113" width="2" height="2" fill="#FFFFFF"/>
+        <rect x="217" y="110" width="2" height="1" fill="#FF70C2"/>
+      </g>
+      <g class="sp2">
+        <rect x="226" y="113" width="2" height="2" fill="#DC2638"/>
+        <rect x="230" y="110" width="2" height="1" fill="#66636E"/>
+      </g>
+    </g>
+  </svg>
+</svg>

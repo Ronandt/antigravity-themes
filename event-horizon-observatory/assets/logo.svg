@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="logoBg" cx="48%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#141A2E"/>
+      <stop offset="68%" stop-color="#090B14"/>
+      <stop offset="100%" stop-color="#05060B"/>
+    </radialGradient>
+    <linearGradient id="logoDisk" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#79E2F2"/>
+      <stop offset="35%" stop-color="#FFF6DC"/>
+      <stop offset="68%" stop-color="#E6C27A"/>
+      <stop offset="100%" stop-color="#B06CE8"/>
+    </linearGradient>
+    <filter id="logoGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.2" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    @keyframes logoSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .l-ring { animation: logoSpin 47s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .l-ring { animation: none !important; } }
+  </style>
+  <g transform="translate(128, 128)">
+    <circle r="100" fill="url(#logoBg)" stroke="#E6C27A" stroke-width="3"/>
+    <g class="l-ring">
+      <circle r="88" fill="none" stroke="#E6C27A" stroke-width="1.2" opacity="0.65"/>
+      <path d="M88,0L96,0M76.21,44L83.14,48M44,76.21L48,83.14M0,88L0,96M-44,76.21L-48,83.14M-76.21,44L-83.14,48M-88,0L-96,0M-76.21,-44L-83.14,-48M-44,-76.21L-48,-83.14M-0,-88L-0,-96M44,-76.21L48,-83.14M76.21,-44L83.14,-48" stroke="#E6C27A" stroke-width="1.5" opacity="0.82"/>
+      <path d="M86.66,15.28L90.6,15.98M82.69,30.1L86.45,31.47M67.41,56.57L70.48,59.14M56.57,67.41L59.14,70.48M30.1,82.69L31.47,86.45M15.28,86.66L15.98,90.6M-15.28,86.66L-15.98,90.6M-30.1,82.69L-31.47,86.45M-56.57,67.41L-59.14,70.48M-67.41,56.57L-70.48,59.14M-82.69,30.1L-86.45,31.47M-86.66,15.28L-90.6,15.98M-86.66,-15.28L-90.6,-15.98M-82.69,-30.1L-86.45,-31.47M-67.41,-56.57L-70.48,-59.14M-56.57,-67.41L-59.14,-70.48M-30.1,-82.69L-31.47,-86.45M-15.28,-86.66L-15.98,-90.6M15.28,-86.66L15.98,-90.6M30.1,-82.69L31.47,-86.45M56.57,-67.41L59.14,-70.48M67.41,-56.57L70.48,-59.14M82.69,-30.1L86.45,-31.47M86.66,-15.28L90.6,-15.98" stroke="#79E2F2" stroke-width="0.9" opacity="0.52"/>
+      <circle cx="88" cy="0" r="3.5" fill="#79E2F2"/>
+    </g>
+    <g transform="rotate(-14)" filter="url(#logoGlow)">
+      <path d="M -48,-2 C -46,-52 46,-52 48,-2" fill="none" stroke="url(#logoDisk)" stroke-width="5.5" opacity="0.85"/>
+      <path d="M -42,2 C -38,44 38,44 42,2" fill="none" stroke="url(#logoDisk)" stroke-width="3.5" opacity="0.72"/>
+    </g>
+    <circle r="34" fill="#030408" stroke="#FFFDF5" stroke-width="2.2"/>
+    <circle r="36.5" fill="none" stroke="#79E2F2" stroke-width="1.2" opacity="0.8"/>
+    <g transform="rotate(-14)" filter="url(#logoGlow)">
+      <path d="M 77.81 -1.26 A 78 18 0 1 1 -77.81 -1.26" fill="none" stroke="url(#logoDisk)" stroke-width="7.5" stroke-linecap="round"/>
+      <path d="M 67.83 -0.98 A 68 14 0 1 1 -67.83 -0.98" fill="none" stroke="#FFFDF5" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

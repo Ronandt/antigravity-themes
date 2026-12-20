@@ -1,0 +1,62 @@
+{
+  "id": "event-horizon-focus-light",
+  "label": "Event Horizon Observatory (Focus)",
+  "mode": "light",
+  "seeds": {
+    "background": "#F5F0E6",
+    "foreground": "#162038",
+    "primary": "#1F3A6B",
+    "primaryForeground": "#FAF6EE",
+    "codeForeground": "#854F11",
+    "sidebar": "#ECE5D8",
+    "card": "#FBF8F1",
+    "homeGlow": "#B5842C2C",
+    "border": "#1F3A6B26",
+    "cardBorder": "#A67C2E36",
+    "link": "#1C4B8A",
+    "success": "#176657",
+    "warning": "#8C560D",
+    "error": "#A62B40",
+    "sidebarStrong": "#E3DAC9",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#1F3A6B4F",
+    "cardBorderStrong": "#9B6F2060"
+  },
+  "syntax": {
+    "comment": "#666257",
+    "punctuation": "#515C75",
+    "property": "#26426B",
+    "deleted": "#A62B40",
+    "inserted": "#176657",
+    "tag": "#8F3A2A",
+    "constant": "#8B4812",
+    "number": "#964A12",
+    "string": "#85451D",
+    "attrName": "#82560E",
+    "builtin": "#155D6E",
+    "operator": "#475675",
+    "variable": "#162038",
+    "attrValue": "#85451D",
+    "keyword": "#4A2E82",
+    "function": "#82520B",
+    "className": "#135969",
+    "regex": "#1B664E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-star-atlas.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-star-atlas-bg.svg",
+      "rendering": "auto",
+      "opacity": 0.36
+    },
+    "chatColumn": {
+      "src": "assets/chat-star-atlas-column.svg",
+      "rendering": "auto",
+      "opacity": 0.44
+    }
+  }
+}

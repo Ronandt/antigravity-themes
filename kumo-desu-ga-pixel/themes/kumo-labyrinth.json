@@ -1,0 +1,62 @@
+{
+  "id": "kumo-labyrinth",
+  "label": "Kumo Labyrinth Pixel",
+  "mode": "dark",
+  "seeds": {
+    "background": "#100D16",
+    "foreground": "#F3EFF7",
+    "primary": "#C82885",
+    "primaryForeground": "#FFF7FC",
+    "codeForeground": "#F29BD1",
+    "sidebar": "#0B0811",
+    "card": "#181322",
+    "homeGlow": "#E03A9D36",
+    "border": "#D946EF2E",
+    "cardBorder": "#F3EFF724",
+    "link": "#FF70C2",
+    "success": "#6EE7B7",
+    "warning": "#F5B84E",
+    "error": "#FF5C7C",
+    "sidebarStrong": "#07050C",
+    "cardStrong": "#20192E",
+    "borderStrong": "#E855B566",
+    "cardBorderStrong": "#F3EFF74A"
+  },
+  "syntax": {
+    "comment": "#8D82A6",
+    "punctuation": "#B6ACC9",
+    "property": "#EAD2F2",
+    "deleted": "#FF5C7C",
+    "inserted": "#6EE7B7",
+    "tag": "#FF66BD",
+    "constant": "#C084FC",
+    "number": "#C084FC",
+    "string": "#7DE8B8",
+    "attrName": "#F5B84E",
+    "builtin": "#F48FD1",
+    "operator": "#E879B8",
+    "variable": "#F3EFF7",
+    "attrValue": "#7DE8B8",
+    "keyword": "#FF66BD",
+    "function": "#F5B84E",
+    "className": "#F7D388",
+    "regex": "#67E8F9"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-labyrinth.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-bg.svg",
+      "rendering": "pixelated",
+      "opacity": 0.48
+    },
+    "chatColumn": {
+      "src": "assets/chat-column.svg",
+      "rendering": "pixelated",
+      "opacity": 0.92
+    }
+  }
+}

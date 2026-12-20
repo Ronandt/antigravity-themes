@@ -1,0 +1,62 @@
+{
+  "id": "kumo-shiraori-light",
+  "label": "Kumo Labyrinth Pixel",
+  "mode": "light",
+  "seeds": {
+    "background": "#F7F4FA",
+    "foreground": "#20152B",
+    "primary": "#B8145C",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#9A145A",
+    "sidebar": "#EFEAF5",
+    "card": "#FFFFFF",
+    "homeGlow": "#E6194B26",
+    "border": "#6B21A824",
+    "cardBorder": "#6B21A82E",
+    "link": "#B5125A",
+    "success": "#0F7A52",
+    "warning": "#9E5808",
+    "error": "#C4143B",
+    "sidebarStrong": "#E6DDF2",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#6B21A854",
+    "cardBorderStrong": "#6B21A866"
+  },
+  "syntax": {
+    "comment": "#6B5B82",
+    "punctuation": "#54446B",
+    "property": "#7E22CE",
+    "deleted": "#C4143B",
+    "inserted": "#0F7A52",
+    "tag": "#B8145C",
+    "constant": "#6B21A8",
+    "number": "#6B21A8",
+    "string": "#0E744F",
+    "attrName": "#9E5808",
+    "builtin": "#A21CAF",
+    "operator": "#B5125A",
+    "variable": "#20152B",
+    "attrValue": "#0E744F",
+    "keyword": "#B8145C",
+    "function": "#8A4B08",
+    "className": "#6B21A8",
+    "regex": "#0369A1"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-shiraori-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-bg-light.svg",
+      "rendering": "pixelated",
+      "opacity": 0.58
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "pixelated",
+      "opacity": 0.92
+    }
+  }
+}

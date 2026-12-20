@@ -1,0 +1,433 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="snowBg" cx="50%" cy="22%" r="70%">
+      <stop offset="0%" stop-color="#FFF5FA" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#F8F4FC" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F2EDF8" stop-opacity="1"/>
+    </radialGradient>
+
+    <linearGradient id="eyeVertFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="52%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="84%" stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="eyeFadeMask">
+      <rect x="0" y="20" width="1600" height="315" fill="url(#eyeVertFade)"/>
+    </mask>
+
+    <linearGradient id="hairLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DDD1EC" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#C4B5FD" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F7F4FA" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="eyeHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E6194B" stop-opacity="0.24"/>
+      <stop offset="48%" stop-color="#C82885" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#F7F4FA" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="rubyIris" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#FF5C8A"/>
+      <stop offset="32%" stop-color="#D61345"/>
+      <stop offset="72%" stop-color="#8A0A2D"/>
+      <stop offset="100%" stop-color="#360414"/>
+    </radialGradient>
+
+    <linearGradient id="lidGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7F3FB"/>
+      <stop offset="80%" stop-color="#EFE8F6"/>
+      <stop offset="100%" stop-color="#E2D5EE"/>
+    </linearGradient>
+
+    <radialGradient id="sarielCoreLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E879F9" stop-opacity="0.28"/>
+      <stop offset="42%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F7F4FA" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="lowerWingL" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.9"/>
+      <stop offset="48%" stop-color="#0EA5E9" stop-opacity="0.88"/>
+      <stop offset="76%" stop-color="#EA580C" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="lowerWingR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.9"/>
+      <stop offset="48%" stop-color="#0EA5E9" stop-opacity="0.88"/>
+      <stop offset="76%" stop-color="#EA580C" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="bottomFadeLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7F4FA" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#F7F4FA" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#F7F4FA" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Sariel leg dissolution gradients (Snow Light edition) -->
+    <linearGradient id="legFillLightL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F1F5F9" stop-opacity="1"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="legFillLightR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F1F5F9" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="legStrokeLightL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B2E" stop-opacity="1"/>
+      <stop offset="52%" stop-color="#1E1B2E" stop-opacity="0.8"/>
+      <stop offset="78%" stop-color="#C026D3" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="legStrokeLightR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B2E" stop-opacity="1"/>
+      <stop offset="46%" stop-color="#1E1B2E" stop-opacity="0.8"/>
+      <stop offset="72%" stop-color="#C026D3" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="legDissolveLightHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#F5D0FE" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#E879F9" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sariel outstretched arm tip dissolution gradients (Snow Light edition) -->
+    <linearGradient id="armFillLightL" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#F1F5F9" stop-opacity="1"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="armFillLightR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F1F5F9" stop-opacity="1"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="armStrokeLightL" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#1E1B2E" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#1E1B2E" stop-opacity="0.8"/>
+      <stop offset="76%" stop-color="#C026D3" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="armStrokeLightR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1B2E" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#1E1B2E" stop-opacity="0.8"/>
+      <stop offset="76%" stop-color="#C026D3" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="leftEyeClip">
+      <path d="M 380,158 C 435,84 630,80 704,164 C 636,226 448,226 380,158 Z"/>
+    </clipPath>
+    <clipPath id="rightEyeClip">
+      <path d="M 1220,158 C 1165,84 970,80 896,164 C 964,226 1152,226 1220,158 Z"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes blinkUpper {
+      0%, 12%   { transform: translateY(0px); }
+      22%, 82%  { transform: translateY(-135px); }
+      90%, 100% { transform: translateY(0px); }
+    }
+    @keyframes blinkLower {
+      0%, 12%   { transform: translateY(0px); }
+      22%, 82%  { transform: translateY(95px); }
+      90%, 100% { transform: translateY(0px); }
+    }
+    @keyframes closedLashFade {
+      0%, 13%   { opacity: 0.85; }
+      20%, 84%  { opacity: 0; }
+      90%, 100% { opacity: 0.85; }
+    }
+    @keyframes irisFlare {
+      0%, 14%   { opacity: 0.3; }
+      24%, 80%  { opacity: 1; }
+      90%, 100% { opacity: 0.3; }
+    }
+    @keyframes pupilTL {
+      0%, 28%   { transform: translate(0px, 0px); }
+      40%       { transform: translate(-4px, -3px); }
+      54%       { transform: translate(3px, -5px); }
+      68%       { transform: translate(-3px, 3px); }
+      82%, 100% { transform: translate(0px, 0px); }
+    }
+    @keyframes pupilTR {
+      0%, 32%   { transform: translate(0px, 0px); }
+      46%       { transform: translate(5px, -3px); }
+      60%       { transform: translate(2px, 4px); }
+      74%       { transform: translate(-3px, -4px); }
+      84%, 100% { transform: translate(0px, 0px); }
+    }
+    @keyframes pupilBL {
+      0%, 30%   { transform: translate(0px, 0px); }
+      44%       { transform: translate(-5px, 3px); }
+      58%       { transform: translate(3px, 5px); }
+      72%       { transform: translate(-2px, -3px); }
+      82%, 100% { transform: translate(0px, 0px); }
+    }
+    @keyframes pupilBR {
+      0%, 34%   { transform: translate(0px, 0px); }
+      48%       { transform: translate(4px, 4px); }
+      64%       { transform: translate(-3px, 3px); }
+      76%       { transform: translate(3px, -3px); }
+      86%, 100% { transform: translate(0px, 0px); }
+    }
+    @keyframes hudGlitch {
+      0%, 18%   { opacity: 0; }
+      23%       { opacity: 0.42; }
+      26%       { opacity: 0.16; }
+      30%, 76%  { opacity: 0.32; }
+      82%, 100% { opacity: 0; }
+    }
+    @keyframes sarielHover {
+      0%, 100%  { transform: translateY(0px); }
+      50%       { transform: translateY(-6px); }
+    }
+    @keyframes coreSpin {
+      from      { transform: rotate(0deg); }
+      to        { transform: rotate(360deg); }
+    }
+    @keyframes threadSway {
+      0%, 100%  { transform: translateY(0px); }
+      50%       { transform: translateY(14px); }
+    }
+    @keyframes pixelDissolve {
+      0%        { transform: translateY(0px); opacity: 0.9; }
+      100%      { transform: translateY(44px); opacity: 0; }
+    }
+
+    .lid-up   { animation: blinkUpper 13s ease-in-out infinite; }
+    .lid-dn   { animation: blinkLower 13s ease-in-out infinite; }
+    .cl-lash  { animation: closedLashFade 13s ease-in-out infinite; }
+    .flare    { animation: irisFlare 13s ease-in-out infinite; }
+    .p-tl     { animation: pupilTL 13s ease-in-out infinite; }
+    .p-tr     { animation: pupilTR 13s ease-in-out infinite; }
+    .p-bl     { animation: pupilBL 13s ease-in-out infinite; }
+    .p-br     { animation: pupilBR 13s ease-in-out infinite; }
+    .hud      { animation: hudGlitch 13s linear infinite; }
+    .sariel   { animation: sarielHover 7.2s ease-in-out infinite; }
+    .core-rg  { transform-origin: 800px 500px; animation: coreSpin 72s linear infinite; }
+    .dangle1  { animation: threadSway 7s ease-in-out infinite; }
+    .dangle2  { animation: threadSway 9s ease-in-out -3s infinite; }
+    .px1      { animation: pixelDissolve 3.5s linear infinite; }
+    .px2      { animation: pixelDissolve 4.2s linear -1.4s infinite; }
+    .px3      { animation: pixelDissolve 3.8s linear -2.6s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .lid-up, .lid-dn, .cl-lash, .flare, .p-tl, .p-tr, .p-bl, .p-br,
+      .hud, .sariel, .core-rg, .dangle1, .dangle2, .px1, .px2, .px3 {
+        animation: none;
+      }
+      .lid-up { transform: translateY(-135px); }
+      .lid-dn { transform: translateY(95px); }
+      .cl-lash { opacity: 0; }
+      .flare { opacity: 1; }
+      .hud { opacity: 0.28; }
+    }
+  </style>
+
+  <rect width="1600" height="900" fill="url(#snowBg)"/>
+
+  <!-- Delicate ink-lavender silk webs -->
+  <g fill="none" stroke="#6B21A8" stroke-opacity="0.16" stroke-width="1">
+    <line x1="0" y1="0" x2="360" y2="120"/>
+    <line x1="0" y1="0" x2="260" y2="290"/>
+    <path d="M 110 36 Q 86 85 38 124"/>
+    <path d="M 220 74 Q 172 168 76 246"/>
+    <line x1="1600" y1="0" x2="1240" y2="120"/>
+    <line x1="1600" y1="0" x2="1340" y2="290"/>
+    <path d="M 1490 36 Q 1514 85 1562 124"/>
+    <path d="M 1380 74 Q 1428 168 1524 246"/>
+  </g>
+
+  <g class="dangle1" opacity="0.55">
+    <line x1="175" y1="-30" x2="175" y2="135" stroke="#7E22CE" stroke-opacity="0.35" stroke-width="1"/>
+    <ellipse cx="175" cy="140" rx="5.5" ry="4.5" fill="#FFFFFF" stroke="#4C1D95" stroke-width="1"/>
+    <circle cx="173" cy="140" r="1.2" fill="#D61345"/>
+    <circle cx="177" cy="140" r="1.2" fill="#D61345"/>
+  </g>
+  <g class="dangle2" opacity="0.55">
+    <line x1="1425" y1="-30" x2="1425" y2="120" stroke="#7E22CE" stroke-opacity="0.35" stroke-width="1"/>
+    <ellipse cx="1425" cy="125" rx="5.5" ry="4.5" fill="#FFFFFF" stroke="#4C1D95" stroke-width="1"/>
+    <circle cx="1423" cy="125" r="1.2" fill="#D61345"/>
+    <circle cx="1427" cy="125" r="1.2" fill="#D61345"/>
+  </g>
+
+  <g class="hud" font-family="monospace" font-size="13" letter-spacing="2">
+    <text x="58" y="64" fill="#B8125C">&lt;APPRAISAL: BLOCKED&gt;</text>
+    <text x="58" y="84" fill="#3B1D5A" opacity="0.8">TABOO LV 10 // PRIDE // SLOTH</text>
+    <text x="58" y="104" fill="#7E22CE" opacity="0.7">EVIL EYE OF ANNIHILATION</text>
+
+    <text x="1542" y="64" text-anchor="end" fill="#0369A1">SYSTEM CORE: SARIEL</text>
+    <text x="1542" y="84" text-anchor="end" fill="#B45309" opacity="0.85">M.A. ENERGY: CRITICAL</text>
+    <text x="1542" y="104" text-anchor="end" fill="#B8125C" opacity="0.7">ADMIN_ID: D // SHIRAORI</text>
+  </g>
+
+  <!-- UPPER BAND: Shiraori Face Contour, Hair Strands & Softly Fading Evil Eyes -->
+  <g mask="url(#eyeFadeMask)">
+    <!-- Subtle cheek/jawline contour & hair strands on snow porcelain -->
+    <path d="M 332,60 C 348,220 510,305 800,324 C 1090,305 1252,220 1268,60" fill="none" stroke="#6B21A8" stroke-opacity="0.16" stroke-width="2"/>
+    <path d="M 792,188 Q 800,226 806,248" fill="none" stroke="#6B21A8" stroke-opacity="0.16" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 240,0 Q 285,180 220,380 L 295,380 Q 345,190 310,0 Z" fill="url(#hairLight)"/>
+    <path d="M 762,0 Q 786,125 776,255 Q 804,135 828,0 Z" fill="url(#hairLight)"/>
+    <path d="M 1360,0 Q 1315,180 1380,380 L 1305,380 Q 1255,190 1290,0 Z" fill="url(#hairLight)"/>
+
+    <g class="flare">
+      <circle cx="542" cy="158" r="200" fill="url(#eyeHalo)"/>
+      <circle cx="1058" cy="158" r="200" fill="url(#eyeHalo)"/>
+    </g>
+
+    <g fill="none" stroke="#8C74A8" stroke-linecap="round" opacity="0.65">
+      <path d="M 396,82 Q 528,46 694,92" stroke-width="3.5"/>
+      <path d="M 1204,82 Q 1072,46 906,92" stroke-width="3.5"/>
+    </g>
+
+    <g clip-path="url(#leftEyeClip)">
+      <rect x="370" y="72" width="350" height="165" fill="#FFFFFF"/>
+      <path d="M 375,80 Q 542,122 715,104 L 715,72 L 375,72 Z" fill="#C4B5FD" opacity="0.35"/>
+      <g class="flare">
+        <circle cx="542" cy="158" r="66" fill="url(#rubyIris)"/>
+        <circle cx="542" cy="158" r="55" fill="none" stroke="#FFA3C4" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <circle cx="542" cy="158" r="66" fill="none" stroke="#3B0314" stroke-width="3"/>
+        <circle cx="542" cy="158" r="16.5" fill="#120309"/>
+        <g class="p-tl"><circle cx="507" cy="127" r="9" fill="#120309"/><circle cx="504" cy="124" r="2.5" fill="#FFF2F7" opacity="0.85"/></g>
+        <g class="p-tr"><circle cx="577" cy="127" r="9" fill="#120309"/><circle cx="574" cy="124" r="2.5" fill="#FFF2F7" opacity="0.85"/></g>
+        <g class="p-bl"><circle cx="507" cy="189" r="9" fill="#120309"/><circle cx="504" cy="186" r="2.5" fill="#FFF2F7" opacity="0.85"/></g>
+        <g class="p-br"><circle cx="577" cy="189" r="9" fill="#120309"/><circle cx="574" cy="186" r="2.5" fill="#FFF2F7" opacity="0.85"/></g>
+        <ellipse cx="525" cy="140" rx="8" ry="5" fill="#FFFFFF" opacity="0.9" transform="rotate(-20 525 140)"/>
+      </g>
+      <rect class="lid-up" x="370" y="62" width="350" height="125" fill="url(#lidGrad)"/>
+      <rect class="lid-dn" x="370" y="172" width="350" height="72" fill="#F7F4FA"/>
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M 368,162 C 432,78 632,74 708,164" stroke="#3B1D5A" stroke-width="5.5"/>
+      <path d="M 390,142 L 360,126 M 412,122 L 385,100 M 444,104 L 424,80" stroke="#5B3680" stroke-width="2.5"/>
+      <path d="M 402,172 C 468,222 622,222 690,172" stroke="#8C74A8" stroke-opacity="0.65" stroke-width="2.2"/>
+      <path class="cl-lash" d="M 380,162 C 462,188 618,188 702,164" stroke="#3B1D5A" stroke-width="4.5"/>
+    </g>
+
+    <g clip-path="url(#rightEyeClip)">
+      <rect x="880" y="72" width="350" height="165" fill="#FFFFFF"/>
+      <path d="M 885,104 Q 1058,122 1225,80 L 1225,72 L 885,72 Z" fill="#C4B5FD" opacity="0.35"/>
+      <g class="flare">
+        <circle cx="1058" cy="158" r="66" fill="url(#rubyIris)"/>
+        <circle cx="1058" cy="158" r="55" fill="none" stroke="#FFA3C4" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <circle cx="1058" cy="158" r="66" fill="none" stroke="#3B0314" stroke-width="3"/>
+        <circle cx="1058" cy="158" r="16.5" fill="#120309"/>
+        <g class="p-tr"><circle cx="1023" cy="127" r="9" fill="#120309"/><circle cx="1020" cy="124" r="2.5" fill="#FFF2F7" opacity="0.85"/></g>
+        <g class="p-tl"><circle cx="1093" cy="127" r="9" fill="#120309"/><circle cx="1090" cy="124" r="2.5" fill="#FFF2F7" opacity="0.85"/></g>
+        <g class="p-br"><circle cx="1023" cy="189" r="9" fill="#120309"/><circle cx="1020" cy="186" r="2.5" fill="#FFF2F7" opacity="0.85"/></g>
+        <g class="p-bl"><circle cx="1093" cy="189" r="9" fill="#120309"/><circle cx="1090" cy="186" r="2.5" fill="#FFF2F7" opacity="0.85"/></g>
+        <ellipse cx="1041" cy="140" rx="8" ry="5" fill="#FFFFFF" opacity="0.9" transform="rotate(-20 1041 140)"/>
+      </g>
+      <rect class="lid-up" x="880" y="62" width="350" height="125" fill="url(#lidGrad)"/>
+      <rect class="lid-dn" x="880" y="172" width="350" height="72" fill="#F7F4FA"/>
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M 1232,162 C 1168,78 968,74 892,164" stroke="#3B1D5A" stroke-width="5.5"/>
+      <path d="M 1210,142 L 1240,126 M 1188,122 L 1215,100 M 1156,104 L 1176,80" stroke="#5B3680" stroke-width="2.5"/>
+      <path d="M 1198,172 C 1132,222 978,222 910,172" stroke="#8C74A8" stroke-opacity="0.65" stroke-width="2.2"/>
+      <path class="cl-lash" d="M 1220,162 C 1138,188 982,188 898,164" stroke="#3B1D5A" stroke-width="4.5"/>
+    </g>
+  </g>
+
+  <!-- LOWER BAND: OFFICIAL LN GODDESS SARIEL (Snow Light Edition, pushed lower!) -->
+  <g transform="translate(0, 88)" opacity="0.86">
+    <circle cx="800" cy="495" r="255" fill="url(#sarielCoreLight)"/>
+    <g fill="none" stroke-linecap="round">
+      <line x1="762" y1="295" x2="762" y2="540" stroke="#C026D3" stroke-opacity="0.35" stroke-width="2.5"/>
+      <line x1="838" y1="295" x2="838" y2="540" stroke="#C026D3" stroke-opacity="0.35" stroke-width="2.5"/>
+      <g class="core-rg" stroke="#C026D3">
+        <circle cx="800" cy="500" r="168" stroke-opacity="0.32" stroke-width="2.5" stroke-dasharray="36 14 10 14"/>
+        <circle cx="800" cy="500" r="134" stroke="#6B21A8" stroke-opacity="0.28" stroke-width="1.8"/>
+        <circle cx="670" cy="445" r="24" stroke-opacity="0.4" stroke-width="2"/>
+        <circle cx="930" cy="445" r="24" stroke-opacity="0.4" stroke-width="2"/>
+        <circle cx="695" cy="575" r="28" stroke-opacity="0.35" stroke-width="2"/>
+        <circle cx="905" cy="575" r="28" stroke-opacity="0.35" stroke-width="2"/>
+      </g>
+      <line x1="340" y1="410" x2="706" y2="462" stroke="#B8145C" stroke-opacity="0.4" stroke-width="2.2" stroke-dasharray="12 6"/>
+      <line x1="1260" y1="410" x2="894" y2="462" stroke="#B8145C" stroke-opacity="0.4" stroke-width="2.2" stroke-dasharray="12 6"/>
+    </g>
+
+    <g class="sariel">
+      <!-- Upper Sharp White Bladed Wings -->
+      <g fill="#FFFFFF" stroke="#475569" stroke-width="1.5">
+        <polygon points="782,472 742,354 714,424 762,482"/>
+        <polygon points="768,478 708,376 686,442 752,488"/>
+        <polygon points="758,486 676,406 662,462 746,496"/>
+        <polygon points="750,494 646,444 642,488 742,504"/>
+        <polygon points="818,472 858,354 886,424 838,482"/>
+        <polygon points="832,478 892,376 914,442 848,488"/>
+        <polygon points="842,486 924,406 938,462 854,496"/>
+        <polygon points="850,494 954,444 958,488 858,504"/>
+      </g>
+      <!-- Lower Iconic Cyan & Orange Feathered Hip Wings -->
+      <g stroke="#1E293B" stroke-width="1.4">
+        <path d="M 776,522 C 722,506 654,512 588,548 C 630,554 662,554 688,550 C 642,566 610,584 584,606 C 638,596 686,584 726,568 C 702,584 686,598 674,614 C 722,594 758,572 782,542 Z" fill="url(#lowerWingL)"/>
+        <path d="M 824,522 C 878,506 946,512 1012,548 C 970,554 938,554 912,550 C 958,566 990,584 1016,606 C 962,596 914,584 874,568 C 898,584 914,598 926,614 C 878,594 842,572 818,542 Z" fill="url(#lowerWingR)"/>
+      </g>
+      <!-- Crucified Arms, Fading Legs & Cybernetic White-Black Bodysuit -->
+      <g>
+        <!-- Soft luminous mist behind dissolving lower legs & hand tips -->
+        <ellipse cx="788" cy="604" rx="14" ry="20" fill="url(#legDissolveLightHalo)"/>
+        <ellipse cx="808" cy="624" rx="16" ry="30" fill="url(#legDissolveLightHalo)"/>
+        <ellipse cx="708" cy="469" rx="22" ry="14" fill="url(#legDissolveLightHalo)"/>
+        <ellipse cx="892" cy="469" rx="22" ry="14" fill="url(#legDissolveLightHalo)"/>
+        <path d="M 782,456 L 700,464 L 702,474 L 784,468 Z" fill="url(#armFillLightL)" stroke="url(#armStrokeLightL)" stroke-width="1.5"/>
+        <path d="M 818,456 L 900,464 L 898,474 L 816,468 Z" fill="url(#armFillLightR)" stroke="url(#armStrokeLightR)" stroke-width="1.5"/>
+        <!-- Dissolving pixel fragments at both outstretched hands -->
+        <g>
+          <rect x="708" y="458" width="4" height="4" fill="#FFFFFF" stroke="#C026D3" stroke-opacity="0.35" stroke-width="0.6"/>
+          <rect x="698" y="465" width="4.5" height="4.5" fill="#FFFFFF" stroke="#B8145C" stroke-opacity="0.35" stroke-width="0.6"/>
+          <rect class="px2" x="692" y="462" width="4" height="4" fill="#FFFFFF" stroke="#C026D3" stroke-opacity="0.4" stroke-width="0.6"/>
+          <rect class="px3" x="700" y="472" width="3.5" height="3.5" fill="#E879F9" opacity="0.65"/>
+          <rect x="888" y="458" width="4" height="4" fill="#FFFFFF" stroke="#C026D3" stroke-opacity="0.35" stroke-width="0.6"/>
+          <rect x="898" y="465" width="4.5" height="4.5" fill="#FFFFFF" stroke="#B8145C" stroke-opacity="0.35" stroke-width="0.6"/>
+          <rect class="px1" x="904" y="462" width="4" height="4" fill="#FFFFFF" stroke="#C026D3" stroke-opacity="0.4" stroke-width="0.6"/>
+          <rect class="px2" x="896" y="472" width="3.5" height="3.5" fill="#E879F9" opacity="0.65"/>
+        </g>
+        <!-- Viewer-left leg fading past knee & viewer-right leg tapering/dissolving into white pixels -->
+        <path d="M 784,548 L 796,548 L 794,584 L 791,616 L 782,614 L 782,584 Z" fill="url(#legFillLightL)" stroke="url(#legStrokeLightL)" stroke-width="1.5"/>
+        <path d="M 804,548 L 816,548 L 816,588 L 812,648 L 804,648 L 804,588 Z" fill="url(#legFillLightR)" stroke="url(#legStrokeLightR)" stroke-width="1.5"/>
+        <rect x="782" y="576" width="13" height="5" fill="#1E1B2E" opacity="0.9"/>
+        <rect x="805" y="578" width="12" height="5" fill="#1E1B2E" opacity="0.9"/>
+        <rect x="805" y="598" width="10" height="3.5" fill="#64748B" opacity="0.28"/>
+        <path d="M 783,454 L 817,454 L 813,502 L 820,552 L 780,552 L 787,502 Z" fill="#FFFFFF" stroke="#1E1B2E" stroke-width="1.5"/>
+        <line x1="800" y1="478" x2="800" y2="552" stroke="#1E1B2E" stroke-width="1.8"/>
+        <line x1="788" y1="484" x2="812" y2="484" stroke="#1E1B2E" stroke-width="1.5"/>
+        <rect x="792" y="446" width="16" height="8" fill="#1E1B2E"/>
+      </g>
+      <!-- Dissolving pixel fragments flaking off Sariel's fading legs -->
+      <g>
+        <rect x="783" y="606" width="4" height="4" fill="#FFFFFF" stroke="#C026D3" stroke-opacity="0.35" stroke-width="0.6"/>
+        <rect x="802" y="616" width="4" height="4" fill="#FFFFFF" stroke="#C026D3" stroke-opacity="0.35" stroke-width="0.6"/>
+        <rect x="811" y="628" width="4.5" height="4.5" fill="#FFFFFF" stroke="#B8145C" stroke-opacity="0.35" stroke-width="0.6"/>
+        <rect class="px1" x="788" y="614" width="5" height="5" fill="#FFFFFF" stroke="#C026D3" stroke-opacity="0.4" stroke-width="0.6"/>
+        <rect class="px2" x="806" y="624" width="5.5" height="5.5" fill="#FFFFFF" stroke="#B8145C" stroke-opacity="0.4" stroke-width="0.6"/>
+        <rect class="px3" x="796" y="630" width="4" height="4" fill="#E879F9" opacity="0.7"/>
+        <rect class="px1" x="804" y="642" width="4.5" height="4.5" fill="#FFFFFF" stroke="#0EA5E9" stroke-opacity="0.45" stroke-width="0.6"/>
+        <rect class="px2" x="792" y="646" width="4" height="4" fill="#B8145C" opacity="0.55"/>
+      </g>
+      <!-- Head, Silver-Gray Hair, Turquoise Side Curls & Gold Wing Pins -->
+      <g>
+        <polygon points="776,432 762,424 766,436 778,438" fill="#D97706" stroke="#78350F" stroke-width="1"/>
+        <polygon points="824,432 838,424 834,436 822,438" fill="#D97706" stroke="#78350F" stroke-width="1"/>
+        <path d="M 778,432 C 770,446 772,462 782,466 C 788,456 788,442 784,432 Z" fill="#0EA5E9" stroke="#0369A1" stroke-width="1"/>
+        <path d="M 822,432 C 830,446 828,462 818,466 C 812,456 812,442 816,432 Z" fill="#0EA5E9" stroke="#0369A1" stroke-width="1"/>
+        <ellipse cx="800" cy="434" rx="14" ry="17" fill="#FFFFFF" stroke="#1E1B2E" stroke-width="1.4"/>
+        <path d="M 782,430 C 782,406 818,406 818,430 L 820,442 L 812,432 L 806,440 L 800,432 L 794,440 L 788,432 L 780,442 Z" fill="#CBD5E1" stroke="#334155" stroke-width="1.2"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0" y="720" width="1600" height="180" fill="url(#bottomFadeLight)"/>
+</svg>

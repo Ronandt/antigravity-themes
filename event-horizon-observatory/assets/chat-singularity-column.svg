@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <radialGradient id="wellGlowFwd" cx="50%" cy="100%" r="54%">
+      <stop offset="0%" stop-color="#FFF4D2" stop-opacity="0.56"/>
+      <stop offset="28%" stop-color="#79E2F2" stop-opacity="0.34"/>
+      <stop offset="62%" stop-color="#E6C27A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#07080D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="wellGlowRev" cx="50%" cy="100%" r="54%">
+      <stop offset="0%" stop-color="#FFF4D2" stop-opacity="0.56"/>
+      <stop offset="28%" stop-color="#C4A5FF" stop-opacity="0.38"/>
+      <stop offset="62%" stop-color="#E6C27A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#07080D" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="wellCyanFade" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#79E2F2" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#79E2F2" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#79E2F2" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#79E2F2" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#79E2F2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wellVioletFade" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#C4A5FF" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#C4A5FF" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#C4A5FF" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#C4A5FF" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#C4A5FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wellGoldFade" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#E6C27A" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#E6C27A" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#E6C27A" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#E6C27A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E6C27A" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="horizonBeamFwd" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#E6C27A" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#E6C27A" stop-opacity="0.40"/>
+      <stop offset="45%" stop-color="#79E2F2" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#FFFDF5" stop-opacity="1.0"/>
+      <stop offset="55%" stop-color="#79E2F2" stop-opacity="0.92"/>
+      <stop offset="82%" stop-color="#E6C27A" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#E6C27A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="horizonBeamRev" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#E6C27A" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#E6C27A" stop-opacity="0.40"/>
+      <stop offset="45%" stop-color="#C4A5FF" stop-opacity="0.94"/>
+      <stop offset="50%" stop-color="#FFFDF5" stop-opacity="1.0"/>
+      <stop offset="55%" stop-color="#C4A5FF" stop-opacity="0.94"/>
+      <stop offset="82%" stop-color="#E6C27A" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#E6C27A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    /* MASTER 24s POLARITY REVERSAL SYNCED WITH chat-singularity-bg.svg! */
+    @keyframes orbReverse {
+      0%   { transform: rotate(0deg); animation-timing-function: cubic-bezier(0.32, 0.04, 0.25, 1); }
+      47%  { transform: rotate(720deg); animation-timing-function: ease-in-out; }
+      53%  { transform: rotate(720deg); animation-timing-function: cubic-bezier(0.32, 0.04, 0.25, 1); }
+      97%  { transform: rotate(0deg); animation-timing-function: ease-in-out; }
+      100% { transform: rotate(0deg); }
+    }
+    @keyframes crownReverse {
+      0%   { transform: rotate(0deg); animation-timing-function: cubic-bezier(0.32, 0.04, 0.25, 1); }
+      47%  { transform: rotate(240deg); animation-timing-function: ease-in-out; }
+      53%  { transform: rotate(240deg); animation-timing-function: cubic-bezier(0.32, 0.04, 0.25, 1); }
+      97%  { transform: rotate(0deg); animation-timing-function: ease-in-out; }
+      100% { transform: rotate(0deg); }
+    }
+    /* Gravity-well flexes and rebounds cleanly at each polarity reversal (46-54% and 96-4%)! */
+    @keyframes wellInvertFlex {
+      0%, 42%, 58%, 92%, 100% { transform: scaleY(1); }
+      48%, 98%                { transform: scaleY(0.68); }
+      52%, 2%                 { transform: scaleY(1.18); }
+    }
+    @keyframes coreInvertPulse {
+      0%, 43%, 57%, 93%, 100% { transform: scale(1); }
+      50%, 99%                { transform: scale(1.65); }
+    }
+    @keyframes polFwdCol {
+      0%, 44%, 98%, 100% { opacity: 1; }
+      52%, 92%           { opacity: 0; }
+    }
+    @keyframes polRevCol {
+      0%, 44%, 98%, 100% { opacity: 0; }
+      52%, 92%           { opacity: 1; }
+    }
+
+    .crown-rot  { animation: crownReverse 24s infinite; }
+    .mini-orb   { animation: orbReverse 24s infinite; }
+    .well-flex  { animation: wellInvertFlex 24s ease-in-out infinite; }
+    .core-flare { animation: coreInvertPulse 24s ease-in-out infinite; }
+    .p-fwd      { animation: polFwdCol 24s ease-in-out infinite; }
+    .p-rev      { animation: polRevCol 24s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .crown-rot, .mini-orb, .well-flex, .core-flare, .p-fwd, .p-rev {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- TOP COLUMN CANOPY: Floating Celestial Sight Crown (reverses rotation in lockstep!) -->
+  <svg x="0%" y="0%" width="100%" height="100%" viewBox="0 0 800 90" preserveAspectRatio="xMidYMin meet">
+    <g opacity="0.72">
+      <path class="p-fwd" d="M 100,12 Q 400,44 700,12" fill="none" stroke="url(#horizonBeamFwd)" stroke-width="1.0"/>
+      <path class="p-rev" d="M 100,12 Q 400,44 700,12" fill="none" stroke="url(#horizonBeamRev)" stroke-width="1.0"/>
+      <g transform="translate(400, 26)">
+        <g class="crown-rot">
+          <circle r="13" fill="none" stroke="#E6C27A" stroke-width="0.95" stroke-dasharray="5 3"/>
+          <line class="p-fwd" x1="-18" y1="0" x2="-9" y2="0" stroke="#79E2F2" stroke-width="1.15"/>
+          <line class="p-fwd" x1="9" y1="0" x2="18" y2="0" stroke="#79E2F2" stroke-width="1.15"/>
+          <line class="p-rev" x1="-18" y1="0" x2="-9" y2="0" stroke="#C4A5FF" stroke-width="1.15"/>
+          <line class="p-rev" x1="9" y1="0" x2="18" y2="0" stroke="#C4A5FF" stroke-width="1.15"/>
+        </g>
+        <circle r="4.2" fill="#07080D" stroke="#FFFDF5" stroke-width="1.1"/>
+      </g>
+    </g>
+  </svg>
+
+  <!-- BOTTOM COLUMN SINGULARITY REACTOR: Drives the 24s orbital reversal & polarity flip (No shockwave!) -->
+  <svg x="0%" y="0%" width="100%" height="100%" viewBox="0 0 800 280" preserveAspectRatio="xMidYMax meet">
+    <g>
+      <ellipse class="p-fwd" cx="400" cy="166" rx="280" ry="60" fill="url(#wellGlowFwd)"/>
+      <ellipse class="p-rev" cx="400" cy="166" rx="280" ry="60" fill="url(#wellGlowRev)"/>
+      <g class="well-flex" style="transform-origin: 400px 164px;">
+        <g class="p-fwd"><polyline points="40,112.01 52,112.01 64,112.02 76,112.03 88,112.05 100,112.08 112,112.12 124,112.18 136,112.26 148,112.37 160,112.53 172,112.74 184,113.01 196,113.36 208,113.81 220,114.35 232,115.01 244,115.79 256,116.69 268,117.71 280,118.82 292,120.02 304,121.27 316,122.54 328,123.77 340,124.93 352,125.96 364,126.82 376,127.46 388,127.86 400,128 412,127.86 424,127.46 436,126.82 448,125.96 460,124.93 472,123.77 484,122.54 496,121.27 508,120.02 520,118.82 532,117.71 544,116.69 556,115.79 568,115.01 580,114.35 592,113.81 604,113.36 616,113.01 628,112.74 640,112.53 652,112.37 664,112.26 676,112.18 688,112.12 700,112.08 712,112.05 724,112.03 736,112.02 748,112.01 760,112.01" fill="none" stroke="url(#wellCyanFade)" stroke-width="0.9" opacity="0.24"/><polyline points="40,121.51 52,121.52 64,121.53 76,121.54 88,121.57 100,121.61 112,121.67 124,121.75 136,121.86 148,122.02 160,122.24 172,122.53 184,122.92 196,123.41 208,124.03 220,124.79 232,125.72 244,126.81 256,128.07 268,129.49 280,131.05 292,132.73 304,134.48 316,136.25 328,137.98 340,139.6 352,141.05 364,142.25 376,143.15 388,143.71 400,143.9 412,143.71 424,143.15 436,142.25 448,141.05 460,139.6 472,137.98 484,136.25 496,134.48 508,132.73 520,131.05 532,129.49 544,128.07 556,126.81 568,125.72 580,124.79 592,124.03 604,123.41 616,122.92 628,122.53 640,122.24 652,122.02 664,121.86 676,121.75 688,121.67 700,121.61 712,121.57 724,121.54 736,121.53 748,121.52 760,121.51" fill="none" stroke="url(#wellGoldFade)" stroke-width="0.9" opacity="0.32"/><polyline points="40,131.01 52,131.02 64,131.04 76,131.06 88,131.09 100,131.14 112,131.21 124,131.32 136,131.47 148,131.67 160,131.95 172,132.33 184,132.82 196,133.45 208,134.25 220,135.23 232,136.42 244,137.82 256,139.44 268,141.27 280,143.28 292,145.44 304,147.69 316,149.97 328,152.19 340,154.27 352,156.13 364,157.67 376,158.83 388,159.56 400,159.8 412,159.56 424,158.83 436,157.67 448,156.13 460,154.27 472,152.19 484,149.97 496,147.69 508,145.44 520,143.28 532,141.27 544,139.44 556,137.82 568,136.42 580,135.23 592,134.25 604,133.45 616,132.82 628,132.33 640,131.95 652,131.67 664,131.47 676,131.32 688,131.21 700,131.14 712,131.09 724,131.06 736,131.04 748,131.02 760,131.01" fill="none" stroke="url(#wellCyanFade)" stroke-width="0.9" opacity="0.4"/><polyline points="40,140.52 52,140.53 64,140.54 76,140.57 88,140.61 100,140.67 112,140.76 124,140.89 136,141.07 148,141.32 160,141.67 172,142.12 184,142.73 196,143.5 208,144.47 220,145.68 232,147.13 244,148.84 256,150.82 268,153.05 280,155.51 292,158.15 304,160.9 316,163.69 328,166.4 340,168.95 352,171.21 364,173.1 376,174.52 388,175.4 400,175.7 412,175.4 424,174.52 436,173.1 448,171.21 460,168.95 472,166.4 484,163.69 496,160.9 508,158.15 520,155.51 532,153.05 544,150.82 556,148.84 568,147.13 580,145.68 592,144.47 604,143.5 616,142.73 628,142.12 640,141.67 652,141.32 664,141.07 676,140.89 688,140.76 700,140.67 712,140.61 724,140.57 736,140.54 748,140.53 760,140.52" fill="none" stroke="url(#wellGoldFade)" stroke-width="0.9" opacity="0.48"/><polyline points="40,150.02 52,150.03 64,150.05 76,150.08 88,150.13 100,150.2 112,150.31 124,150.46 136,150.67 148,150.97 160,151.38 172,151.92 184,152.63 196,153.55 208,154.7 220,156.12 232,157.83 244,159.86 256,162.2 268,164.84 280,167.74 292,170.86 304,174.11 316,177.4 328,180.61 340,183.62 352,186.3 364,188.53 376,190.21 388,191.25 400,191.6 412,191.25 424,190.21 436,188.53 448,186.3 460,183.62 472,180.61 484,177.4 496,174.11 508,170.86 520,167.74 532,164.84 544,162.2 556,159.86 568,157.83 580,156.12 592,154.7 604,153.55 616,152.63 628,151.92 640,151.38 652,150.97 664,150.67 676,150.46 688,150.31 700,150.2 712,150.13 724,150.08 736,150.05 748,150.03 760,150.02" fill="none" stroke="url(#wellCyanFade)" stroke-width="0.9" opacity="0.56"/><polyline points="40,159.52 52,159.54 64,159.56 76,159.6 88,159.65 100,159.73 112,159.85 124,160.03 136,160.28 148,160.62 160,161.09 172,161.71 184,162.54 196,163.59 208,164.92 220,166.56 232,168.54 244,170.87 256,173.57 268,176.62 280,179.97 292,183.57 304,187.32 316,191.12 328,194.82 340,198.29 352,201.38 364,203.96 376,205.89 388,207.09 400,207.5 412,207.09 424,205.89 436,203.96 448,201.38 460,198.29 472,194.82 484,191.12 496,187.32 508,183.57 520,179.97 532,176.62 544,173.57 556,170.87 568,168.54 580,166.56 592,164.92 604,163.59 616,162.54 628,161.71 640,161.09 652,160.62 664,160.28 676,160.03 688,159.85 700,159.73 712,159.65 724,159.6 736,159.56 748,159.54 760,159.52" fill="none" stroke="url(#wellGoldFade)" stroke-width="0.9" opacity="0.64"/></g>
+        <g class="p-rev"><polyline points="40,112.01 52,112.01 64,112.02 76,112.03 88,112.05 100,112.08 112,112.12 124,112.18 136,112.26 148,112.37 160,112.53 172,112.74 184,113.01 196,113.36 208,113.81 220,114.35 232,115.01 244,115.79 256,116.69 268,117.71 280,118.82 292,120.02 304,121.27 316,122.54 328,123.77 340,124.93 352,125.96 364,126.82 376,127.46 388,127.86 400,128 412,127.86 424,127.46 436,126.82 448,125.96 460,124.93 472,123.77 484,122.54 496,121.27 508,120.02 520,118.82 532,117.71 544,116.69 556,115.79 568,115.01 580,114.35 592,113.81 604,113.36 616,113.01 628,112.74 640,112.53 652,112.37 664,112.26 676,112.18 688,112.12 700,112.08 712,112.05 724,112.03 736,112.02 748,112.01 760,112.01" fill="none" stroke="url(#wellVioletFade)" stroke-width="0.9" opacity="0.24"/><polyline points="40,121.51 52,121.52 64,121.53 76,121.54 88,121.57 100,121.61 112,121.67 124,121.75 136,121.86 148,122.02 160,122.24 172,122.53 184,122.92 196,123.41 208,124.03 220,124.79 232,125.72 244,126.81 256,128.07 268,129.49 280,131.05 292,132.73 304,134.48 316,136.25 328,137.98 340,139.6 352,141.05 364,142.25 376,143.15 388,143.71 400,143.9 412,143.71 424,143.15 436,142.25 448,141.05 460,139.6 472,137.98 484,136.25 496,134.48 508,132.73 520,131.05 532,129.49 544,128.07 556,126.81 568,125.72 580,124.79 592,124.03 604,123.41 616,122.92 628,122.53 640,122.24 652,122.02 664,121.86 676,121.75 688,121.67 700,121.61 712,121.57 724,121.54 736,121.53 748,121.52 760,121.51" fill="none" stroke="url(#wellGoldFade)" stroke-width="0.9" opacity="0.32"/><polyline points="40,131.01 52,131.02 64,131.04 76,131.06 88,131.09 100,131.14 112,131.21 124,131.32 136,131.47 148,131.67 160,131.95 172,132.33 184,132.82 196,133.45 208,134.25 220,135.23 232,136.42 244,137.82 256,139.44 268,141.27 280,143.28 292,145.44 304,147.69 316,149.97 328,152.19 340,154.27 352,156.13 364,157.67 376,158.83 388,159.56 400,159.8 412,159.56 424,158.83 436,157.67 448,156.13 460,154.27 472,152.19 484,149.97 496,147.69 508,145.44 520,143.28 532,141.27 544,139.44 556,137.82 568,136.42 580,135.23 592,134.25 604,133.45 616,132.82 628,132.33 640,131.95 652,131.67 664,131.47 676,131.32 688,131.21 700,131.14 712,131.09 724,131.06 736,131.04 748,131.02 760,131.01" fill="none" stroke="url(#wellVioletFade)" stroke-width="0.9" opacity="0.4"/><polyline points="40,140.52 52,140.53 64,140.54 76,140.57 88,140.61 100,140.67 112,140.76 124,140.89 136,141.07 148,141.32 160,141.67 172,142.12 184,142.73 196,143.5 208,144.47 220,145.68 232,147.13 244,148.84 256,150.82 268,153.05 280,155.51 292,158.15 304,160.9 316,163.69 328,166.4 340,168.95 352,171.21 364,173.1 376,174.52 388,175.4 400,175.7 412,175.4 424,174.52 436,173.1 448,171.21 460,168.95 472,166.4 484,163.69 496,160.9 508,158.15 520,155.51 532,153.05 544,150.82 556,148.84 568,147.13 580,145.68 592,144.47 604,143.5 616,142.73 628,142.12 640,141.67 652,141.32 664,141.07 676,140.89 688,140.76 700,140.67 712,140.61 724,140.57 736,140.54 748,140.53 760,140.52" fill="none" stroke="url(#wellGoldFade)" stroke-width="0.9" opacity="0.48"/><polyline points="40,150.02 52,150.03 64,150.05 76,150.08 88,150.13 100,150.2 112,150.31 124,150.46 136,150.67 148,150.97 160,151.38 172,151.92 184,152.63 196,153.55 208,154.7 220,156.12 232,157.83 244,159.86 256,162.2 268,164.84 280,167.74 292,170.86 304,174.11 316,177.4 328,180.61 340,183.62 352,186.3 364,188.53 376,190.21 388,191.25 400,191.6 412,191.25 424,190.21 436,188.53 448,186.3 460,183.62 472,180.61 484,177.4 496,174.11 508,170.86 520,167.74 532,164.84 544,162.2 556,159.86 568,157.83 580,156.12 592,154.7 604,153.55 616,152.63 628,151.92 640,151.38 652,150.97 664,150.67 676,150.46 688,150.31 700,150.2 712,150.13 724,150.08 736,150.05 748,150.03 760,150.02" fill="none" stroke="url(#wellVioletFade)" stroke-width="0.9" opacity="0.56"/><polyline points="40,159.52 52,159.54 64,159.56 76,159.6 88,159.65 100,159.73 112,159.85 124,160.03 136,160.28 148,160.62 160,161.09 172,161.71 184,162.54 196,163.59 208,164.92 220,166.56 232,168.54 244,170.87 256,173.57 268,176.62 280,179.97 292,183.57 304,187.32 316,191.12 328,194.82 340,198.29 352,201.38 364,203.96 376,205.89 388,207.09 400,207.5 412,207.09 424,205.89 436,203.96 448,201.38 460,198.29 472,194.82 484,191.12 496,187.32 508,183.57 520,179.97 532,176.62 544,173.57 556,170.87 568,168.54 580,166.56 592,164.92 604,163.59 616,162.54 628,161.71 640,161.09 652,160.62 664,160.28 676,160.03 688,159.85 700,159.73 712,159.65 724,159.6 736,159.56 748,159.54 760,159.52" fill="none" stroke="url(#wellGoldFade)" stroke-width="0.9" opacity="0.64"/></g>
+        <path d="M 112,112 Q 176,146 240,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.05"/><path d="M 148,112 Q 204,146 260,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.11"/><path d="M 184,112 Q 232,146 280,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.16"/><path d="M 220,112 Q 260,146 300,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.2"/><path d="M 256,112 Q 288,146 320,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.24"/><path d="M 292,112 Q 316,146 340,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.28"/><path d="M 328,112 Q 344,146 360,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.32"/><path d="M 364,112 Q 372,146 380,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.34"/><path d="M 400,112 Q 400,146 400,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.36"/><path d="M 436,112 Q 428,146 420,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.34"/><path d="M 472,112 Q 456,146 440,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.32"/><path d="M 508,112 Q 484,146 460,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.28"/><path d="M 544,112 Q 512,146 480,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.24"/><path d="M 580,112 Q 540,146 500,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.2"/><path d="M 616,112 Q 568,146 520,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.16"/><path d="M 652,112 Q 596,146 540,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.11"/><path d="M 688,112 Q 624,146 560,168" fill="none" stroke="#E6C27A" stroke-width="0.7" opacity="0.05"/>
+      </g>
+      <line class="p-fwd" x1="60" y1="164" x2="740" y2="164" stroke="url(#horizonBeamFwd)" stroke-width="1.6"/>
+      <line class="p-rev" x1="60" y1="164" x2="740" y2="164" stroke="url(#horizonBeamRev)" stroke-width="1.6"/>
+      <g transform="translate(400, 164)">
+        <!-- Orbiting micro-sparks that physically brake, pause, and REVERSE with the entire sky! -->
+        <g class="mini-orb">
+          <ellipse rx="34" ry="7.5" fill="none" stroke="#E6C27A" stroke-width="0.75" opacity="0.62"/>
+          <circle class="p-fwd" cx="34" cy="0" r="2.1" fill="#79E2F2"/>
+          <circle class="p-rev" cx="34" cy="0" r="2.1" fill="#C4A5FF"/>
+          <circle cx="-34" cy="0" r="1.8" fill="#FFFDF5"/>
+        </g>
+        <g class="core-flare">
+          <circle r="6" fill="#05060B" stroke="#FFFDF5" stroke-width="1.5"/>
+          <ellipse class="p-fwd" rx="26" ry="3.5" fill="#79E2F2" opacity="0.76"/>
+          <ellipse class="p-rev" rx="26" ry="3.5" fill="#C4A5FF" opacity="0.80"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+</svg>

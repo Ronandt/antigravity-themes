@@ -1,0 +1,12 @@
+{
+  "name": "event-horizon-observatory",
+  "displayName": "Event Horizon Observatory",
+  "version": "1.0.0",
+  "description": "Paired Dark (Singularity) and Light (Celestial Star Atlas) cosmic observatory UI themes with astrophysically computed CSS-animated SVG wallpapers, Einstein-lensed starfields, counter-rotating brass astrolabe rings, and spacetime-curved Chat column instrumentation.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Tune the Event Horizon Observatory chat wallpaper opacity for deeper focus",
+    "Create a violet-quasar alternate palette inside Event Horizon Observatory",
+    "Adjust the astrolabe rotation speeds or disable motion in Event Horizon Observatory"
+  ]
+}

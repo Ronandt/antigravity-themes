@@ -1,0 +1,62 @@
+{
+  "id": "shalltear-crimson",
+  "label": "Shalltear Crimson Pixel",
+  "mode": "dark",
+  "seeds": {
+    "background": "#120B14",
+    "foreground": "#F0E8F2",
+    "primary": "#C92242",
+    "primaryForeground": "#FFF5F7",
+    "codeForeground": "#F2A3B8",
+    "sidebar": "#0D080F",
+    "card": "#1A101D",
+    "homeGlow": "#D6284938",
+    "border": "#D6284933",
+    "cardBorder": "#E0B35430",
+    "link": "#FF6B8A",
+    "success": "#6AD49B",
+    "warning": "#E6BE6A",
+    "error": "#FF5C77",
+    "sidebarStrong": "#08050A",
+    "cardStrong": "#211426",
+    "borderStrong": "#E04A6A66",
+    "cardBorderStrong": "#E6BE6A5C"
+  },
+  "syntax": {
+    "comment": "#8E7699",
+    "punctuation": "#B5A3BE",
+    "property": "#E8C4D8",
+    "deleted": "#FF5C77",
+    "inserted": "#6AD49B",
+    "tag": "#FF5C7C",
+    "constant": "#D49BFF",
+    "number": "#D49BFF",
+    "string": "#8FD9A8",
+    "attrName": "#E6BE6A",
+    "builtin": "#FF8AA1",
+    "operator": "#E87A90",
+    "variable": "#F0E8F2",
+    "attrValue": "#8FD9A8",
+    "keyword": "#FF5C7C",
+    "function": "#E6BE6A",
+    "className": "#F5D487",
+    "regex": "#7CD4E6"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-nazarick.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-bg.svg",
+      "rendering": "pixelated",
+      "opacity": 0.45
+    },
+    "chatColumn": {
+      "src": "assets/chat-column.svg",
+      "rendering": "pixelated",
+      "opacity": 0.92
+    }
+  }
+}

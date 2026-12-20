@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges">
+  <style>
+    @keyframes petalFallA {
+      0% { transform: translate(0px, -18px); opacity: 0; }
+      15% { opacity: 0.85; }
+      85% { opacity: 0.7; }
+      100% { transform: translate(-42px, 288px); opacity: 0; }
+    }
+    @keyframes petalFallB {
+      0% { transform: translate(0px, -22px); opacity: 0; }
+      18% { opacity: 0.75; }
+      82% { opacity: 0.6; }
+      100% { transform: translate(-28px, 292px); opacity: 0; }
+    }
+    @keyframes cloudDrift {
+      0% { transform: translateX(-24px); opacity: 0.35; }
+      50% { transform: translateX(28px); opacity: 0.55; }
+      100% { transform: translateX(-24px); opacity: 0.35; }
+    }
+    @keyframes fogSlide {
+      0% { transform: translateX(0px); opacity: 0.22; }
+      50% { transform: translateX(22px); opacity: 0.36; }
+      100% { transform: translateX(0px); opacity: 0.22; }
+    }
+    @keyframes batFly {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      12% { opacity: 0.6; }
+      50% { transform: translate(64px, -8px); opacity: 0.7; }
+      88% { opacity: 0.5; }
+      100% { transform: translate(128px, -2px); opacity: 0; }
+    }
+    @keyframes candleFlicker {
+      0%, 100% { opacity: 0.85; transform: translateY(0px); }
+      40% { opacity: 1; transform: translateY(-1px); }
+      75% { opacity: 0.72; transform: translateY(0px); }
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.38; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.88; }
+    }
+    @keyframes emberUp {
+      0% { transform: translate(0px, 8px); opacity: 0; }
+      25% { opacity: 0.75; }
+      80% { opacity: 0.35; }
+      100% { transform: translate(6px, -64px); opacity: 0; }
+    }
+
+    .p1 { animation: petalFallA 20s linear infinite; }
+    .p2 { animation: petalFallB 25s linear -8s infinite; }
+    .p3 { animation: petalFallA 23s linear -14s infinite; }
+    .p4 { animation: petalFallB 27s linear -4s infinite; }
+    .p5 { animation: petalFallA 21s linear -17s infinite; }
+    .cloud { animation: cloudDrift 34s ease-in-out infinite; }
+    .fog   { animation: fogSlide 26s ease-in-out infinite; }
+    .bat1  { animation: batFly 28s linear -4s infinite; }
+    .bat2  { animation: batFly 36s linear -18s infinite; }
+    .flA   { animation: candleFlicker 0.55s steps(2) infinite; }
+    .flB   { animation: candleFlicker 0.7s steps(2) -0.25s infinite; }
+    .glow  { animation: glowPulse 1.6s steps(3) infinite; }
+    .s1    { animation: twinkle 4.2s steps(3) infinite; }
+    .s2    { animation: twinkle 5.8s steps(3) -2s infinite; }
+    .s3    { animation: twinkle 5.0s steps(3) -3.5s infinite; }
+    .e1    { animation: emberUp 9s linear infinite; }
+    .e2    { animation: emberUp 11s linear -5s infinite; }
+    .e3    { animation: emberUp 10s linear -2s infinite; }
+    .e4    { animation: emberUp 12s linear -7s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .p1, .p2, .p3, .p4, .p5, .cloud, .fog, .bat1, .bat2,
+      .flA, .flB, .glow, .s1, .s2, .s3, .e1, .e2, .e3, .e4 {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Deep gothic plum-black base -->
+  <rect width="480" height="270" fill="#120B14"/>
+
+  <!-- Stepped dithered night-sky atmosphere at top -->
+  <rect x="0" y="0" width="480" height="36" fill="#190E1E"/>
+  <rect x="0" y="36" width="480" height="2" fill="#150C18"/>
+  <rect x="0" y="38" width="480" height="2" fill="#190E1E"/>
+  <rect x="0" y="40" width="480" height="22" fill="#150C18"/>
+  <rect x="0" y="62" width="480" height="2" fill="#120B14"/>
+  <rect x="0" y="64" width="480" height="2" fill="#150C18"/>
+
+  <!-- Detailed Dithered Crimson Blood Moon (shifted inward so portrait panes don't crop it) -->
+  <g transform="translate(-32, 0)" opacity="0.34">
+    <rect x="314" y="16" width="40" height="40" fill="#3D1022"/>
+    <rect x="320" y="10" width="28" height="52" fill="#3D1022"/>
+    <rect x="308" y="22" width="52" height="28" fill="#3D1022"/>
+    <rect x="320" y="18" width="28" height="36" fill="#6B1632"/>
+    <rect x="314" y="24" width="40" height="24" fill="#6B1632"/>
+    <rect x="322" y="20" width="24" height="32" fill="#A61E41"/>
+    <rect x="318" y="24" width="32" height="24" fill="#A61E41"/>
+    <rect x="324" y="24" width="20" height="24" fill="#D62849"/>
+    <rect x="322" y="26" width="24" height="20" fill="#D62849"/>
+    <!-- Pixel moon craters -->
+    <rect x="326" y="28" width="5" height="4" fill="#A61E41"/>
+    <rect x="336" y="36" width="4" height="4" fill="#A61E41"/>
+    <rect x="329" y="40" width="4" height="2" fill="#A61E41"/>
+  </g>
+
+  <!-- Slowly drifting dark pixel clouds across moon -->
+  <g class="cloud" fill="#1C1024">
+    <rect x="286" y="34" width="42" height="4"/>
+    <rect x="294" y="31" width="26" height="3"/>
+    <rect x="338" y="46" width="36" height="3"/>
+    <rect x="130" y="28" width="48" height="4"/>
+    <rect x="142" y="25" width="24" height="3"/>
+  </g>
+
+  <!-- ==================== TOP-ANCHORED HANGING GOTHIC BRAZIERS (pushed further left & right) ==================== -->
+  <!-- Left hanging candelabra -->
+  <g transform="translate(-14, 0)">
+    <rect x="132" y="0" width="2" height="28" fill="#2A1B33"/>
+    <rect x="132" y="4" width="2" height="2" fill="#140C1A"/>
+    <rect x="132" y="10" width="2" height="2" fill="#140C1A"/>
+    <rect x="132" y="16" width="2" height="2" fill="#140C1A"/>
+    <rect x="132" y="22" width="2" height="2" fill="#140C1A"/>
+    <!-- Wrought-iron chandelier crossbar -->
+    <rect x="122" y="28" width="22" height="2" fill="#3B2747"/>
+    <rect x="127" y="30" width="12" height="2" fill="#2A1B33"/>
+    <rect x="131" y="32" width="4" height="3" fill="#E0B354" opacity="0.5"/>
+    <!-- Warm brazier glow -->
+    <g class="glow">
+      <rect x="114" y="14" width="38" height="24" fill="#6E192E"/>
+      <rect x="120" y="18" width="26" height="14" fill="#A83A32"/>
+    </g>
+    <!-- 3 pixel candles -->
+    <rect x="123" y="24" width="2" height="4" fill="#D8CCE0" opacity="0.7"/>
+    <rect x="132" y="23" width="2" height="5" fill="#D8CCE0" opacity="0.7"/>
+    <rect x="141" y="24" width="2" height="4" fill="#D8CCE0" opacity="0.7"/>
+    <g class="flA">
+      <rect x="123" y="21" width="2" height="3" fill="#FF4D6D"/>
+      <rect x="123" y="22" width="2" height="2" fill="#F5D487"/>
+      <rect x="132" y="19" width="2" height="4" fill="#FF4D6D"/>
+      <rect x="132" y="21" width="2" height="2" fill="#FFF3C4"/>
+      <rect x="141" y="21" width="2" height="3" fill="#FF4D6D"/>
+      <rect x="141" y="22" width="2" height="2" fill="#F5D487"/>
+    </g>
+  </g>
+
+  <!-- Right hanging candelabra -->
+  <g transform="translate(14, 0)">
+    <rect x="346" y="0" width="2" height="24" fill="#2A1B33"/>
+    <rect x="346" y="4" width="2" height="2" fill="#140C1A"/>
+    <rect x="346" y="10" width="2" height="2" fill="#140C1A"/>
+    <rect x="346" y="16" width="2" height="2" fill="#140C1A"/>
+    <rect x="336" y="24" width="22" height="2" fill="#3B2747"/>
+    <rect x="341" y="26" width="12" height="2" fill="#2A1B33"/>
+    <rect x="345" y="28" width="4" height="3" fill="#E0B354" opacity="0.5"/>
+    <g class="glow">
+      <rect x="328" y="10" width="38" height="24" fill="#6E192E"/>
+      <rect x="334" y="14" width="26" height="14" fill="#A83A32"/>
+    </g>
+    <rect x="337" y="20" width="2" height="4" fill="#D8CCE0" opacity="0.7"/>
+    <rect x="346" y="19" width="2" height="5" fill="#D8CCE0" opacity="0.7"/>
+    <rect x="355" y="20" width="2" height="4" fill="#D8CCE0" opacity="0.7"/>
+    <g class="flB">
+      <rect x="337" y="17" width="2" height="3" fill="#FF4D6D"/>
+      <rect x="337" y="18" width="2" height="2" fill="#F5D487"/>
+      <rect x="346" y="15" width="2" height="4" fill="#FF4D6D"/>
+      <rect x="346" y="17" width="2" height="2" fill="#FFF3C4"/>
+      <rect x="355" y="17" width="2" height="3" fill="#FF4D6D"/>
+      <rect x="355" y="18" width="2" height="2" fill="#F5D487"/>
+    </g>
+  </g>
+
+  <!-- ==================== WIDE-SCREEN NAZARICK PILLARS & TORCHES (Left & Right) ==================== -->
+  <g>
+    <rect x="0" y="0" width="42" height="270" fill="#170E1C"/>
+    <rect x="42" y="0" width="4" height="270" fill="#22142A"/>
+    <rect x="46" y="0" width="1" height="270" fill="#301C3B"/>
+    <!-- Stained-glass lancet window (left) -->
+    <rect x="12" y="24" width="18" height="62" fill="#0D0711"/>
+    <rect x="15" y="19" width="12" height="5" fill="#0D0711"/>
+    <rect x="18" y="15" width="6" height="4" fill="#0D0711"/>
+    <rect x="14" y="27" width="6" height="24" fill="#5E152E" opacity="0.65"/>
+    <rect x="22" y="27" width="6" height="24" fill="#5E152E" opacity="0.65"/>
+    <rect x="14" y="54" width="6" height="28" fill="#3D1229" opacity="0.65"/>
+    <rect x="22" y="54" width="6" height="28" fill="#3D1229" opacity="0.65"/>
+    <rect x="18" y="20" width="6" height="5" fill="#9A722F" opacity="0.6"/>
+    <!-- Left wall torch -->
+    <g class="glow">
+      <rect x="20" y="112" width="34" height="34" fill="#5C1826"/>
+      <rect x="26" y="118" width="22" height="22" fill="#9E332E"/>
+    </g>
+    <rect x="35" y="132" width="4" height="12" fill="#3A2520"/>
+    <rect x="34" y="130" width="6" height="3" fill="#4A3B54"/>
+    <g class="flA">
+      <rect x="35" y="123" width="4" height="7" fill="#D62849"/>
+      <rect x="36" y="120" width="2" height="3" fill="#FF4D6D"/>
+      <rect x="36" y="125" width="2" height="4" fill="#E0B354"/>
+      <rect x="36" y="127" width="2" height="2" fill="#FFF3C4"/>
+    </g>
+    <rect class="e1" x="36" y="118" width="1" height="1" fill="#F5D487"/>
+    <rect class="e2" x="38" y="116" width="1" height="1" fill="#FF4D6D"/>
+  </g>
+
+  <g>
+    <rect x="438" y="0" width="42" height="270" fill="#170E1C"/>
+    <rect x="434" y="0" width="4" height="270" fill="#22142A"/>
+    <rect x="433" y="0" width="1" height="270" fill="#301C3B"/>
+    <!-- Stained-glass lancet window (right) -->
+    <rect x="450" y="24" width="18" height="62" fill="#0D0711"/>
+    <rect x="453" y="19" width="12" height="5" fill="#0D0711"/>
+    <rect x="456" y="15" width="6" height="4" fill="#0D0711"/>
+    <rect x="452" y="27" width="6" height="24" fill="#5E152E" opacity="0.65"/>
+    <rect x="460" y="27" width="6" height="24" fill="#5E152E" opacity="0.65"/>
+    <rect x="452" y="54" width="6" height="28" fill="#3D1229" opacity="0.65"/>
+    <rect x="460" y="54" width="6" height="28" fill="#3D1229" opacity="0.65"/>
+    <rect x="456" y="20" width="6" height="5" fill="#9A722F" opacity="0.6"/>
+    <!-- Right wall torch -->
+    <g class="glow">
+      <rect x="426" y="112" width="34" height="34" fill="#5C1826"/>
+      <rect x="432" y="118" width="22" height="22" fill="#9E332E"/>
+    </g>
+    <rect x="441" y="132" width="4" height="12" fill="#3A2520"/>
+    <rect x="440" y="130" width="6" height="3" fill="#4A3B54"/>
+    <g class="flB">
+      <rect x="441" y="123" width="4" height="7" fill="#D62849"/>
+      <rect x="442" y="120" width="2" height="3" fill="#FF4D6D"/>
+      <rect x="442" y="125" width="2" height="4" fill="#E0B354"/>
+      <rect x="442" y="127" width="2" height="2" fill="#FFF3C4"/>
+    </g>
+    <rect class="e3" x="442" y="118" width="1" height="1" fill="#F5D487"/>
+    <rect class="e4" x="444" y="116" width="1" height="1" fill="#FF4D6D"/>
+  </g>
+
+  <!-- ==================== DISTANT NAZARICK SKYLINE & DRIFTING MIST (bottom horizon) ==================== -->
+  <g fill="#0C070F" opacity="0.88">
+    <rect x="68" y="226" width="3" height="44"/>
+    <rect x="65" y="234" width="9" height="36"/>
+    <rect x="84" y="238" width="2" height="32"/>
+    <rect x="81" y="244" width="8" height="26"/>
+    <rect x="394" y="234" width="2" height="36"/>
+    <rect x="391" y="242" width="8" height="28"/>
+    <rect x="408" y="222" width="3" height="48"/>
+    <rect x="405" y="232" width="9" height="38"/>
+    <rect x="47" y="256" width="386" height="14"/>
+    <!-- Distant warm candlelit cathedral windows -->
+    <rect x="69" y="244" width="2" height="4" fill="#E0B354" opacity="0.4"/>
+    <rect x="409" y="240" width="2" height="4" fill="#E0B354" opacity="0.4"/>
+    <rect x="394" y="248" width="2" height="3" fill="#D62849" opacity="0.4"/>
+  </g>
+  <!-- Drifting horizontal gothic fog bands -->
+  <g class="fog" fill="#291533">
+    <rect x="40" y="248" width="160" height="4"/>
+    <rect x="260" y="252" width="180" height="4"/>
+    <rect x="140" y="258" width="200" height="3"/>
+  </g>
+
+  <!-- Twinkling pixel stars -->
+  <g>
+    <rect class="s1" x="88" y="18" width="1" height="1" fill="#F0E8F2"/>
+    <rect class="s2" x="178" y="26" width="1" height="1" fill="#E0B354"/>
+    <rect class="s3" x="234" y="14" width="1" height="1" fill="#F0E8F2"/>
+    <rect class="s1" x="282" y="24" width="1" height="1" fill="#FF6B8A"/>
+    <rect class="s2" x="392" y="18" width="1" height="1" fill="#E0B354"/>
+  </g>
+
+  <!-- Gliding pixel bats -->
+  <g class="bat1" fill="#2B1636">
+    <rect x="190" y="42" width="2" height="1"/>
+    <rect x="192" y="43" width="2" height="1"/>
+    <rect x="194" y="44" width="2" height="1"/>
+    <rect x="196" y="43" width="2" height="1"/>
+    <rect x="198" y="42" width="2" height="1"/>
+  </g>
+  <g class="bat2" fill="#2B1636">
+    <rect x="74" y="54" width="2" height="1"/>
+    <rect x="76" y="55" width="2" height="1"/>
+    <rect x="78" y="56" width="2" height="1"/>
+    <rect x="80" y="55" width="2" height="1"/>
+    <rect x="82" y="54" width="2" height="1"/>
+  </g>
+
+  <!-- Drifting crimson rose petals -->
+  <g class="p1">
+    <rect x="108" y="0" width="2" height="1" fill="#D62849"/>
+    <rect x="109" y="1" width="2" height="1" fill="#9E1935"/>
+  </g>
+  <g class="p2">
+    <rect x="204" y="0" width="2" height="1" fill="#FF4D6D"/>
+    <rect x="203" y="1" width="2" height="1" fill="#D62849"/>
+  </g>
+  <g class="p3">
+    <rect x="294" y="0" width="2" height="1" fill="#D62849"/>
+    <rect x="295" y="1" width="1" height="1" fill="#FF6B8A"/>
+  </g>
+  <g class="p4">
+    <rect x="378" y="0" width="2" height="1" fill="#FF4D6D"/>
+    <rect x="379" y="1" width="2" height="1" fill="#9E1935"/>
+  </g>
+  <g class="p5">
+    <rect x="156" y="0" width="1" height="2" fill="#D62849"/>
+    <rect x="157" y="1" width="1" height="1" fill="#FF6B8A"/>
+  </g>
+</svg>
