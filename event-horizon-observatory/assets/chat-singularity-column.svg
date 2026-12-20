@@ -53,56 +53,221 @@
       <stop offset="82%" stop-color="#E6C27A" stop-opacity="0.40"/>
       <stop offset="100%" stop-color="#E6C27A" stop-opacity="0"/>
     </linearGradient>
+
+    <!-- Relativistic Polar Micro-Jet Gradients (vertical gutter conduits) -->
+    <linearGradient id="gutterJetFwd" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#79E2F2" stop-opacity="0.72"/>
+      <stop offset="35%" stop-color="#E6C27A" stop-opacity="0.34"/>
+      <stop offset="78%" stop-color="#79E2F2" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#07080D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gutterJetRev" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#C4A5FF" stop-opacity="0.76"/>
+      <stop offset="35%" stop-color="#E6C27A" stop-opacity="0.36"/>
+      <stop offset="78%" stop-color="#C4A5FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07080D" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Tidal Star-Sucker Infall Gradients -->
+    <linearGradient id="infallL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#79E2F2" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#E6C27A" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FFFDF5" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="infallR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C4A5FF" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#E6C27A" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FFFDF5" stop-opacity="1"/>
+    </linearGradient>
+
+    <filter id="suckGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
   <style>
-    /* MASTER 24s POLARITY REVERSAL SYNCED WITH chat-singularity-bg.svg! */
+    /* MASTER 24s CONTINUOUS POLARITY REVERSAL SYNCED WITH chat-singularity-bg.svg (Zero standstill!) */
     @keyframes orbReverse {
-      0%   { transform: rotate(0deg); animation-timing-function: cubic-bezier(0.32, 0.04, 0.25, 1); }
-      47%  { transform: rotate(720deg); animation-timing-function: ease-in-out; }
-      53%  { transform: rotate(720deg); animation-timing-function: cubic-bezier(0.32, 0.04, 0.25, 1); }
-      97%  { transform: rotate(0deg); animation-timing-function: ease-in-out; }
+      0%   { transform: rotate(0deg); }
+      50%  { transform: rotate(720deg); }
       100% { transform: rotate(0deg); }
     }
     @keyframes crownReverse {
-      0%   { transform: rotate(0deg); animation-timing-function: cubic-bezier(0.32, 0.04, 0.25, 1); }
-      47%  { transform: rotate(240deg); animation-timing-function: ease-in-out; }
-      53%  { transform: rotate(240deg); animation-timing-function: cubic-bezier(0.32, 0.04, 0.25, 1); }
-      97%  { transform: rotate(0deg); animation-timing-function: ease-in-out; }
+      0%   { transform: rotate(0deg); }
+      50%  { transform: rotate(240deg); }
       100% { transform: rotate(0deg); }
     }
-    /* Gravity-well flexes and rebounds cleanly at each polarity reversal (46-54% and 96-4%)! */
+    /* Gravity-well flexes and rebounds smoothly at each polarity turnaround (50% and 100%) */
     @keyframes wellInvertFlex {
-      0%, 42%, 58%, 92%, 100% { transform: scaleY(1); }
-      48%, 98%                { transform: scaleY(0.68); }
-      52%, 2%                 { transform: scaleY(1.18); }
+      0%, 50%, 100%      { transform: scaleY(1); }
+      4%, 54%            { transform: scaleY(1.16); }
+      10%, 42%, 60%, 92% { transform: scaleY(1); }
+      47%, 97%           { transform: scaleY(0.74); }
     }
     @keyframes coreInvertPulse {
-      0%, 43%, 57%, 93%, 100% { transform: scale(1); }
-      50%, 99%                { transform: scale(1.65); }
+      0%, 50%, 100%     { transform: scale(1.65); }
+      7%, 43%, 57%, 93% { transform: scale(1); }
     }
     @keyframes polFwdCol {
-      0%, 44%, 98%, 100% { opacity: 1; }
-      52%, 92%           { opacity: 0; }
+      0%, 42%, 96%, 100% { opacity: 1; }
+      52%, 90%           { opacity: 0; }
     }
     @keyframes polRevCol {
-      0%, 44%, 98%, 100% { opacity: 0; }
-      52%, 92%           { opacity: 1; }
+      0%, 42%, 96%, 100% { opacity: 0; }
+      52%, 90%           { opacity: 1; }
     }
 
-    .crown-rot  { animation: crownReverse 24s infinite; }
-    .mini-orb   { animation: orbReverse 24s infinite; }
+    .crown-rot  { animation: crownReverse 24s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite -1.2s; }
+    .mini-orb   { animation: orbReverse 24s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
     .well-flex  { animation: wellInvertFlex 24s ease-in-out infinite; }
     .core-flare { animation: coreInvertPulse 24s ease-in-out infinite; }
     .p-fwd      { animation: polFwdCol 24s ease-in-out infinite; }
     .p-rev      { animation: polRevCol 24s ease-in-out infinite; }
 
+    /* STAR-SUCKER TIDAL ACCRETION STREAMS (Accelerating gravitational infall into core) */
+    @keyframes tidalSuckLong {
+      0%   { stroke-dashoffset: 460; opacity: 0; }
+      14%  { opacity: 0.92; }
+      82%  { opacity: 1.0; }
+      100% { stroke-dashoffset: -70; opacity: 0; }
+    }
+    @keyframes tidalSuckMid {
+      0%   { stroke-dashoffset: 340; opacity: 0; }
+      16%  { opacity: 0.90; }
+      84%  { opacity: 1.0; }
+      100% { stroke-dashoffset: -55; opacity: 0; }
+    }
+    /* Spaghettified star motes physically pulled and stretched into the singularity */
+    @keyframes starPullL1 {
+      0%   { transform: translate(-290px, -118px) rotate(22deg) scale(0.7); opacity: 0; }
+      15%  { opacity: 0.95; }
+      72%  { transform: translate(-84px, -22px) rotate(14deg) scaleX(2.4) scaleY(0.55); opacity: 1; }
+      95%  { transform: translate(-12px, -2px) rotate(8deg) scaleX(3.2) scaleY(0.32); opacity: 0.95; }
+      100% { transform: translate(0px, 0px) rotate(0deg) scale(0.1); opacity: 0; }
+    }
+    @keyframes starPullR1 {
+      0%   { transform: translate(295px, -112px) rotate(-22deg) scale(0.7); opacity: 0; }
+      15%  { opacity: 0.95; }
+      72%  { transform: translate(86px, -20px) rotate(-14deg) scaleX(2.4) scaleY(0.55); opacity: 1; }
+      95%  { transform: translate(12px, -2px) rotate(-8deg) scaleX(3.2) scaleY(0.32); opacity: 0.95; }
+      100% { transform: translate(0px, 0px) rotate(0deg) scale(0.1); opacity: 0; }
+    }
+    @keyframes starPullL2 {
+      0%   { transform: translate(-235px, -46px) rotate(10deg) scale(0.65); opacity: 0; }
+      18%  { opacity: 0.92; }
+      76%  { transform: translate(-64px, -10px) rotate(6deg) scaleX(2.6) scaleY(0.48); opacity: 1; }
+      96%  { transform: translate(-8px, -1px) rotate(3deg) scaleX(3.0) scaleY(0.28); opacity: 0.9; }
+      100% { transform: translate(0px, 0px) scale(0.1); opacity: 0; }
+    }
+    @keyframes starPullR2 {
+      0%   { transform: translate(240px, -44px) rotate(-10deg) scale(0.65); opacity: 0; }
+      18%  { opacity: 0.92; }
+      76%  { transform: translate(66px, -10px) rotate(-6deg) scaleX(2.6) scaleY(0.48); opacity: 1; }
+      96%  { transform: translate(8px, -1px) rotate(-3deg) scaleX(3.0) scaleY(0.28); opacity: 0.9; }
+      100% { transform: translate(0px, 0px) scale(0.1); opacity: 0; }
+    }
+    @keyframes starPullArcL {
+      0%   { transform: translate(-185px, 34px) rotate(-14deg) scale(0.6); opacity: 0; }
+      20%  { opacity: 0.88; }
+      78%  { transform: translate(-52px, 12px) rotate(-8deg) scaleX(2.2) scaleY(0.5); opacity: 0.98; }
+      100% { transform: translate(0px, 0px) scale(0.1); opacity: 0; }
+    }
+    @keyframes starPullArcR {
+      0%   { transform: translate(185px, 34px) rotate(14deg) scale(0.6); opacity: 0; }
+      20%  { opacity: 0.88; }
+      78%  { transform: translate(52px, 12px) rotate(8deg) scaleX(2.2) scaleY(0.5); opacity: 0.98; }
+      100% { transform: translate(0px, 0px) scale(0.1); opacity: 0; }
+    }
+    /* Accretion gulp flash whenever a star crosses the event horizon */
+    @keyframes gulpFlash {
+      0%, 74%, 100% { transform: scale(1); opacity: 0.18; }
+      86%           { transform: scale(2.15); opacity: 0.82; }
+      94%           { transform: scale(1.35); opacity: 0.40; }
+    }
+    @keyframes spinSwirl {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    /* Relativistic Polar Micro-Jets shooting up left and right gutters */
+    @keyframes jetStreamUp {
+      from { stroke-dashoffset: 0; }
+      to   { stroke-dashoffset: 240; }
+    }
+    @keyframes jetSparkUp {
+      0%   { transform: translateY(0px) scaleY(1); opacity: 0; }
+      12%  { opacity: 0.85; }
+      75%  { transform: translateY(-640px) scaleY(2.2); opacity: 0.45; }
+      100% { transform: translateY(-880px) scaleY(2.8); opacity: 0; }
+    }
+
+    .suck-l1 { animation: tidalSuckLong 6.7s cubic-bezier(0.55, 0.05, 0.9, 0.35) infinite; }
+    .suck-r1 { animation: tidalSuckLong 7.9s cubic-bezier(0.55, 0.05, 0.9, 0.35) infinite -2.3s; }
+    .suck-l2 { animation: tidalSuckLong 9.3s cubic-bezier(0.55, 0.05, 0.9, 0.35) infinite -5.1s; }
+    .suck-r2 { animation: tidalSuckLong 8.3s cubic-bezier(0.55, 0.05, 0.9, 0.35) infinite -1.4s; }
+    .suck-l3 { animation: tidalSuckMid  5.9s cubic-bezier(0.55, 0.05, 0.9, 0.35) infinite -3.7s; }
+    .suck-r3 { animation: tidalSuckMid  6.3s cubic-bezier(0.55, 0.05, 0.9, 0.35) infinite -0.9s; }
+    .suck-l4 { animation: tidalSuckMid  10.7s cubic-bezier(0.55, 0.05, 0.9, 0.35) infinite -6.2s; }
+    .suck-r4 { animation: tidalSuckMid  11.3s cubic-bezier(0.55, 0.05, 0.9, 0.35) infinite -4.5s; }
+
+    .mote-l1 { animation: starPullL1 5.3s cubic-bezier(0.52, 0.04, 0.88, 0.34) infinite; }
+    .mote-r1 { animation: starPullR1 6.1s cubic-bezier(0.52, 0.04, 0.88, 0.34) infinite -1.9s; }
+    .mote-l2 { animation: starPullL2 7.1s cubic-bezier(0.52, 0.04, 0.88, 0.34) infinite -3.4s; }
+    .mote-r2 { animation: starPullR2 6.7s cubic-bezier(0.52, 0.04, 0.88, 0.34) infinite -0.8s; }
+    .mote-al { animation: starPullArcL 8.9s cubic-bezier(0.52, 0.04, 0.88, 0.34) infinite -4.1s; }
+    .mote-ar { animation: starPullArcR 8.3s cubic-bezier(0.52, 0.04, 0.88, 0.34) infinite -2.6s; }
+
+    .gulp-a  { animation: gulpFlash 5.3s ease-out infinite; }
+    .gulp-b  { animation: gulpFlash 6.1s ease-out infinite -1.9s; }
+    .swirl-in { animation: spinSwirl 11s linear infinite; }
+
+    .jet-line-l { animation: jetStreamUp 7.3s linear infinite; }
+    .jet-line-r { animation: jetStreamUp 8.1s linear infinite -3.2s; }
+    .jet-sp-l1  { animation: jetSparkUp 6.7s cubic-bezier(0.25, 0.7, 0.4, 1) infinite; }
+    .jet-sp-l2  { animation: jetSparkUp 9.7s cubic-bezier(0.25, 0.7, 0.4, 1) infinite -4.3s; }
+    .jet-sp-r1  { animation: jetSparkUp 7.1s cubic-bezier(0.25, 0.7, 0.4, 1) infinite -2.1s; }
+    .jet-sp-r2  { animation: jetSparkUp 10.3s cubic-bezier(0.25, 0.7, 0.4, 1) infinite -6.5s; }
+
     @media (prefers-reduced-motion: reduce) {
-      .crown-rot, .mini-orb, .well-flex, .core-flare, .p-fwd, .p-rev {
+      .crown-rot, .mini-orb, .well-flex, .core-flare, .p-fwd, .p-rev,
+      .suck-l1, .suck-r1, .suck-l2, .suck-r2, .suck-l3, .suck-r3, .suck-l4, .suck-r4,
+      .mote-l1, .mote-r1, .mote-l2, .mote-r2, .mote-al, .mote-ar,
+      .gulp-a, .gulp-b, .swirl-in,
+      .jet-line-l, .jet-line-r, .jet-sp-l1, .jet-sp-l2, .jet-sp-r1, .jet-sp-r2 {
         animation: none !important;
       }
     }
   </style>
+
+  <!-- RELATIVISTIC POLAR MICRO-JETS: Pinned to outer left and right reading-column gutters -->
+  <svg x="0%" y="0%" width="100%" height="100%" viewBox="0 0 800 1000" preserveAspectRatio="none">
+    <g opacity="0.48">
+      <!-- Left gutter polar conduit -->
+      <line class="p-fwd jet-line-l" x1="10" y1="960" x2="10" y2="40" stroke="url(#gutterJetFwd)" stroke-width="1.2" stroke-dasharray="18 34 4 24"/>
+      <line class="p-rev jet-line-l" x1="10" y1="960" x2="10" y2="40" stroke="url(#gutterJetRev)" stroke-width="1.2" stroke-dasharray="18 34 4 24"/>
+      <line x1="14" y1="940" x2="14" y2="80" stroke="#E6C27A" stroke-width="0.55" stroke-dasharray="3 18" opacity="0.32"/>
+      <!-- Right gutter polar conduit -->
+      <line class="p-fwd jet-line-r" x1="790" y1="960" x2="790" y2="40" stroke="url(#gutterJetFwd)" stroke-width="1.2" stroke-dasharray="18 34 4 24"/>
+      <line class="p-rev jet-line-r" x1="790" y1="960" x2="790" y2="40" stroke="url(#gutterJetRev)" stroke-width="1.2" stroke-dasharray="18 34 4 24"/>
+      <line x1="786" y1="940" x2="786" y2="80" stroke="#E6C27A" stroke-width="0.55" stroke-dasharray="3 18" opacity="0.32"/>
+    </g>
+    <!-- Rising Hawking quanta packets along both gutters -->
+    <g>
+      <g transform="translate(10, 920)">
+        <ellipse class="jet-sp-l1 p-fwd" rx="1.4" ry="8" fill="#79E2F2"/>
+        <ellipse class="jet-sp-l1 p-rev" rx="1.4" ry="8" fill="#C4A5FF"/>
+        <ellipse class="jet-sp-l2" rx="1.1" ry="6" fill="#E6C27A"/>
+      </g>
+      <g transform="translate(790, 920)">
+        <ellipse class="jet-sp-r1 p-fwd" rx="1.4" ry="8" fill="#79E2F2"/>
+        <ellipse class="jet-sp-r1 p-rev" rx="1.4" ry="8" fill="#C4A5FF"/>
+        <ellipse class="jet-sp-r2" rx="1.1" ry="6" fill="#E6C27A"/>
+      </g>
+    </g>
+  </svg>
 
   <!-- TOP COLUMN CANOPY: Floating Celestial Sight Crown (reverses rotation in lockstep!) -->
   <svg x="0%" y="0%" width="100%" height="100%" viewBox="0 0 800 90" preserveAspectRatio="xMidYMin meet">
@@ -134,8 +299,58 @@
       </g>
       <line class="p-fwd" x1="60" y1="164" x2="740" y2="164" stroke="url(#horizonBeamFwd)" stroke-width="1.6"/>
       <line class="p-rev" x1="60" y1="164" x2="740" y2="164" stroke="url(#horizonBeamRev)" stroke-width="1.6"/>
+
+      <!-- STAR-SUCKER TIDAL ACCRETION STREAMS: Curved plasma trails accelerating into (400, 164) -->
+      <g fill="none" stroke-linecap="round" filter="url(#suckGlow)">
+        <!-- Left hemisphere infall spirals -->
+        <path class="suck-l1" d="M 48,38 C 145,56 268,118 400,164" stroke="url(#infallL)" stroke-width="1.6" stroke-dasharray="36 490"/>
+        <path class="suck-l2" d="M 96,18 C 204,68 304,116 400,164" stroke="#79E2F2" stroke-width="1.15" stroke-dasharray="26 500"/>
+        <path class="suck-l3" d="M 36,124 C 152,134 282,148 400,164" stroke="#E6C27A" stroke-width="1.35" stroke-dasharray="28 380"/>
+        <path class="suck-l4" d="M 118,214 C 218,196 312,180 400,164" stroke="#C4A5FF" stroke-width="1.1" stroke-dasharray="22 390"/>
+        <!-- Right hemisphere infall spirals -->
+        <path class="suck-r1" d="M 752,38 C 655,56 532,118 400,164" stroke="url(#infallR)" stroke-width="1.6" stroke-dasharray="36 490"/>
+        <path class="suck-r2" d="M 704,18 C 596,68 496,116 400,164" stroke="#C4A5FF" stroke-width="1.15" stroke-dasharray="26 500"/>
+        <path class="suck-r3" d="M 764,124 C 648,134 518,148 400,164" stroke="#E6C27A" stroke-width="1.35" stroke-dasharray="28 380"/>
+        <path class="suck-r4" d="M 682,214 C 582,196 488,180 400,164" stroke="#79E2F2" stroke-width="1.1" stroke-dasharray="22 390"/>
+      </g>
+
       <g transform="translate(400, 164)">
-        <!-- Orbiting micro-sparks that physically brake, pause, and REVERSE with the entire sky! -->
+        <!-- Spaghettified stars physically dragged and stretched into the singularity -->
+        <g filter="url(#suckGlow)">
+          <g class="mote-l1">
+            <polygon points="4.5,0 1,0.8 0,3.2 -1,0.8 -4.5,0 -1,-0.8 0,-3.2 1,-0.8" fill="#FFFDF5"/>
+            <circle r="1.4" fill="#79E2F2"/>
+          </g>
+          <g class="mote-r1">
+            <polygon points="4.5,0 1,0.8 0,3.2 -1,0.8 -4.5,0 -1,-0.8 0,-3.2 1,-0.8" fill="#FFFDF5"/>
+            <circle r="1.4" fill="#C4A5FF"/>
+          </g>
+          <g class="mote-l2">
+            <circle r="1.8" fill="#E6C27A"/>
+            <circle r="0.9" fill="#FFFDF5"/>
+          </g>
+          <g class="mote-r2">
+            <circle r="1.8" fill="#E6C27A"/>
+            <circle r="0.9" fill="#FFFDF5"/>
+          </g>
+          <g class="mote-al">
+            <circle r="1.5" fill="#79E2F2"/>
+          </g>
+          <g class="mote-ar">
+            <circle r="1.5" fill="#C4A5FF"/>
+          </g>
+        </g>
+
+        <!-- Continuous inner accretion swirl ring (always spinning even at reversal apex!) -->
+        <g class="swirl-in" opacity="0.58">
+          <ellipse rx="22" ry="5.5" fill="none" stroke="#E6C27A" stroke-width="0.7" stroke-dasharray="7 6"/>
+        </g>
+
+        <!-- Accretion gulp flashes synced to star captures -->
+        <circle class="gulp-a" r="9" fill="none" stroke="#79E2F2" stroke-width="1.1"/>
+        <circle class="gulp-b" r="9" fill="none" stroke="#E6C27A" stroke-width="1.0"/>
+
+        <!-- Orbiting micro-sparks that smoothly decelerate and REVERSE with the sky -->
         <g class="mini-orb">
           <ellipse rx="34" ry="7.5" fill="none" stroke="#E6C27A" stroke-width="0.75" opacity="0.62"/>
           <circle class="p-fwd" cx="34" cy="0" r="2.1" fill="#79E2F2"/>

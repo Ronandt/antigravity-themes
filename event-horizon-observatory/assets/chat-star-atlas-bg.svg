@@ -26,24 +26,20 @@
 
   <style>
     @keyframes atlasRevA {
-      0%   { transform: rotate(0deg); animation-timing-function: cubic-bezier(0.32, 0.04, 0.25, 1); }
-      47%  { transform: rotate(132deg); animation-timing-function: ease-in-out; }
-      53%  { transform: rotate(132deg); animation-timing-function: cubic-bezier(0.32, 0.04, 0.25, 1); }
-      97%  { transform: rotate(0deg); animation-timing-function: ease-in-out; }
+      0%   { transform: rotate(0deg); }
+      50%  { transform: rotate(132deg); }
       100% { transform: rotate(0deg); }
     }
     @keyframes atlasRevB {
-      0%   { transform: rotate(0deg); animation-timing-function: cubic-bezier(0.32, 0.04, 0.25, 1); }
-      47%  { transform: rotate(-92deg); animation-timing-function: ease-in-out; }
-      53%  { transform: rotate(-92deg); animation-timing-function: cubic-bezier(0.32, 0.04, 0.25, 1); }
-      97%  { transform: rotate(0deg); animation-timing-function: ease-in-out; }
+      0%   { transform: rotate(0deg); }
+      50%  { transform: rotate(-92deg); }
       100% { transform: rotate(0deg); }
     }
-    @keyframes auraFwd { 0%, 44%, 98%, 100% { opacity: 1; } 52%, 92% { opacity: 0.15; } }
-    @keyframes auraRev { 0%, 44%, 98%, 100% { opacity: 0.15; } 52%, 92% { opacity: 1; } }
+    @keyframes auraFwd { 0%, 42%, 96%, 100% { opacity: 1; } 52%, 90% { opacity: 0.15; } }
+    @keyframes auraRev { 0%, 42%, 96%, 100% { opacity: 0.15; } 52%, 90% { opacity: 1; } }
 
-    .v-a { animation: atlasRevA 24s infinite; }
-    .v-b { animation: atlasRevB 24s infinite; }
+    .v-a { animation: atlasRevA 24s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+    .v-b { animation: atlasRevB 24s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite -2.4s; }
     .af  { animation: auraFwd 24s ease-in-out infinite; }
     .ar  { animation: auraRev 24s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) {

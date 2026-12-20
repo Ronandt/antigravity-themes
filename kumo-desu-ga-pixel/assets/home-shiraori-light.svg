@@ -63,9 +63,59 @@
 
     <linearGradient id="bottomFadeLight" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#F7F4FA" stop-opacity="0"/>
-      <stop offset="70%" stop-color="#F7F4FA" stop-opacity="0.6"/>
+      <stop offset="72%" stop-color="#F7F4FA" stop-opacity="0.56"/>
       <stop offset="100%" stop-color="#F7F4FA" stop-opacity="1"/>
     </linearGradient>
+
+    <!-- Shiraori Porcelain Hand Gradients (Snow Light Edition, Vol. 9 cupped hand entering from right edge!) -->
+    <linearGradient id="handCupLight" x1="100%" y1="30%" x2="0%" y2="70%">
+      <stop offset="0%" stop-color="#EFE6F7"/>
+      <stop offset="30%" stop-color="#FFF8FC"/>
+      <stop offset="72%" stop-color="#FFFCFE"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="handCupShadowLight" x1="20%" y1="0%" x2="40%" y2="100%">
+      <stop offset="0%" stop-color="#F6D9EC" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#E4C5E9" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#CCA6DB" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="handFingerBackLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9FD"/>
+      <stop offset="55%" stop-color="#F2E8F8"/>
+      <stop offset="100%" stop-color="#DFC9EA"/>
+    </linearGradient>
+    <radialGradient id="handPalmHollowLight" cx="46%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#E6B2D6" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#DFBEE6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="handStrokeLight" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#5B218A" stop-opacity="0.52"/>
+      <stop offset="28%" stop-color="#4C1D7A" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#3B1563" stop-opacity="0.94"/>
+    </linearGradient>
+    <radialGradient id="handBlushLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.30"/>
+      <stop offset="65%" stop-color="#F9A8D4" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="handAuraLight" cx="50%" cy="54%" r="50%">
+      <stop offset="0%" stop-color="#E6194B" stop-opacity="0.14"/>
+      <stop offset="52%" stop-color="#C026D3" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F7F4FA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crimsonGlintLight" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#D61345" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#D61345" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="68%" stop-color="#D61345" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D61345" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sarielFlashLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="42%" stop-color="#E879F9" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F7F4FA" stop-opacity="0"/>
+    </radialGradient>
 
     <!-- Sariel leg dissolution gradients (Snow Light edition) -->
     <linearGradient id="legFillLightL" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -204,6 +254,78 @@
       0%        { transform: translateY(0px); opacity: 0.9; }
       100%      { transform: translateY(44px); opacity: 0; }
     }
+    /* ONE-SHOT STARTUP CHOREOGRAPHY (plays once on load, never loops!) */
+    @keyframes spiderDropIn {
+      0%   { transform: translateY(-210px); opacity: 0; }
+      14%  { opacity: 1; }
+      74%  { transform: translateY(11px); opacity: 1; }
+      88%  { transform: translateY(-4px); opacity: 1; }
+      100% { transform: translateY(0px); opacity: 1; }
+    }
+    @keyframes spiderDropPalm {
+      0%   { transform: translateY(-560px); opacity: 0; }
+      12%  { opacity: 1; }
+      76%  { transform: translateY(10px); opacity: 1; }
+      89%  { transform: translateY(-3px); opacity: 1; }
+      100% { transform: translateY(0px); opacity: 1; }
+    }
+    @keyframes webWeaveIn {
+      0%   { stroke-dashoffset: 420; opacity: 0; }
+      15%  { opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+    @keyframes sarielBoot {
+      0%   { transform: scale(0.84); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    @keyframes chainDrawIn {
+      0%   { stroke-dashoffset: 420; opacity: 0; }
+      20%  { opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+    @keyframes handRiseIntro {
+      0%   { transform: translate(340px, 28px) rotate(-3deg); opacity: 0; }
+      20%  { opacity: 0.92; }
+      100% { transform: translate(0px, 0px) rotate(0deg); opacity: 1; }
+    }
+    @keyframes handCradleFloat {
+      0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+      50%      { transform: translate(-2px, -5px) rotate(0.7deg); }
+    }
+    @keyframes silkReachUp {
+      0%   { stroke-dashoffset: 260; opacity: 0; }
+      25%  { opacity: 0.68; }
+      100% { stroke-dashoffset: 0; opacity: 0.56; }
+    }
+    @keyframes sarielAppear {
+      0%   { transform: translateY(10px) scale(0.96); opacity: 0; }
+      100% { transform: translateY(0px) scale(1); opacity: 1; }
+    }
+    @keyframes shiraoriAppear {
+      0%   { transform: translateY(-10px) scale(0.93); opacity: 0; }
+      100% { transform: translateY(0px) scale(1); opacity: 1; }
+    }
+    @keyframes sarielFlash {
+      0%   { transform: scale(0.45); opacity: 0; }
+      32%  { transform: scale(1.15); opacity: 0.72; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+    @keyframes eyeGlintOnce {
+      0%   { transform: scaleX(0.08) scaleY(0.6); opacity: 0; }
+      28%  { transform: scaleX(1.05) scaleY(1.15); opacity: 0.90; }
+      65%  { transform: scaleX(1.35) scaleY(0.5); opacity: 0.38; }
+      100% { transform: scaleX(1.6) scaleY(0.1); opacity: 0; }
+    }
+    @keyframes silkMoteRise {
+      0%   { transform: translateY(0px); opacity: 0; }
+      20%  { opacity: 0.44; }
+      75%  { opacity: 0.30; }
+      100% { transform: translateY(-115px); opacity: 0; }
+    }
+    @keyframes palmSpiderSync {
+      0%, 100% { transform: translate(0px, 0px); }
+      50%      { transform: translate(-2px, -5px); }
+    }
 
     .lid-up   { animation: blinkUpper 13s ease-in-out infinite; }
     .lid-dn   { animation: blinkLower 13s ease-in-out infinite; }
@@ -216,15 +338,37 @@
     .hud      { animation: hudGlitch 13s linear infinite; }
     .sariel   { animation: sarielHover 7.2s ease-in-out infinite; }
     .core-rg  { transform-origin: 800px 500px; animation: coreSpin 72s linear infinite; }
-    .dangle1  { animation: threadSway 7s ease-in-out infinite; }
-    .dangle2  { animation: threadSway 9s ease-in-out -3s infinite; }
+    .dangle1  { animation: threadSway 7s ease-in-out 2.5s infinite; }
+    .dangle-palm { animation: palmSpiderSync 7.2s ease-in-out 3.95s infinite; }
     .px1      { animation: pixelDissolve 3.5s linear infinite; }
     .px2      { animation: pixelDissolve 4.2s linear -1.4s infinite; }
     .px3      { animation: pixelDissolve 3.8s linear -2.6s infinite; }
 
+    .sp-drop-1       { animation: spiderDropIn 2.2s cubic-bezier(0.22, 0.92, 0.36, 1) 0.25s 1 both; }
+    .sp-drop-2       { animation: spiderDropPalm 2.6s cubic-bezier(0.22, 0.92, 0.36, 1) 1.35s 1 both; }
+    .web-intro       { stroke-dasharray: 420; animation: webWeaveIn 1.7s cubic-bezier(0.2, 0.8, 0.3, 1) 0.05s 1 both; }
+    .sariel-boot     { transform-origin: 800px 500px; animation: sarielBoot 1.9s cubic-bezier(0.16, 0.86, 0.3, 1) 0.15s 1 both; }
+    .sariel-appear   { transform-origin: 800px 520px; animation: sarielAppear 1.5s cubic-bezier(0.16, 0.86, 0.3, 1) 0.15s 1 both; }
+    .shiraori-appear { transform-origin: 800px 158px; animation: shiraoriAppear 1.65s cubic-bezier(0.16, 0.88, 0.28, 1) 0.1s 1 both; }
+    .sariel-flash    { transform-origin: 800px 520px; opacity: 0; animation: sarielFlash 1.8s cubic-bezier(0.16, 0.84, 0.3, 1) 0.1s 1 both; }
+    .chain-intro     { stroke-dasharray: 420; animation: chainDrawIn 1.6s cubic-bezier(0.2, 0.85, 0.3, 1) 0.5s 1 both; }
+    .hand-intro      { transform-origin: 1580px 540px; animation: handRiseIntro 2.1s cubic-bezier(0.16, 0.88, 0.28, 1) 0.65s 1 both; }
+    .hand-float      { animation: handCradleFloat 7.2s ease-in-out 3.95s infinite; }
+    .silk-intro      { stroke-dasharray: 260; animation: silkReachUp 1.8s cubic-bezier(0.2, 0.8, 0.3, 1) 2.2s 1 both; }
+    .eye-glint-l     { transform-origin: 542px 158px; opacity: 0; animation: eyeGlintOnce 1.25s cubic-bezier(0.18, 0.86, 0.3, 1) 2.15s 1 both; }
+    .eye-glint-r     { transform-origin: 1058px 158px; opacity: 0; animation: eyeGlintOnce 1.25s cubic-bezier(0.18, 0.86, 0.3, 1) 2.15s 1 both; }
+    .sm1 { animation: silkMoteRise 9.5s ease-in-out -1.2s infinite; }
+    .sm2 { animation: silkMoteRise 11.3s ease-in-out -4.8s infinite; }
+    .sm3 { animation: silkMoteRise 10.1s ease-in-out -7.4s infinite; }
+    .sm4 { animation: silkMoteRise 12.7s ease-in-out -2.9s infinite; }
+    .sm5 { animation: silkMoteRise 8.9s ease-in-out -5.6s infinite; }
+
     @media (prefers-reduced-motion: reduce) {
       .lid-up, .lid-dn, .cl-lash, .flare, .p-tl, .p-tr, .p-bl, .p-br,
-      .hud, .sariel, .core-rg, .dangle1, .dangle2, .px1, .px2, .px3 {
+      .hud, .sariel, .core-rg, .dangle1, .dangle-palm, .px1, .px2, .px3,
+      .sp-drop-1, .sp-drop-2, .web-intro, .sariel-boot, .sariel-appear, .shiraori-appear, .sariel-flash,
+      .chain-intro, .hand-intro, .hand-float, .silk-intro,
+      .eye-glint-l, .eye-glint-r, .sm1, .sm2, .sm3, .sm4, .sm5 {
         animation: none;
       }
       .lid-up { transform: translateY(-135px); }
@@ -232,13 +376,15 @@
       .cl-lash { opacity: 0; }
       .flare { opacity: 1; }
       .hud { opacity: 0.28; }
+      .web-intro, .chain-intro, .silk-intro { stroke-dashoffset: 0; }
+      .sariel-flash, .eye-glint-l, .eye-glint-r { opacity: 0; }
     }
   </style>
 
   <rect width="1600" height="900" fill="url(#snowBg)"/>
 
-  <!-- Delicate ink-lavender silk webs -->
-  <g fill="none" stroke="#6B21A8" stroke-opacity="0.16" stroke-width="1">
+  <!-- Delicate ink-lavender silk webs (weave in on startup!) -->
+  <g class="web-intro" fill="none" stroke="#6B21A8" stroke-opacity="0.18" stroke-width="1">
     <line x1="0" y1="0" x2="360" y2="120"/>
     <line x1="0" y1="0" x2="260" y2="290"/>
     <path d="M 110 36 Q 86 85 38 124"/>
@@ -249,30 +395,57 @@
     <path d="M 1380 74 Q 1428 168 1524 246"/>
   </g>
 
-  <g class="dangle1" opacity="0.55">
-    <line x1="175" y1="-30" x2="175" y2="135" stroke="#7E22CE" stroke-opacity="0.35" stroke-width="1"/>
-    <ellipse cx="175" cy="140" rx="5.5" ry="4.5" fill="#FFFFFF" stroke="#4C1D95" stroke-width="1"/>
-    <circle cx="173" cy="140" r="1.2" fill="#D61345"/>
-    <circle cx="177" cy="140" r="1.2" fill="#D61345"/>
-  </g>
-  <g class="dangle2" opacity="0.55">
-    <line x1="1425" y1="-30" x2="1425" y2="120" stroke="#7E22CE" stroke-opacity="0.35" stroke-width="1"/>
-    <ellipse cx="1425" cy="125" rx="5.5" ry="4.5" fill="#FFFFFF" stroke="#4C1D95" stroke-width="1"/>
-    <circle cx="1423" cy="125" r="1.2" fill="#D61345"/>
-    <circle cx="1427" cy="125" r="1.2" fill="#D61345"/>
+  <g class="sp-drop-1">
+    <g class="dangle1" opacity="0.65">
+      <line x1="232" y1="-240" x2="232" y2="142" stroke="#7E22CE" stroke-opacity="0.45" stroke-width="1"/>
+      <g fill="none" stroke="#4C1D95" stroke-width="1.1" stroke-linecap="round">
+        <path d="M 228,145 Q 220,139 217,144"/>
+        <path d="M 227,148 Q 219,147 216,153"/>
+        <path d="M 228,151 Q 221,154 219,160"/>
+        <path d="M 236,145 Q 244,139 247,144"/>
+        <path d="M 237,148 Q 245,147 248,153"/>
+        <path d="M 236,151 Q 243,154 245,160"/>
+      </g>
+      <ellipse cx="232" cy="142" rx="4.5" ry="3.8" fill="#FFFFFF" stroke="#4C1D95" stroke-width="0.9"/>
+      <ellipse cx="232" cy="149" rx="6" ry="5" fill="#FFFFFF" stroke="#4C1D95" stroke-width="1"/>
+      <circle cx="229.8" cy="150" r="1.25" fill="#D61345"/>
+      <circle cx="234.2" cy="150" r="1.25" fill="#D61345"/>
+    </g>
   </g>
 
-  <g class="hud" font-family="monospace" font-size="13" letter-spacing="2">
-    <text x="58" y="64" fill="#B8125C">&lt;APPRAISAL: BLOCKED&gt;</text>
-    <text x="58" y="84" fill="#3B1D5A" opacity="0.8">TABOO LV 10 // PRIDE // SLOTH</text>
-    <text x="58" y="104" fill="#7E22CE" opacity="0.7">EVIL EYE OF ANNIHILATION</text>
+  <!-- Subtle drifting silk-dust motes on the mid-left -->
+  <g>
+    <g class="sm1">
+      <line x1="176" y1="595" x2="176" y2="622" stroke="#7E22CE" stroke-opacity="0.28" stroke-width="0.9"/>
+      <circle cx="176" cy="595" r="2.0" fill="#B8145C" opacity="0.52"/>
+    </g>
+    <g class="sm2">
+      <rect x="242" y="640" width="3.5" height="3.5" fill="#C026D3" opacity="0.45"/>
+    </g>
+    <g class="sm3">
+      <line x1="308" y1="548" x2="308" y2="572" stroke="#6B21A8" stroke-opacity="0.26" stroke-width="0.85"/>
+      <circle cx="308" cy="548" r="1.8" fill="#6B21A8" opacity="0.48"/>
+    </g>
+    <g class="sm4">
+      <rect x="138" y="532" width="3" height="3" fill="#B8145C" opacity="0.42"/>
+    </g>
+    <g class="sm5">
+      <circle cx="364" cy="616" r="1.7" fill="#C026D3" opacity="0.48"/>
+    </g>
+  </g>
 
-    <text x="1542" y="64" text-anchor="end" fill="#0369A1">SYSTEM CORE: SARIEL</text>
-    <text x="1542" y="84" text-anchor="end" fill="#B45309" opacity="0.85">M.A. ENERGY: CRITICAL</text>
-    <text x="1542" y="104" text-anchor="end" fill="#B8125C" opacity="0.7">ADMIN_ID: D // SHIRAORI</text>
+  <g class="hud" font-family="monospace" font-size="11" letter-spacing="1.4">
+    <text x="42" y="58" fill="#B8125C">&lt;APPRAISAL: BLOCKED&gt;</text>
+    <text x="42" y="75" fill="#3B1D5A" opacity="0.8">TABOO LV 10 // PRIDE</text>
+    <text x="42" y="92" fill="#7E22CE" opacity="0.7">EVIL EYE OF ANNIHILATION</text>
+
+    <text x="1558" y="58" text-anchor="end" fill="#0369A1">SYSTEM CORE: SARIEL</text>
+    <text x="1558" y="75" text-anchor="end" fill="#B45309" opacity="0.85">M.A. ENERGY: CRITICAL</text>
+    <text x="1558" y="92" text-anchor="end" fill="#B8125C" opacity="0.7">ADMIN_ID: D // SHIRAORI</text>
   </g>
 
   <!-- UPPER BAND: Shiraori Face Contour, Hair Strands & Softly Fading Evil Eyes -->
+  <g class="shiraori-appear">
   <g mask="url(#eyeFadeMask)">
     <!-- Subtle cheek/jawline contour & hair strands on snow porcelain -->
     <path d="M 332,60 C 348,220 510,305 800,324 C 1090,305 1252,220 1268,60" fill="none" stroke="#6B21A8" stroke-opacity="0.16" stroke-width="2"/>
@@ -338,26 +511,44 @@
       <path d="M 1198,172 C 1132,222 978,222 910,172" stroke="#8C74A8" stroke-opacity="0.65" stroke-width="2.2"/>
       <path class="cl-lash" d="M 1220,162 C 1138,188 982,188 898,164" stroke="#3B1D5A" stroke-width="4.5"/>
     </g>
+    <g>
+      <g class="eye-glint-l">
+        <ellipse cx="542" cy="158" rx="140" ry="3" fill="url(#crimsonGlintLight)"/>
+        <polygon points="542,142 544.2,155.8 558,158 544.2,160.2 542,174 539.8,160.2 526,158 539.8,155.8" fill="#FFFFFF" opacity="0.9"/>
+      </g>
+      <g class="eye-glint-r">
+        <ellipse cx="1058" cy="158" rx="140" ry="3" fill="url(#crimsonGlintLight)"/>
+        <polygon points="1058,142 1060.2,155.8 1074,158 1060.2,160.2 1058,174 1055.8,160.2 1042,158 1055.8,155.8" fill="#FFFFFF" opacity="0.9"/>
+      </g>
+    </g>
+  </g>
   </g>
 
-  <!-- LOWER BAND: OFFICIAL LN GODDESS SARIEL (Snow Light Edition, pushed lower!) -->
+  <!-- LOWER BAND: OFFICIAL LN GODDESS SARIEL (Snow Light Edition, original lower-center composition!) -->
   <g transform="translate(0, 88)" opacity="0.86">
     <circle cx="800" cy="495" r="255" fill="url(#sarielCoreLight)"/>
     <g fill="none" stroke-linecap="round">
       <line x1="762" y1="295" x2="762" y2="540" stroke="#C026D3" stroke-opacity="0.35" stroke-width="2.5"/>
       <line x1="838" y1="295" x2="838" y2="540" stroke="#C026D3" stroke-opacity="0.35" stroke-width="2.5"/>
-      <g class="core-rg" stroke="#C026D3">
-        <circle cx="800" cy="500" r="168" stroke-opacity="0.32" stroke-width="2.5" stroke-dasharray="36 14 10 14"/>
-        <circle cx="800" cy="500" r="134" stroke="#6B21A8" stroke-opacity="0.28" stroke-width="1.8"/>
-        <circle cx="670" cy="445" r="24" stroke-opacity="0.4" stroke-width="2"/>
-        <circle cx="930" cy="445" r="24" stroke-opacity="0.4" stroke-width="2"/>
-        <circle cx="695" cy="575" r="28" stroke-opacity="0.35" stroke-width="2"/>
-        <circle cx="905" cy="575" r="28" stroke-opacity="0.35" stroke-width="2"/>
+      <g class="sariel-boot">
+        <g class="core-rg" stroke="#C026D3">
+          <circle cx="800" cy="500" r="168" stroke-opacity="0.32" stroke-width="2.5" stroke-dasharray="36 14 10 14"/>
+          <circle cx="800" cy="500" r="134" stroke="#6B21A8" stroke-opacity="0.28" stroke-width="1.8"/>
+          <circle cx="670" cy="445" r="24" stroke-opacity="0.4" stroke-width="2"/>
+          <circle cx="930" cy="445" r="24" stroke-opacity="0.4" stroke-width="2"/>
+          <circle cx="695" cy="575" r="28" stroke-opacity="0.35" stroke-width="2"/>
+          <circle cx="905" cy="575" r="28" stroke-opacity="0.35" stroke-width="2"/>
+        </g>
       </g>
-      <line x1="340" y1="410" x2="706" y2="462" stroke="#B8145C" stroke-opacity="0.4" stroke-width="2.2" stroke-dasharray="12 6"/>
-      <line x1="1260" y1="410" x2="894" y2="462" stroke="#B8145C" stroke-opacity="0.4" stroke-width="2.2" stroke-dasharray="12 6"/>
+      <g class="chain-intro">
+        <line x1="706" y1="462" x2="340" y2="410" stroke="#B8145C" stroke-opacity="0.4" stroke-width="2.2" stroke-dasharray="12 6"/>
+        <line x1="894" y1="462" x2="1260" y2="410" stroke="#B8145C" stroke-opacity="0.4" stroke-width="2.2" stroke-dasharray="12 6"/>
+      </g>
     </g>
 
+    <circle class="sariel-flash" cx="800" cy="520" r="175" fill="url(#sarielFlashLight)"/>
+
+    <g class="sariel-appear">
     <g class="sariel">
       <!-- Upper Sharp White Bladed Wings -->
       <g fill="#FFFFFF" stroke="#475569" stroke-width="1.5">
@@ -425,6 +616,88 @@
         <path d="M 822,432 C 830,446 828,462 818,466 C 812,456 812,442 816,432 Z" fill="#0EA5E9" stroke="#0369A1" stroke-width="1"/>
         <ellipse cx="800" cy="434" rx="14" ry="17" fill="#FFFFFF" stroke="#1E1B2E" stroke-width="1.4"/>
         <path d="M 782,430 C 782,406 818,406 818,430 L 820,442 L 812,432 L 806,440 L 800,432 L 794,440 L 788,432 L 780,442 Z" fill="#CBD5E1" stroke="#334155" stroke-width="1.2"/>
+      </g>
+    </g>
+    </g>
+  </g>
+
+  <!-- RIGHT SIDE: SHIRAORI'S VOL. 9 CUPPED HAND + SPIDER DESCENDING INTO HER PALM (Snow Light Edition) -->
+  <g opacity="0.92">
+    <g class="hand-intro">
+      <g class="hand-float">
+      <g transform="translate(1166, 466) scale(0.58)">
+        <ellipse cx="290" cy="166" rx="220" ry="90" fill="url(#handAuraLight)"/>
+        <g stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 248,154 C 216,144 166,132 126,128 C 94,125 70,127 58,133 C 47,138 48,146 57,151 C 69,156 106,156 154,160 L 236,176 Z"
+                fill="url(#handFingerBackLight)"/>
+          <path d="M 224,148 C 188,138 152,131 124,128 C 92,125 69,127 58,133 C 47,138 48,146 57,151 C 66,155 88,156 112,155"
+                fill="none" stroke="url(#handStrokeLight)" stroke-width="2.1"/>
+          <ellipse cx="66" cy="142" rx="13" ry="6" fill="url(#handBlushLight)"/>
+
+          <path d="M 880,48 C 680,58 510,80 432,84 C 406,72 378,66 350,72 C 324,78 304,102 284,126 C 266,146 244,158 214,162 C 188,165 170,164 158,166 L 260,236 C 282,248 298,258 318,256 C 364,249 416,222 458,191 C 476,178 504,174 552,172 L 880,164 Z"
+                fill="url(#handCupLight)"/>
+          <ellipse cx="320" cy="168" rx="66" ry="40" transform="rotate(-12 320 168)" fill="url(#handPalmHollowLight)"/>
+          <path d="M 314,244 C 362,237 414,210 456,181 C 476,167 506,163 560,161 L 880,152 L 880,164 L 552,172 C 504,174 476,178 458,191 C 416,222 364,249 318,256 C 304,258 294,254 286,246 Z"
+                fill="url(#handCupShadowLight)" opacity="0.60"/>
+          <path d="M 424,84 C 406,74 382,68 356,73 C 336,77 318,92 302,112 C 328,100 356,98 382,108 C 400,116 412,128 418,142 C 424,124 428,102 424,84 Z"
+                fill="#F4DAEE" opacity="0.45"/>
+          <ellipse cx="348" cy="168" rx="26" ry="18" fill="#FFFFFF" opacity="0.42"/>
+          <path d="M 880,48 C 680,58 510,80 432,84 C 406,72 378,66 350,72 C 324,78 304,102 284,126 C 268,144 252,155 232,160"
+                fill="none" stroke="url(#handStrokeLight)" stroke-width="2.2"/>
+
+          <path d="M 246,196 C 210,174 166,152 126,139 C 110,134 101,139 105,147 C 113,159 142,176 172,196 C 194,211 214,224 244,234 L 270,220 Z"
+                fill="url(#handCupLight)"/>
+          <path d="M 110,147 C 126,159 152,176 178,194 C 200,210 220,220 244,228 L 240,234 C 214,225 192,212 170,196 C 140,176 112,159 105,147 Z"
+                fill="url(#handCupShadowLight)" opacity="0.50"/>
+          <path d="M 222,182 C 188,163 154,148 126,139 C 110,134 101,139 105,147 C 113,158 138,173 166,192 C 176,200 186,208 200,216 C 214,224 230,231 246,236"
+                fill="none" stroke="url(#handStrokeLight)" stroke-width="2.1"/>
+          <ellipse cx="118" cy="145" rx="11" ry="5.5" fill="url(#handBlushLight)"/>
+
+          <path d="M 290,246 C 266,242 250,231 240,213 C 231,197 220,173 211,150 C 207,140 213,135 221,140 C 233,149 248,175 260,197 C 268,211 278,221 296,227 Z"
+                fill="url(#handCupLight)"/>
+          <path d="M 211,150 C 219,170 230,195 240,213 C 250,229 266,239 288,243 L 292,248 C 264,244 246,232 236,214 C 225,194 214,170 209,152 Z"
+                fill="url(#handCupShadowLight)" opacity="0.52"/>
+          <path d="M 294,249 C 266,245 248,233 238,215 C 230,201 219,174 210,151 C 206,141 212,135 220,140 C 233,149 248,175 261,197 C 266,205 272,212 278,217"
+                fill="none" stroke="url(#handStrokeLight)" stroke-width="2.1"/>
+          <ellipse cx="218" cy="148" rx="8" ry="7" fill="url(#handBlushLight)"/>
+
+          <path d="M 318,256 C 304,258 296,250 291,236 C 285,221 281,206 282,194 C 283,184 292,168 304,150 C 312,137 320,127 325,122 C 330,118 335,122 333,131 C 329,145 320,168 310,188 C 306,196 306,202 312,216 C 316,226 324,235 334,243 Z"
+                fill="url(#handCupLight)"/>
+          <path d="M 289,196 C 288,208 291,223 296,236 C 301,247 308,252 318,252 L 318,256 C 304,258 296,250 291,236 C 285,221 281,206 282,194 Z"
+                fill="url(#handCupShadowLight)" opacity="0.54"/>
+          <ellipse cx="326" cy="133" rx="6" ry="10" transform="rotate(26 326 133)" fill="url(#handBlushLight)"/>
+
+          <path d="M 324,235 C 317,223 310,208 308,196 C 307,190 310,182 316,170 C 323,154 330,140 333,131 C 335,122 330,118 325,122 C 318,128 310,140 301,155 C 291,171 283,184 282,195 C 281,208 285,223 291,237 C 296,251 305,258 318,256 C 364,249 416,222 458,191 C 476,178 504,174 552,172 L 880,164"
+                fill="none" stroke="url(#handStrokeLight)" stroke-width="2.2"/>
+
+          <path d="M 366,140 C 380,158 382,180 370,198" fill="none" stroke="#6B21A8" stroke-opacity="0.22" stroke-width="1.5"/>
+          <path d="M 322,222 C 340,218 358,208 370,198" fill="none" stroke="#6B21A8" stroke-opacity="0.20" stroke-width="1.4"/>
+          <path d="M 289,194 Q 298,192 305,196" fill="none" stroke="#6B21A8" stroke-opacity="0.28" stroke-width="1.3"/>
+          <path d="M 240,208 Q 248,204 256,208" fill="none" stroke="#6B21A8" stroke-opacity="0.26" stroke-width="1.3"/>
+          <path d="M 416,84 C 426,96 430,110 432,122" fill="none" stroke="#6B21A8" stroke-opacity="0.20" stroke-width="1.4"/>
+          <path d="M 468,146 Q 514,142 564,140" fill="none" stroke="#6B21A8" stroke-opacity="0.14" stroke-width="1.3"/>
+        </g>
+      </g>
+      </g>
+    </g>
+
+    <g class="sp-drop-2">
+      <g class="dangle-palm">
+        <line x1="1318" y1="-600" x2="1318" y2="526" stroke="#7E22CE" stroke-opacity="0.45" stroke-width="1"/>
+        <g fill="none" stroke="#4C1D95" stroke-width="1.35" stroke-linecap="round">
+          <path d="M 1312,531 Q 1302,522 1297,529"/>
+          <path d="M 1311,535 Q 1300,533 1296,541"/>
+          <path d="M 1312,539 Q 1302,542 1299,550"/>
+          <path d="M 1324,531 Q 1334,522 1339,529"/>
+          <path d="M 1325,535 Q 1336,533 1340,541"/>
+          <path d="M 1324,539 Q 1334,542 1337,550"/>
+        </g>
+        <ellipse cx="1318" cy="529" rx="6" ry="5" fill="#FFFFFF" stroke="#4C1D95" stroke-width="0.9"/>
+        <ellipse cx="1318" cy="537" rx="8.5" ry="6.8" fill="#FFFFFF" stroke="#4C1D95" stroke-width="1"/>
+        <circle cx="1314.8" cy="538.5" r="1.7" fill="#D61345"/>
+        <circle cx="1321.2" cy="538.5" r="1.7" fill="#D61345"/>
+        <circle cx="1314.3" cy="538" r="0.55" fill="#FFFFFF"/>
+        <circle cx="1320.7" cy="538" r="0.55" fill="#FFFFFF"/>
       </g>
     </g>
   </g>
