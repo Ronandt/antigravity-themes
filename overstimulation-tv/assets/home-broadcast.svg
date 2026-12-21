@@ -1,0 +1,418 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#170633"/>
+      <stop offset="45%" stop-color="#0D0521"/>
+      <stop offset="100%" stop-color="#080613"/>
+    </linearGradient>
+    <radialGradient id="hypnoGlow" cx="50%" cy="34%" r="48%">
+      <stop offset="0%" stop-color="#FF2E93" stop-opacity="0.38"/>
+      <stop offset="35%" stop-color="#7C3AED" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#00F5FF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#080613" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trainCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="trainPink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF2E93"/>
+      <stop offset="100%" stop-color="#9D174D"/>
+    </linearGradient>
+    <linearGradient id="trainGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE600"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="laserGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E93"/>
+      <stop offset="25%" stop-color="#FFE600"/>
+      <stop offset="50%" stop-color="#39FF14"/>
+      <stop offset="75%" stop-color="#00F5FF"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.24"/>
+    </pattern>
+    <clipPath id="runnerClip">
+      <rect x="34" y="92" width="380" height="420" rx="14"/>
+    </clipPath>
+    <clipPath id="chatClip">
+      <rect x="1186" y="92" width="380" height="260" rx="14"/>
+    </clipPath>
+    <clipPath id="tickerClip">
+      <rect x="210" y="534" width="1356" height="44"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes blinkLive { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.12; } }
+    @keyframes tickerMove { from { transform: translateX(0px); } to { transform: translateX(-2150px); } }
+    @keyframes chatScroll { from { transform: translateY(0px); } to { transform: translateY(-336px); } }
+    @keyframes trainZoomL {
+      0%   { transform: translate(185px, 145px) scale(0.14); opacity: 0; }
+      12%  { opacity: 1; }
+      92%  { transform: translate(54px, 430px) scale(1.22); opacity: 1; }
+      100% { transform: translate(35px, 490px) scale(1.42); opacity: 0; }
+    }
+    @keyframes trainZoomM {
+      0%   { transform: translate(224px, 145px) scale(0.14); opacity: 0; }
+      12%  { opacity: 1; }
+      92%  { transform: translate(224px, 435px) scale(1.25); opacity: 1; }
+      100% { transform: translate(224px, 495px) scale(1.45); opacity: 0; }
+    }
+    @keyframes trainZoomR {
+      0%   { transform: translate(263px, 145px) scale(0.14); opacity: 0; }
+      12%  { opacity: 1; }
+      92%  { transform: translate(394px, 430px) scale(1.22); opacity: 1; }
+      100% { transform: translate(414px, 490px) scale(1.42); opacity: 0; }
+    }
+    @keyframes runnerDodge {
+      0%, 16%  { transform: translate(224px, 444px); }
+      22%, 34% { transform: translate(118px, 432px); }
+      38%      { transform: translate(118px, 386px); }
+      44%, 56% { transform: translate(224px, 444px); }
+      62%, 78% { transform: translate(330px, 432px); }
+      84%      { transform: translate(330px, 390px); }
+      92%, 100%{ transform: translate(224px, 444px); }
+    }
+    @keyframes tieDash { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -72; } }
+    @keyframes coinFall {
+      0%   { transform: translateY(0px) scale(0.25); opacity: 0; }
+      15%  { opacity: 1; }
+      95%  { transform: translateY(310px) scale(1.15); opacity: 1; }
+      100% { transform: translateY(340px) scale(1.3); opacity: 0; }
+    }
+    @keyframes dvdX { from { transform: translateX(60px); } to { transform: translateX(1410px); } }
+    @keyframes dvdY { from { transform: translateY(88px); } to { transform: translateY(458px); } }
+    @keyframes dvdHue {
+      0%, 100% { fill: #00F5FF; }
+      25%      { fill: #FF2E93; }
+      50%      { fill: #FFE600; }
+      75%      { fill: #39FF14; }
+    }
+    @keyframes subPop {
+      0%, 14%, 82%, 100% { transform: translateY(-90px) scale(0.85); opacity: 0; }
+      20%, 74%           { transform: translateY(0px) scale(1); opacity: 1; }
+      45%                { transform: translateY(-4px) scale(1.04); opacity: 1; }
+    }
+    @keyframes eqPulse1 { 0%, 100% { transform: scaleY(0.22); } 50% { transform: scaleY(1); } }
+    @keyframes eqPulse2 { 0%, 100% { transform: scaleY(0.95); } 40% { transform: scaleY(0.25); } 75% { transform: scaleY(0.8); } }
+    @keyframes eqPulse3 { 0%, 100% { transform: scaleY(0.45); } 30% { transform: scaleY(1); } 65% { transform: scaleY(0.18); } }
+    @keyframes ballX { from { transform: translateX(-52px); } to { transform: translateX(52px); } }
+    @keyframes ballY { from { transform: translateY(-38px); } to { transform: translateY(38px); } }
+    @keyframes pressCrush {
+      0%, 15%  { transform: translateY(0px); }
+      55%, 68% { transform: translateY(58px); }
+      100%     { transform: translateY(0px); }
+    }
+    @keyframes squishObj {
+      0%, 38%  { transform: scaleY(1) scaleX(1); }
+      56%, 70% { transform: scaleY(0.18) scaleX(2.1); }
+      85%, 100%{ transform: scaleY(1) scaleX(1); }
+    }
+    @keyframes floatHeart {
+      0%   { transform: translateY(0px) translateX(0px) scale(0.5); opacity: 0; }
+      15%  { opacity: 1; }
+      50%  { transform: translateY(-120px) translateX(14px) scale(1.1); opacity: 0.95; }
+      100% { transform: translateY(-250px) translateX(-12px) scale(0.8); opacity: 0; }
+    }
+    @keyframes ufoZip {
+      0%   { transform: translate(-180px, 190px) rotate(-6deg); opacity: 0; }
+      8%   { opacity: 1; }
+      50%  { transform: translate(820px, 130px) rotate(4deg); opacity: 1; }
+      92%  { opacity: 1; }
+      100% { transform: translate(1780px, 210px) rotate(-5deg); opacity: 0; }
+    }
+    @keyframes glitchSweep {
+      0%, 88%, 100% { transform: translateY(-30px); opacity: 0; }
+      90%           { transform: translateY(140px); opacity: 0.55; }
+      94%           { transform: translateY(360px); opacity: 0.4; }
+      98%           { transform: translateY(620px); opacity: 0; }
+    }
+
+    .spin-slow { transform-box: fill-box; transform-origin: center; animation: spinCW 24s linear infinite; }
+    .spin-rev  { transform-box: fill-box; transform-origin: center; animation: spinCCW 14s linear infinite; }
+    .spin-fast { transform-box: fill-box; transform-origin: center; animation: spinCW 4.2s linear infinite; }
+    .live-dot  { animation: blinkLive 0.85s steps(1) infinite; }
+    .ticker    { animation: tickerMove 22s linear infinite; }
+    .chat-list { animation: chatScroll 9.5s linear infinite; }
+    .train-l   { animation: trainZoomL 3.1s cubic-bezier(0.4, 0, 0.85, 0.45) infinite; }
+    .train-m   { animation: trainZoomM 3.7s cubic-bezier(0.4, 0, 0.85, 0.45) infinite -1.4s; }
+    .train-r   { animation: trainZoomR 2.9s cubic-bezier(0.4, 0, 0.85, 0.45) infinite -2.1s; }
+    .runner    { animation: runnerDodge 4.4s ease-in-out infinite; }
+    .rail-dash { animation: tieDash 0.48s linear infinite; }
+    .coin-1    { animation: coinFall 1.9s ease-in infinite; }
+    .coin-2    { animation: coinFall 1.9s ease-in infinite -0.6s; }
+    .coin-3    { animation: coinFall 1.9s ease-in infinite -1.2s; }
+    .dvd-x     { animation: dvdX 10.7s linear infinite alternate; }
+    .dvd-y     { animation: dvdY 6.9s linear infinite alternate; }
+    .dvd-col   { animation: dvdHue 6.9s steps(1) infinite; }
+    .sub-alert { animation: subPop 8.5s ease-in-out infinite; }
+    .eq1       { transform-box: fill-box; transform-origin: bottom; animation: eqPulse1 0.55s ease-in-out infinite; }
+    .eq2       { transform-box: fill-box; transform-origin: bottom; animation: eqPulse2 0.72s ease-in-out infinite; }
+    .eq3       { transform-box: fill-box; transform-origin: bottom; animation: eqPulse3 0.61s ease-in-out infinite; }
+    .ball-x    { animation: ballX 1.13s linear infinite alternate; }
+    .ball-y    { animation: ballY 0.83s linear infinite alternate; }
+    .press-ram { animation: pressCrush 3.4s ease-in-out infinite; }
+    .squish    { transform-box: fill-box; transform-origin: bottom; animation: squishObj 3.4s ease-in-out infinite; }
+    .h1        { animation: floatHeart 2.7s ease-out infinite; }
+    .h2        { animation: floatHeart 3.1s ease-out infinite -0.9s; }
+    .h3        { animation: floatHeart 2.4s ease-out infinite -1.7s; }
+    .h4        { animation: floatHeart 3.5s ease-out infinite -2.3s; }
+    .ufo       { animation: ufoZip 11.5s linear infinite; }
+    .glitch    { animation: glitchSweep 7.3s linear infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .spin-slow, .spin-rev, .spin-fast, .live-dot, .ticker, .chat-list,
+      .train-l, .train-m, .train-r, .runner, .rail-dash, .coin-1, .coin-2, .coin-3,
+      .dvd-x, .dvd-y, .dvd-col, .sub-alert, .eq1, .eq2, .eq3,
+      .ball-x, .ball-y, .press-ram, .squish, .h1, .h2, .h3, .h4, .ufo, .glitch {
+        animation: none !important;
+      }
+    }
+  ]]></style>
+
+  <!-- Base studio void -->
+  <rect width="1600" height="900" fill="url(#skyGrad)"/>
+  <rect width="1600" height="900" fill="url(#hypnoGlow)"/>
+
+  <!-- CENTER HYPNOTIC SUNBURST & RINGS -->
+  <g opacity="0.34" transform="translate(800, 300)">
+    <g class="spin-slow">
+      <polygon points="0,0 -40,-680 40,-680" fill="#FF2E93"/>
+      <polygon points="0,0 -40,-680 40,-680" fill="#00F5FF" transform="rotate(30)"/>
+      <polygon points="0,0 -40,-680 40,-680" fill="#FFE600" transform="rotate(60)"/>
+      <polygon points="0,0 -40,-680 40,-680" fill="#A855F7" transform="rotate(90)"/>
+      <polygon points="0,0 -40,-680 40,-680" fill="#FF2E93" transform="rotate(120)"/>
+      <polygon points="0,0 -40,-680 40,-680" fill="#00F5FF" transform="rotate(150)"/>
+      <polygon points="0,0 -40,-680 40,-680" fill="#FFE600" transform="rotate(180)"/>
+      <polygon points="0,0 -40,-680 40,-680" fill="#A855F7" transform="rotate(210)"/>
+      <polygon points="0,0 -40,-680 40,-680" fill="#FF2E93" transform="rotate(240)"/>
+      <polygon points="0,0 -40,-680 40,-680" fill="#00F5FF" transform="rotate(270)"/>
+      <polygon points="0,0 -40,-680 40,-680" fill="#FFE600" transform="rotate(300)"/>
+      <polygon points="0,0 -40,-680 40,-680" fill="#A855F7" transform="rotate(330)"/>
+    </g>
+    <g class="spin-rev">
+      <circle r="190" fill="none" stroke="#00F5FF" stroke-width="4" stroke-dasharray="28 18 8 14"/>
+      <circle r="265" fill="none" stroke="#FF2E93" stroke-width="5" stroke-dasharray="40 22 10 16"/>
+      <circle r="340" fill="none" stroke="#FFE600" stroke-width="3" stroke-dasharray="16 26"/>
+    </g>
+  </g>
+
+  <!-- FLYING RAINBOW UFO COMET -->
+  <g class="ufo" opacity="0.88">
+    <rect x="-150" y="-10" width="150" height="4" fill="#FF2E93"/>
+    <rect x="-150" y="-6" width="150" height="4" fill="#FFE600"/>
+    <rect x="-150" y="-2" width="150" height="4" fill="#39FF14"/>
+    <rect x="-150" y="2" width="150" height="4" fill="#00F5FF"/>
+    <rect x="-150" y="6" width="150" height="4" fill="#A855F7"/>
+    <ellipse cx="14" cy="4" rx="34" ry="12" fill="#E2E8F0" stroke="#00F5FF" stroke-width="2.5"/>
+    <ellipse cx="14" cy="-3" rx="18" ry="11" fill="#00F5FF" fill-opacity="0.75"/>
+    <circle cx="-4" cy="5" r="3" fill="#FF2E93"/>
+    <circle cx="14" cy="7" r="3" fill="#FFE600"/>
+    <circle cx="32" cy="5" r="3" fill="#39FF14"/>
+  </g>
+
+  <!-- TOP BROADCAST COMMAND HEADER BAR -->
+  <rect x="0" y="0" width="1600" height="68" fill="#0D0820" fill-opacity="0.92"/>
+  <rect x="0" y="65" width="1600" height="4" fill="url(#laserGrad)"/>
+
+  <!-- LIVE badge -->
+  <rect x="28" y="16" width="108" height="34" rx="7" fill="#FF1E42"/>
+  <circle class="live-dot" cx="48" cy="33" r="6" fill="#FFFFFF"/>
+  <text x="64" y="40" font-family="Impact, Arial Black, sans-serif" font-size="20" fill="#FFFFFF" letter-spacing="1.4">LIVE</text>
+
+  <!-- Viewer counter -->
+  <rect x="148" y="16" width="206" height="34" rx="7" fill="#1B123A" stroke="#FF2E93" stroke-width="2"/>
+  <text x="164" y="39" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#FFE600">👁 847,291 WATCHING</text>
+
+  <!-- Fake Stream Title -->
+  <text x="380" y="40" font-family="Impact, Arial Black, sans-serif" font-size="22" fill="#F8FAFC" letter-spacing="0.8">CH 99: SPEEDRUNNING PROD DEPLOY [NO FOCUS] [24/7 DOPAMINE STREAM]</text>
+
+  <!-- Top-right Live Audio Equalizer -->
+  <g transform="translate(1355, 14)">
+    <rect x="0" y="0" width="218" height="38" rx="8" fill="#160F30" stroke="#00F5FF" stroke-width="1.8"/>
+    <text x="12" y="24" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#00F5FF">AUDIO MAX</text>
+    <rect class="eq1" x="98"  y="8" width="8" height="24" rx="2" fill="#39FF14"/>
+    <rect class="eq2" x="110" y="8" width="8" height="24" rx="2" fill="#FFE600"/>
+    <rect class="eq3" x="122" y="8" width="8" height="24" rx="2" fill="#FF2E93"/>
+    <rect class="eq1" x="134" y="8" width="8" height="24" rx="2" fill="#00F5FF"/>
+    <rect class="eq3" x="146" y="8" width="8" height="24" rx="2" fill="#A855F7"/>
+    <rect class="eq2" x="158" y="8" width="8" height="24" rx="2" fill="#39FF14"/>
+    <rect class="eq1" x="170" y="8" width="8" height="24" rx="2" fill="#FFE600"/>
+    <rect class="eq3" x="182" y="8" width="8" height="24" rx="2" fill="#FF2E93"/>
+    <rect class="eq2" x="194" y="8" width="8" height="24" rx="2" fill="#00F5FF"/>
+  </g>
+
+  <!-- CENTER POP-UP SUBSCRIBER ALERT -->
+  <g class="sub-alert" transform="translate(560, 88)">
+    <rect x="0" y="0" width="480" height="62" rx="14" fill="#1A0A3B" stroke="#FFE600" stroke-width="3"/>
+    <rect x="8" y="8" width="464" height="46" rx="9" fill="#FF2E93" fill-opacity="0.22"/>
+    <text x="240" y="29" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="19" fill="#FFE600" letter-spacing="1">★ NEW TIER-3 SUBSCRIBER! ★</text>
+    <text x="240" y="48" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#00F5FF">xX_PromptGoblin_Xx gifted 69 subs!! "CHAT DON'T LOOK AT THE CODE"</text>
+  </g>
+
+  <!-- LEFT PANEL: 3-LANE ENDLESS RUNNER ("SUBWAY CODER") -->
+  <g>
+    <rect x="34" y="92" width="380" height="420" rx="14" fill="#0C0721" stroke="#00F5FF" stroke-width="3"/>
+    <g clip-path="url(#runnerClip)">
+      <!-- Horizon sky -->
+      <rect x="34" y="92" width="380" height="72" fill="#2A0A4F"/>
+      <circle cx="224" cy="158" r="38" fill="#FFE600" fill-opacity="0.85"/>
+      <!-- Perspective track bed -->
+      <polygon points="175,156 273,156 430,512 18,512" fill="#181233"/>
+      <!-- 3 perspective lane rails -->
+      <line class="rail-dash" x1="188" y1="156" x2="68"  y2="512" stroke="#00F5FF" stroke-width="4" stroke-dasharray="16 20"/>
+      <line class="rail-dash" x1="210" y1="156" x2="174" y2="512" stroke="#FF2E93" stroke-width="4" stroke-dasharray="16 20"/>
+      <line class="rail-dash" x1="238" y1="156" x2="274" y2="512" stroke="#FF2E93" stroke-width="4" stroke-dasharray="16 20"/>
+      <line class="rail-dash" x1="260" y1="156" x2="380" y2="512" stroke="#00F5FF" stroke-width="4" stroke-dasharray="16 20"/>
+      <!-- Center glowing lane dividers -->
+      <line x1="200" y1="156" x2="122" y2="512" stroke="#FFE600" stroke-opacity="0.35" stroke-width="2"/>
+      <line x1="248" y1="156" x2="326" y2="512" stroke="#FFE600" stroke-opacity="0.35" stroke-width="2"/>
+
+      <!-- Coins zooming down middle lane -->
+      <circle class="coin-1" cx="224" cy="170" r="10" fill="#FFE600" stroke="#FFFFFF" stroke-width="2"/>
+      <circle class="coin-2" cx="224" cy="170" r="10" fill="#FFE600" stroke="#FFFFFF" stroke-width="2"/>
+      <circle class="coin-3" cx="224" cy="170" r="10" fill="#FFE600" stroke="#FFFFFF" stroke-width="2"/>
+
+      <!-- Oncoming Subway Trains -->
+      <g class="train-l">
+        <rect x="-32" y="-34" width="64" height="58" rx="8" fill="url(#trainCyan)" stroke="#FFFFFF" stroke-width="2.5"/>
+        <rect x="-22" y="-24" width="44" height="18" rx="4" fill="#090512"/>
+        <circle cx="-18" cy="12" r="5" fill="#FFE600"/>
+        <circle cx="18" cy="12" r="5" fill="#FFE600"/>
+      </g>
+      <g class="train-m">
+        <rect x="-32" y="-34" width="64" height="58" rx="8" fill="url(#trainPink)" stroke="#FFFFFF" stroke-width="2.5"/>
+        <rect x="-22" y="-24" width="44" height="18" rx="4" fill="#090512"/>
+        <circle cx="-18" cy="12" r="5" fill="#00F5FF"/>
+        <circle cx="18" cy="12" r="5" fill="#00F5FF"/>
+      </g>
+      <g class="train-r">
+        <rect x="-32" y="-34" width="64" height="58" rx="8" fill="url(#trainGold)" stroke="#FFFFFF" stroke-width="2.5"/>
+        <rect x="-22" y="-24" width="44" height="18" rx="4" fill="#090512"/>
+        <circle cx="-18" cy="12" r="5" fill="#FFFFFF"/>
+        <circle cx="18" cy="12" r="5" fill="#FFFFFF"/>
+      </g>
+
+      <!-- Dodging Neon Runner -->
+      <g class="runner">
+        <ellipse cx="0" cy="24" rx="22" ry="7" fill="#000000" fill-opacity="0.55"/>
+        <rect x="-15" y="-18" width="30" height="32" rx="8" fill="#39FF14" stroke="#FFFFFF" stroke-width="2.5"/>
+        <circle cx="0" cy="-29" r="13" fill="#FFE600" stroke="#FFFFFF" stroke-width="2.5"/>
+        <rect x="-9" y="-33" width="18" height="6" rx="2" fill="#090512"/>
+        <rect x="-12" y="14" width="9" height="12" rx="3" fill="#FF2E93"/>
+        <rect x="3" y="14" width="9" height="12" rx="3" fill="#00F5FF"/>
+      </g>
+
+      <!-- Runner HUD -->
+      <rect x="46" y="102" width="160" height="28" rx="6" fill="#090512" fill-opacity="0.82" stroke="#FFE600" stroke-width="1.5"/>
+      <text x="56" y="121" font-family="Impact, Arial Black, sans-serif" font-size="14" fill="#FFE600">SUBWAY CODER 3D</text>
+      <rect x="276" y="102" width="126" height="28" rx="6" fill="#090512" fill-opacity="0.82" stroke="#39FF14" stroke-width="1.5"/>
+      <text x="339" y="121" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#39FF14">SCORE: 998420</text>
+    </g>
+  </g>
+
+  <!-- RIGHT PANEL TOP: SCROLLING LIVE STREAM CHAT -->
+  <g>
+    <rect x="1186" y="92" width="380" height="260" rx="14" fill="#0C0721" stroke="#FF2E93" stroke-width="3"/>
+    <rect x="1186" y="92" width="380" height="34" rx="12" fill="#1F0E3D"/>
+    <text x="1202" y="114" font-family="Impact, Arial Black, sans-serif" font-size="15" fill="#FF2E93" letter-spacing="1">● LIVE STREAM CHAT</text>
+    <text x="1552" y="114" text-anchor="end" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#00F5FF">SLOW MODE: OFF</text>
+
+    <g clip-path="url(#chatClip)">
+      <g class="chat-list" transform="translate(1200, 148)" font-family="Consolas, monospace" font-size="13.5" font-weight="bold">
+        <text y="0"><tspan fill="#00F5FF">vibe_wizard:</tspan><tspan fill="#F8FAFC"> WAIT IS THIS AN AI APP??</tspan></text>
+        <text y="28"><tspan fill="#FFE600">prompt_king:</tspan><tspan fill="#F8FAFC"> BRO FOCUS ON THE TRAIN!!</tspan></text>
+        <text y="56"><tspan fill="#39FF14">gpu_smoke:</tspan><tspan fill="#F8FAFC"> CLIP THAT DODGE 🔥🔥🔥</tspan></text>
+        <text y="84"><tspan fill="#FF2E93">null_queen:</tspan><tspan fill="#F8FAFC"> L + RATIO + NO SLEEP</tspan></text>
+        <text y="112"><tspan fill="#C084FC">dvd_believer:</tspan><tspan fill="#F8FAFC"> IT ALMOST HIT THE CORNER!!</tspan></text>
+        <text y="140"><tspan fill="#00F5FF">async_cat:</tspan><tspan fill="#F8FAFC"> MY ATTENTION SPAN IS GONE</tspan></text>
+        <text y="168"><tspan fill="#FFE600">hype_mod:</tspan><tspan fill="#F8FAFC"> ⚡ GIFTED 25 SUBS TO CHAT!</tspan></text>
+        <text y="196"><tspan fill="#39FF14">stack_trace:</tspan><tspan fill="#F8FAFC"> W STREAM W HARNESS 10/10</tspan></text>
+        <text y="224"><tspan fill="#FF2E93">coffee_iv:</tspan><tspan fill="#F8FAFC"> WHERE IS THE HYDRAULIC PRESS</tspan></text>
+        <text y="252"><tspan fill="#C084FC">token_eater:</tspan><tspan fill="#F8FAFC"> CHAT IS THIS REAL LIFE??</tspan></text>
+        <text y="280"><tspan fill="#00F5FF">git_push_f:</tspan><tspan fill="#F8FAFC"> DO NOT MERGE ON FRIDAY!!</tspan></text>
+        <text y="308"><tspan fill="#FFE600">brainrot_hd:</tspan><tspan fill="#F8FAFC"> 100% SATISFYING NO CAP 🚀</tspan></text>
+        <!-- Duplicate block for seamless infinite loop -->
+        <text y="336"><tspan fill="#00F5FF">vibe_wizard:</tspan><tspan fill="#F8FAFC"> WAIT IS THIS AN AI APP??</tspan></text>
+        <text y="364"><tspan fill="#FFE600">prompt_king:</tspan><tspan fill="#F8FAFC"> BRO FOCUS ON THE TRAIN!!</tspan></text>
+        <text y="392"><tspan fill="#39FF14">gpu_smoke:</tspan><tspan fill="#F8FAFC"> CLIP THAT DODGE 🔥🔥🔥</tspan></text>
+        <text y="420"><tspan fill="#FF2E93">null_queen:</tspan><tspan fill="#F8FAFC"> L + RATIO + NO SLEEP</tspan></text>
+        <text y="448"><tspan fill="#C084FC">dvd_believer:</tspan><tspan fill="#F8FAFC"> IT ALMOST HIT THE CORNER!!</tspan></text>
+        <text y="476"><tspan fill="#00F5FF">async_cat:</tspan><tspan fill="#F8FAFC"> MY ATTENTION SPAN IS GONE</tspan></text>
+        <text y="504"><tspan fill="#FFE600">hype_mod:</tspan><tspan fill="#F8FAFC"> ⚡ GIFTED 25 SUBS TO CHAT!</tspan></text>
+        <text y="532"><tspan fill="#39FF14">stack_trace:</tspan><tspan fill="#F8FAFC"> W STREAM W HARNESS 10/10</tspan></text>
+      </g>
+    </g>
+
+    <!-- Floating reaction emotes up right edge -->
+    <g transform="translate(1542, 338)" font-size="22">
+      <text class="h1" x="0" y="0">🔥</text>
+      <text class="h2" x="-14" y="0">💖</text>
+      <text class="h3" x="6" y="0">⚡</text>
+      <text class="h4" x="-8" y="0">🚀</text>
+    </g>
+  </g>
+
+  <!-- RIGHT PANEL BOTTOM: SPLIT HYDRAULIC PRESS + BOUNCING RING PHYSICS -->
+  <g transform="translate(1186, 368)">
+    <!-- Hydraulic Press Mini-Window -->
+    <rect x="0" y="0" width="182" height="144" rx="12" fill="#0C0721" stroke="#FFE600" stroke-width="2.5"/>
+    <text x="91" y="20" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="12" fill="#FFE600">HYDRAULIC PRESS</text>
+    <!-- Press base -->
+    <rect x="24" y="122" width="134" height="12" rx="3" fill="#475569"/>
+    <!-- Squishable neon cube -->
+    <rect class="squish" x="64" y="84" width="54" height="38" rx="6" fill="#FF2E93" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Descending hydraulic ram -->
+    <g class="press-ram">
+      <rect x="76" y="26" width="30" height="24" fill="#94A3B8"/>
+      <rect x="44" y="48" width="94" height="14" rx="3" fill="#E2E8F0" stroke="#00F5FF" stroke-width="2"/>
+    </g>
+
+    <!-- Bouncing Ball-in-Ring Mini-Window -->
+    <rect x="198" y="0" width="182" height="144" rx="12" fill="#0C0721" stroke="#39FF14" stroke-width="2.5"/>
+    <text x="289" y="20" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="12" fill="#39FF14">RING ESCAPE SIM</text>
+    <g transform="translate(289, 82)">
+      <circle class="spin-fast" r="46" fill="none" stroke="#00F5FF" stroke-width="5" stroke-dasharray="235 55"/>
+      <circle class="spin-rev" r="34" fill="none" stroke="#FF2E93" stroke-width="3" stroke-dasharray="160 52"/>
+      <g class="ball-x">
+        <g class="ball-y">
+          <circle r="9" fill="#FFE600" stroke="#FFFFFF" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- MID-HIGH BREAKING NEWS CHYRON (above the Home fade zone so it's blazingly visible!) -->
+  <g>
+    <rect x="34" y="534" width="1532" height="44" rx="8" fill="#120829" stroke="#FFE600" stroke-width="2.5"/>
+    <rect x="34" y="534" width="176" height="44" rx="8" fill="#FF1E42"/>
+    <text x="122" y="563" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="20" fill="#FFFFFF" letter-spacing="1.2">BREAKING</text>
+    <g clip-path="url(#tickerClip)">
+      <g class="ticker">
+        <text x="220" y="563" font-family="Impact, Arial Black, sans-serif" font-size="19" fill="#FFE600" letter-spacing="0.8">
+          +++ LIVE: USER QUESTIONING IF THIS IS AN AI HARNESS OR CHANNEL 99 +++ STOCKS: $VIBE +420.69% ▲  $SLEEP -99.8% ▼  $DOPAMINE +9999% ▲ +++ EXPERTS CONFIRM DVD LOGO STILL HAS NOT HIT THE CORNER +++ DON'T FORGET TO SMASH SUBSCRIBE +++ LIVE: USER QUESTIONING IF THIS IS AN AI HARNESS OR CHANNEL 99 +++ STOCKS: $VIBE +420.69% ▲  $SLEEP -99.8% ▼  $DOPAMINE +9999% ▲ +++
+        </text>
+      </g>
+    </g>
+  </g>
+
+  <!-- BOUNCING DVD LOGO ROAMING THE ENTIRE SCREEN -->
+  <g class="dvd-x">
+    <g class="dvd-y">
+      <g opacity="0.92">
+        <rect x="0" y="0" width="128" height="58" rx="12" fill="#090512" fill-opacity="0.72" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/>
+        <text class="dvd-col" x="64" y="34" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="30" font-style="italic" letter-spacing="2">DVD</text>
+        <ellipse class="dvd-col" cx="64" cy="45" rx="44" ry="6"/>
+        <ellipse cx="64" cy="45" rx="14" ry="2.2" fill="#090512"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- VHS Glitch Sweep & CRT Scanlines -->
+  <rect class="glitch" x="0" y="0" width="1600" height="14" fill="#00F5FF" fill-opacity="0.35"/>
+  <rect width="1600" height="900" fill="url(#scanlines)"/>
+</svg>

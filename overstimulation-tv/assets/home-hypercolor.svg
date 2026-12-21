@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="opCheck" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#808080" fill-opacity="0.22"/>
+      <rect x="40" y="40" width="40" height="40" fill="#808080" fill-opacity="0.22"/>
+    </pattern>
+    <clipPath id="hyperTicker">
+      <rect x="210" y="534" width="1356" height="44"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    /* Full-screen pure Black <-> pure White flip every 1.5s (0.67 Hz) */
+    @keyframes fullBW {
+      0%, 40%   { fill: #000000; }
+      50%, 90%  { fill: #FFFFFF; }
+      100%      { fill: #000000; }
+    }
+    @keyframes invBW {
+      0%, 40%   { fill: #FFFFFF; }
+      50%, 90%  { fill: #000000; }
+      100%      { fill: #FFFFFF; }
+    }
+    @keyframes bwCard {
+      0%, 40%   { fill: #FFFFFF; stroke: #000000; }
+      50%, 90%  { fill: #000000; stroke: #FFFFFF; }
+      100%      { fill: #FFFFFF; stroke: #000000; }
+    }
+    @keyframes accentCycle {
+      0%, 100% { fill: #FF2E93; }
+      33%      { fill: #00F5FF; }
+      66%      { fill: #FFE600; }
+    }
+    @keyframes spinCW  { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes checkDrift {
+      from { transform: translate(0px, 0px); }
+      to   { transform: translate(80px, 80px); }
+    }
+    @keyframes dvdX  { from { transform: translateX(48px); } to { transform: translateX(1416px); } }
+    @keyframes dvdY  { from { transform: translateY(84px); } to { transform: translateY(468px); } }
+    @keyframes dvdX2 { from { transform: translateX(1390px); } to { transform: translateX(52px); } }
+    @keyframes dvdY2 { from { transform: translateY(450px); } to { transform: translateY(96px); } }
+    @keyframes tickerMove { from { transform: translateX(0px); } to { transform: translateX(-2320px); } }
+    @keyframes pulseScale {
+      0%, 100% { transform: scale(1) rotate(-3deg); }
+      50%      { transform: scale(1.09) rotate(3deg); }
+    }
+    @keyframes eqA { 0%, 100% { transform: scaleY(0.2); } 50% { transform: scaleY(1); } }
+    @keyframes eqB { 0%, 100% { transform: scaleY(0.95); } 45% { transform: scaleY(0.2); } 80% { transform: scaleY(0.85); } }
+
+    .bg-bw     { animation: fullBW 1.5s ease-in-out infinite; }
+    .inv-bw    { animation: invBW 1.5s ease-in-out infinite; }
+    .bw-card   { animation: bwCard 1.5s ease-in-out infinite; }
+    .acc-cyc   { animation: accentCycle 3s ease-in-out infinite; }
+    .spin-cw   { transform-box: fill-box; transform-origin: center; animation: spinCW 12s linear infinite; }
+    .spin-ccw  { transform-box: fill-box; transform-origin: center; animation: spinCCW 8s linear infinite; }
+    .drift     { animation: checkDrift 2.2s linear infinite; }
+    .dvd-x1    { animation: dvdX 9.7s linear infinite alternate; }
+    .dvd-y1    { animation: dvdY 6.3s linear infinite alternate; }
+    .dvd-x2    { animation: dvdX2 8.3s linear infinite alternate; }
+    .dvd-y2    { animation: dvdY2 5.9s linear infinite alternate; }
+    .ticker    { animation: tickerMove 20s linear infinite; }
+    .pop-wob   { transform-box: fill-box; transform-origin: center; animation: pulseScale 1.5s ease-in-out infinite; }
+    .eq1       { transform-box: fill-box; transform-origin: bottom; animation: eqA 0.65s ease-in-out infinite; }
+    .eq2       { transform-box: fill-box; transform-origin: bottom; animation: eqB 0.78s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bg-bw, .inv-bw, .bw-card, .acc-cyc, .spin-cw, .spin-ccw, .drift,
+      .dvd-x1, .dvd-y1, .dvd-x2, .dvd-y2, .ticker, .pop-wob, .eq1, .eq2 {
+        animation: none !important;
+      }
+    }
+  ]]></style>
+
+  <!-- ENTIRE SCREEN FLIPPING PURE BLACK <-> PURE WHITE EVERY 1.5 SECONDS -->
+  <rect class="bg-bw" width="1600" height="900"/>
+
+  <!-- Drifting Op-Art Checkerboard -->
+  <rect class="drift" x="-80" y="-80" width="1760" height="1060" fill="url(#opCheck)"/>
+
+  <!-- Giant Counter-Rotating Inverting B&W Optical Sunburst -->
+  <g opacity="0.48" transform="translate(800, 300)">
+    <g class="spin-cw">
+      <polygon class="inv-bw" points="0,0 -44,-840 44,-840"/>
+      <polygon class="inv-bw" points="0,0 -44,-840 44,-840" transform="rotate(45)"/>
+      <polygon class="inv-bw" points="0,0 -44,-840 44,-840" transform="rotate(90)"/>
+      <polygon class="inv-bw" points="0,0 -44,-840 44,-840" transform="rotate(135)"/>
+      <polygon class="inv-bw" points="0,0 -44,-840 44,-840" transform="rotate(180)"/>
+      <polygon class="inv-bw" points="0,0 -44,-840 44,-840" transform="rotate(225)"/>
+      <polygon class="inv-bw" points="0,0 -44,-840 44,-840" transform="rotate(270)"/>
+      <polygon class="inv-bw" points="0,0 -44,-840 44,-840" transform="rotate(315)"/>
+    </g>
+    <g class="spin-ccw">
+      <circle r="150" fill="none" stroke="#FF2E93" stroke-width="10" stroke-dasharray="28 24"/>
+      <circle r="225" fill="none" stroke="#00F5FF" stroke-width="10" stroke-dasharray="36 22"/>
+      <circle r="305" fill="none" stroke="#FFE600" stroke-width="8"  stroke-dasharray="30 28"/>
+    </g>
+  </g>
+
+  <!-- TOP SMPTE COLOR BARS + BROADCAST HEADER -->
+  <g>
+    <rect x="0"    y="0" width="229" height="16" fill="#FFFFFF"/>
+    <rect x="229"  y="0" width="229" height="16" fill="#FFE600"/>
+    <rect x="458"  y="0" width="229" height="16" fill="#00F5FF"/>
+    <rect x="687"  y="0" width="229" height="16" fill="#39FF14"/>
+    <rect x="916"  y="0" width="229" height="16" fill="#FF2E93"/>
+    <rect x="1145" y="0" width="229" height="16" fill="#FF1E42"/>
+    <rect x="1374" y="0" width="226" height="16" fill="#2563EB"/>
+  </g>
+  <rect x="0" y="16" width="1600" height="54" fill="#000000" fill-opacity="0.92"/>
+  <rect x="24" y="26" width="118" height="34" rx="6" fill="#FF1E42"/>
+  <text x="83" y="49" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="20" fill="#FFFFFF" letter-spacing="1.2">● ON AIR</text>
+  <text x="164" y="50" font-family="Impact, Arial Black, sans-serif" font-size="24" fill="#FFFFFF" letter-spacing="1.2">CH 404: BLACK &amp; WHITE FULL-SCREEN INVERT [1.5s CYCLE • HYPERCOLOR HD]</text>
+
+  <!-- LEFT INVERTING MONITOR -->
+  <g transform="translate(46, 118)">
+    <rect class="bw-card" x="0" y="0" width="350" height="236" rx="16" stroke-width="6"/>
+    <rect x="18" y="18" width="314" height="200" rx="10" fill="#000000" fill-opacity="0.9"/>
+    <text x="175" y="64" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="30" fill="#FFE600">SIGNAL OVERLOAD</text>
+    <text x="175" y="96" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#00F5FF">BLACK ↔ WHITE EVERY 1.5s</text>
+    <g transform="translate(36, 198)">
+      <rect class="eq1" x="0"   y="-78" width="20" height="78" rx="3" fill="#FFFFFF"/>
+      <rect class="eq2" x="28"  y="-78" width="20" height="78" rx="3" fill="#FF2E93"/>
+      <rect class="eq1" x="56"  y="-78" width="20" height="78" rx="3" fill="#00F5FF"/>
+      <rect class="eq2" x="84"  y="-78" width="20" height="78" rx="3" fill="#FFE600"/>
+      <rect class="eq1" x="112" y="-78" width="20" height="78" rx="3" fill="#39FF14"/>
+      <rect class="eq2" x="140" y="-78" width="20" height="78" rx="3" fill="#FFFFFF"/>
+      <rect class="eq1" x="168" y="-78" width="20" height="78" rx="3" fill="#FF2E93"/>
+      <rect class="eq2" x="196" y="-78" width="20" height="78" rx="3" fill="#00F5FF"/>
+      <rect class="eq1" x="224" y="-78" width="20" height="78" rx="3" fill="#FFE600"/>
+      <rect class="eq2" x="252" y="-78" width="20" height="78" rx="3" fill="#A855F7"/>
+    </g>
+  </g>
+
+  <!-- RIGHT INVERTING CHAOS CARD -->
+  <g transform="translate(1204, 118)">
+    <g class="pop-wob" transform="translate(175, 118)">
+      <rect class="bw-card" x="-165" y="-96" width="330" height="192" rx="18" stroke-width="6"/>
+      <rect x="-148" y="-80" width="296" height="160" rx="12" fill="#000000" fill-opacity="0.9"/>
+      <text x="0" y="-26" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="30" fill="#FF2E93" letter-spacing="1.2">ZERO FOCUS HD</text>
+      <text x="0" y="14"  text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="24" fill="#FFFFFF">FULL-SCREEN B&amp;W</text>
+      <text x="0" y="50"  text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#39FF14">VIEWERS: 999,999 • HYPE x999</text>
+    </g>
+  </g>
+
+  <!-- TWO DUELING BOUNCING DVD / VHS LOGOS -->
+  <g class="dvd-x1">
+    <g class="dvd-y1">
+      <g>
+        <rect class="bw-card" x="0" y="0" width="132" height="60" rx="12" stroke-width="4"/>
+        <text class="acc-cyc" x="66" y="36" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="30" font-style="italic" stroke="#000000" stroke-width="1">DVD</text>
+        <ellipse class="acc-cyc" cx="66" cy="48" rx="44" ry="5.5"/>
+      </g>
+    </g>
+  </g>
+  <g class="dvd-x2">
+    <g class="dvd-y2">
+      <g>
+        <rect class="bw-card" x="0" y="0" width="132" height="60" rx="12" stroke-width="4"/>
+        <text class="bg-bw" x="66" y="36" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="30" font-style="italic">VHS</text>
+        <rect class="acc-cyc" x="22" y="44" width="88" height="6" rx="3"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- MID-HIGH BREAKING CHYRON -->
+  <g>
+    <rect x="34" y="534" width="1532" height="44" rx="8" fill="#000000" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="34" y="534" width="176" height="44" rx="8" fill="#FFFFFF"/>
+    <text x="122" y="563" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="20" fill="#000000" letter-spacing="1">CH 404</text>
+    <g clip-path="url(#hyperTicker)">
+      <g class="ticker">
+        <text x="220" y="563" font-family="Impact, Arial Black, sans-serif" font-size="20" fill="#FFE600" letter-spacing="0.9">
+          +++ FULL-SCREEN BLACK &amp; WHITE FLIP ENGAGED (1.5s CYCLE) +++ TWO DVD LOGOS BOUNCING SIMULTANEOUSLY +++ SCIENTISTS REPORT 0% CHANCE OF READING THE NEXT PARAGRAPH +++ DO NOT ADJUST YOUR TELEVISION SET +++ FULL-SCREEN BLACK &amp; WHITE FLIP ENGAGED (1.5s CYCLE) +++
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,276 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="opCheckChat" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#808080" fill-opacity="0.18"/>
+      <rect x="40" y="40" width="40" height="40" fill="#808080" fill-opacity="0.18"/>
+    </pattern>
+    <linearGradient id="trainA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="trainB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF2E93"/>
+      <stop offset="100%" stop-color="#9D174D"/>
+    </linearGradient>
+    <linearGradient id="trainC" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE600"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <clipPath id="subwayClip">
+      <rect x="24" y="42" width="356" height="476" rx="14"/>
+    </clipPath>
+    <clipPath id="chatBoxClip">
+      <rect x="1220" y="76" width="356" height="398" rx="10"/>
+    </clipPath>
+    <clipPath id="newsClip">
+      <rect x="206" y="944" width="1386" height="46"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    /* Full-screen pure Black <-> pure White flip every 1.5s (0.67 Hz) */
+    @keyframes fullBW {
+      0%, 40%   { fill: #000000; }
+      50%, 90%  { fill: #FFFFFF; }
+      100%      { fill: #000000; }
+    }
+    @keyframes invBW {
+      0%, 40%   { fill: #FFFFFF; }
+      50%, 90%  { fill: #000000; }
+      100%      { fill: #FFFFFF; }
+    }
+    @keyframes bwStroke {
+      0%, 40%   { stroke: #FFFFFF; }
+      50%, 90%  { stroke: #000000; }
+      100%      { stroke: #FFFFFF; }
+    }
+    @keyframes spinCW  { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes drift   { from { transform: translate(0px, 0px); } to { transform: translate(80px, 80px); } }
+    @keyframes railScroll { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -72; } }
+    @keyframes trainL {
+      0%   { transform: translate(166px, 118px) scale(0.14); opacity: 0; }
+      10%  { opacity: 1; }
+      92%  { transform: translate(62px, 444px) scale(1.18); opacity: 1; }
+      100% { transform: translate(42px, 505px) scale(1.38); opacity: 0; }
+    }
+    @keyframes trainM {
+      0%   { transform: translate(202px, 118px) scale(0.14); opacity: 0; }
+      10%  { opacity: 1; }
+      92%  { transform: translate(202px, 448px) scale(1.22); opacity: 1; }
+      100% { transform: translate(202px, 510px) scale(1.42); opacity: 0; }
+    }
+    @keyframes trainR {
+      0%   { transform: translate(238px, 118px) scale(0.14); opacity: 0; }
+      10%  { opacity: 1; }
+      92%  { transform: translate(342px, 444px) scale(1.18); opacity: 1; }
+      100% { transform: translate(362px, 505px) scale(1.38); opacity: 0; }
+    }
+    @keyframes dodge {
+      0%, 18%  { transform: translate(202px, 456px); }
+      26%, 40% { transform: translate(98px, 446px); }
+      45%      { transform: translate(98px, 396px); }
+      52%, 65% { transform: translate(202px, 456px); }
+      72%, 86% { transform: translate(306px, 446px); }
+      92%      { transform: translate(306px, 400px); }
+      100%     { transform: translate(202px, 456px); }
+    }
+    @keyframes streamChat { from { transform: translateY(0px); } to { transform: translateY(-420px); } }
+    @keyframes ballBounceX { from { transform: translateX(-62px); } to { transform: translateX(62px); } }
+    @keyframes ballBounceY { from { transform: translateY(-54px); } to { transform: translateY(54px); } }
+    @keyframes candlePump1 { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1.25); } }
+    @keyframes candlePump2 { 0%, 100% { transform: scaleY(1.1); } 45% { transform: scaleY(0.3); } 80% { transform: scaleY(0.9); } }
+    @keyframes tickerRun { from { transform: translateX(0px); } to { transform: translateX(-2480px); } }
+    @keyframes dvdMoveX { from { transform: translateX(28px); } to { transform: translateX(1432px); } }
+    @keyframes dvdMoveY { from { transform: translateY(28px); } to { transform: translateY(856px); } }
+    @keyframes dvdTint {
+      0%, 100% { fill: #00F5FF; }
+      33%      { fill: #FF2E93; }
+      66%      { fill: #FFE600; }
+    }
+
+    .bg-bw    { animation: fullBW 1.5s ease-in-out infinite; }
+    .inv-bw   { animation: invBW 1.5s ease-in-out infinite; }
+    .bw-line  { animation: bwStroke 1.5s ease-in-out infinite; }
+    .drift    { animation: drift 2.2s linear infinite; }
+    .spin-cw  { transform-box: fill-box; transform-origin: center; animation: spinCW 11s linear infinite; }
+    .spin-ccw { transform-box: fill-box; transform-origin: center; animation: spinCCW 7.5s linear infinite; }
+    .rails    { animation: railScroll 0.45s linear infinite; }
+    .t-l      { animation: trainL 3.0s cubic-bezier(0.4, 0, 0.85, 0.45) infinite; }
+    .t-m      { animation: trainM 3.6s cubic-bezier(0.4, 0, 0.85, 0.45) infinite -1.3s; }
+    .t-r      { animation: trainR 2.8s cubic-bezier(0.4, 0, 0.85, 0.45) infinite -2.0s; }
+    .runner   { animation: dodge 4.2s ease-in-out infinite; }
+    .chat-mv  { animation: streamChat 11s linear infinite; }
+    .bx       { animation: ballBounceX 1.19s linear infinite alternate; }
+    .by       { animation: ballBounceY 0.89s linear infinite alternate; }
+    .cp1      { transform-box: fill-box; transform-origin: bottom; animation: candlePump1 1.4s ease-in-out infinite; }
+    .cp2      { transform-box: fill-box; transform-origin: bottom; animation: candlePump2 1.8s ease-in-out infinite; }
+    .ticker   { animation: tickerRun 24s linear infinite; }
+    .dvd-x    { animation: dvdMoveX 11.3s linear infinite alternate; }
+    .dvd-y    { animation: dvdMoveY 7.9s linear infinite alternate; }
+    .dvd-fill { animation: dvdTint 3s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bg-bw, .inv-bw, .bw-line, .drift, .spin-cw, .spin-ccw, .rails,
+      .t-l, .t-m, .t-r, .runner, .chat-mv, .bx, .by, .cp1, .cp2,
+      .ticker, .dvd-x, .dvd-y, .dvd-fill { animation: none !important; }
+    }
+  ]]></style>
+
+  <!-- ENTIRE CONVERSATION PANE FLIPPING PURE BLACK <-> PURE WHITE EVERY 1.5 SECONDS -->
+  <rect class="bg-bw" width="1600" height="1000"/>
+
+  <!-- Drifting Op-Art Checkerboard -->
+  <rect class="drift" x="-80" y="-80" width="1760" height="1160" fill="url(#opCheckChat)"/>
+
+  <!-- GIANT CENTER COUNTER-ROTATING INVERTING OP-ART VORTEX -->
+  <g opacity="0.32" transform="translate(800, 490)">
+    <g class="spin-cw">
+      <polygon class="inv-bw" points="0,0 -44,-950 44,-950"/>
+      <polygon class="inv-bw" points="0,0 -44,-950 44,-950" transform="rotate(45)"/>
+      <polygon class="inv-bw" points="0,0 -44,-950 44,-950" transform="rotate(90)"/>
+      <polygon class="inv-bw" points="0,0 -44,-950 44,-950" transform="rotate(135)"/>
+      <polygon class="inv-bw" points="0,0 -44,-950 44,-950" transform="rotate(180)"/>
+      <polygon class="inv-bw" points="0,0 -44,-950 44,-950" transform="rotate(225)"/>
+      <polygon class="inv-bw" points="0,0 -44,-950 44,-950" transform="rotate(270)"/>
+      <polygon class="inv-bw" points="0,0 -44,-950 44,-950" transform="rotate(315)"/>
+    </g>
+    <g class="spin-ccw">
+      <circle class="bw-line" r="240" fill="none" stroke-width="10" stroke-dasharray="32 24"/>
+      <circle r="340" fill="none" stroke="#FF2E93" stroke-width="8" stroke-dasharray="28 24"/>
+      <circle r="440" fill="none" stroke="#00F5FF" stroke-width="8" stroke-dasharray="36 28"/>
+    </g>
+  </g>
+
+  <!-- ==================== LEFT FLANK TOP: SUBWAY CODER 3D ==================== -->
+  <g>
+    <rect x="24" y="42" width="356" height="476" rx="14" fill="#0D0723" stroke="#00F5FF" stroke-width="4"/>
+    <g clip-path="url(#subwayClip)">
+      <rect x="24" y="42" width="356" height="84" fill="#2A094D"/>
+      <circle cx="202" cy="122" r="36" fill="#FFE600"/>
+      <polygon points="156,120 248,120 398,518 6,518" fill="#171130"/>
+      <line class="rails" x1="168" y1="120" x2="54"  y2="518" stroke="#00F5FF" stroke-width="4" stroke-dasharray="16 20"/>
+      <line class="rails" x1="189" y1="120" x2="154" y2="518" stroke="#FF2E93" stroke-width="4" stroke-dasharray="16 20"/>
+      <line class="rails" x1="215" y1="120" x2="250" y2="518" stroke="#FF2E93" stroke-width="4" stroke-dasharray="16 20"/>
+      <line class="rails" x1="236" y1="120" x2="350" y2="518" stroke="#00F5FF" stroke-width="4" stroke-dasharray="16 20"/>
+
+      <g class="t-l">
+        <rect x="-30" y="-32" width="60" height="56" rx="8" fill="url(#trainA)" stroke="#FFFFFF" stroke-width="2.5"/>
+        <rect x="-20" y="-22" width="40" height="17" rx="4" fill="#090512"/>
+      </g>
+      <g class="t-m">
+        <rect x="-30" y="-32" width="60" height="56" rx="8" fill="url(#trainB)" stroke="#FFFFFF" stroke-width="2.5"/>
+        <rect x="-20" y="-22" width="40" height="17" rx="4" fill="#090512"/>
+      </g>
+      <g class="t-r">
+        <rect x="-30" y="-32" width="60" height="56" rx="8" fill="url(#trainC)" stroke="#FFFFFF" stroke-width="2.5"/>
+        <rect x="-20" y="-22" width="40" height="17" rx="4" fill="#090512"/>
+      </g>
+
+      <g class="runner">
+        <rect x="-14" y="-17" width="28" height="30" rx="7" fill="#39FF14" stroke="#FFFFFF" stroke-width="2.5"/>
+        <circle cx="0" cy="-28" r="12" fill="#FFE600" stroke="#FFFFFF" stroke-width="2.5"/>
+      </g>
+
+      <rect x="36" y="54" width="154" height="26" rx="6" fill="#000000" stroke="#FFE600" stroke-width="1.5"/>
+      <text x="46" y="72" font-family="Impact, Arial Black, sans-serif" font-size="13.5" fill="#FFE600">SUBWAY CODER LIVE</text>
+    </g>
+  </g>
+
+  <!-- ==================== LEFT FLANK BOTTOM: RING PHYSICS ==================== -->
+  <g transform="translate(24, 536)">
+    <rect x="0" y="0" width="356" height="390" rx="14" fill="#090512" stroke="#39FF14" stroke-width="4"/>
+    <text x="178" y="34" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="16" fill="#39FF14">SATISFYING BALL ESCAPE</text>
+    <g transform="translate(178, 210)">
+      <circle class="spin-cw"  r="128" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-dasharray="330 85"/>
+      <circle class="spin-ccw" r="96"  fill="none" stroke="#FF2E93" stroke-width="7" stroke-dasharray="235 66"/>
+      <circle class="spin-cw"  r="64"  fill="none" stroke="#00F5FF" stroke-width="6" stroke-dasharray="152 50"/>
+      <g class="bx"><g class="by">
+        <circle r="14" fill="#FFE600" stroke="#FFFFFF" stroke-width="3"/>
+      </g></g>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT FLANK TOP: LIVE STREAM CHAT ==================== -->
+  <g>
+    <rect x="1220" y="42" width="356" height="444" rx="14" fill="#090512" stroke="#FF2E93" stroke-width="4"/>
+    <rect x="1220" y="42" width="356" height="36" rx="12" fill="#1F0B3A"/>
+    <text x="1236" y="66" font-family="Impact, Arial Black, sans-serif" font-size="15" fill="#FFFFFF">● LIVE CHAT • 847.2K</text>
+    <g clip-path="url(#chatBoxClip)">
+      <g class="chat-mv" transform="translate(1234, 102)" font-family="Consolas, monospace" font-size="13" font-weight="bold">
+        <text y="0"><tspan fill="#00F5FF">vibe_coder:</tspan><tspan fill="#FFFFFF"> BLACK AND WHITE INVERT!!</tspan></text>
+        <text y="28"><tspan fill="#FFE600">rail_jumper:</tspan><tspan fill="#FFFFFF"> LEFT LANE!! WATCH OUT!!</tspan></text>
+        <text y="56"><tspan fill="#39FF14">gpu_4090:</tspan><tspan fill="#FFFFFF"> MY EYES ARE ASCENDING 🔥</tspan></text>
+        <text y="84"><tspan fill="#FF2E93">null_queen:</tspan><tspan fill="#FFFFFF"> L + RATIO + SKILL ISSUE</tspan></text>
+        <text y="112"><tspan fill="#C084FC">dvd_watch:</tspan><tspan fill="#FFFFFF"> CORNER HIT INCOMING?! 👀</tspan></text>
+        <text y="140"><tspan fill="#00F5FF">prompt_bro:</tspan><tspan fill="#FFFFFF"> BRO STOP WATCHING TV LOL</tspan></text>
+        <text y="168"><tspan fill="#FFE600">sub_whale:</tspan><tspan fill="#FFFFFF"> ★ GIFTED 100 SUBS!! ★</tspan></text>
+        <text y="196"><tspan fill="#39FF14">segfault99:</tspan><tspan fill="#FFFFFF"> 10/10 ZERO PRODUCTIVITY</tspan></text>
+        <text y="224"><tspan fill="#FF2E93">doomscroll:</tspan><tspan fill="#FFFFFF"> CH 404 BEST CHANNEL EVER</tspan></text>
+        <text y="252"><tspan fill="#C084FC">crypto_cat:</tspan><tspan fill="#FFFFFF"> $VIBE TO THE MOON 🚀🚀🚀</tspan></text>
+        <text y="280"><tspan fill="#00F5FF">async_god:</tspan><tspan fill="#FFFFFF"> CHAT AM I COOKED??</tspan></text>
+        <text y="308"><tspan fill="#FFE600">caffeine_x:</tspan><tspan fill="#FFFFFF"> WHO NEEDS SLEEP ANYWAY</tspan></text>
+        <text y="336"><tspan fill="#39FF14">clip_champ:</tspan><tspan fill="#FFFFFF"> CLIP IT!! MODS PIN THIS!!</tspan></text>
+        <text y="364"><tspan fill="#FF2E93">brainrot_1:</tspan><tspan fill="#FFFFFF"> W HARNESS W BROADCAST</tspan></text>
+        <text y="392"><tspan fill="#C084FC">pixel_mage:</tspan><tspan fill="#FFFFFF"> B&amp;W MODE GOES CRAZY</tspan></text>
+        <!-- Loop -->
+        <text y="420"><tspan fill="#00F5FF">vibe_coder:</tspan><tspan fill="#FFFFFF"> BLACK AND WHITE INVERT!!</tspan></text>
+        <text y="448"><tspan fill="#FFE600">rail_jumper:</tspan><tspan fill="#FFFFFF"> LEFT LANE!! WATCH OUT!!</tspan></text>
+        <text y="476"><tspan fill="#39FF14">gpu_4090:</tspan><tspan fill="#FFFFFF"> MY EYES ARE ASCENDING 🔥</tspan></text>
+        <text y="504"><tspan fill="#FF2E93">null_queen:</tspan><tspan fill="#FFFFFF"> L + RATIO + SKILL ISSUE</tspan></text>
+        <text y="532"><tspan fill="#C084FC">dvd_watch:</tspan><tspan fill="#FFFFFF"> CORNER HIT INCOMING?! 👀</tspan></text>
+        <text y="560"><tspan fill="#00F5FF">prompt_bro:</tspan><tspan fill="#FFFFFF"> BRO STOP WATCHING TV LOL</tspan></text>
+        <text y="588"><tspan fill="#FFE600">sub_whale:</tspan><tspan fill="#FFFFFF"> ★ GIFTED 100 SUBS!! ★</tspan></text>
+        <text y="616"><tspan fill="#39FF14">segfault99:</tspan><tspan fill="#FFFFFF"> 10/10 ZERO PRODUCTIVITY</tspan></text>
+        <text y="644"><tspan fill="#FF2E93">doomscroll:</tspan><tspan fill="#FFFFFF"> CH 404 BEST CHANNEL EVER</tspan></text>
+        <text y="672"><tspan fill="#C084FC">crypto_cat:</tspan><tspan fill="#FFFFFF"> $VIBE TO THE MOON 🚀🚀🚀</tspan></text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT FLANK BOTTOM: LIVE CHART ==================== -->
+  <g transform="translate(1220, 504)">
+    <rect x="0" y="0" width="356" height="422" rx="14" fill="#090512" stroke="#FFE600" stroke-width="4"/>
+    <text x="16" y="30" font-family="Impact, Arial Black, sans-serif" font-size="17" fill="#FFE600">$VIBE / USD LIVE CHART</text>
+    <text x="340" y="30" text-anchor="end" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#39FF14">+420.69% ▲</text>
+    <g transform="translate(28, 320)">
+      <rect class="cp1" x="0"   y="-110" width="22" height="110" rx="3" fill="#39FF14"/>
+      <rect class="cp2" x="34"  y="-150" width="22" height="150" rx="3" fill="#FF2E93"/>
+      <rect class="cp1" x="68"  y="-175" width="22" height="175" rx="3" fill="#39FF14"/>
+      <rect class="cp2" x="102" y="-140" width="22" height="140" rx="3" fill="#00F5FF"/>
+      <rect class="cp1" x="136" y="-210" width="22" height="210" rx="3" fill="#FF2E93"/>
+      <rect class="cp2" x="170" y="-235" width="22" height="235" rx="3" fill="#39FF14"/>
+      <rect class="cp1" x="204" y="-190" width="22" height="190" rx="3" fill="#FFE600"/>
+      <rect class="cp2" x="238" y="-248" width="22" height="248" rx="3" fill="#39FF14"/>
+      <rect class="cp1" x="272" y="-265" width="22" height="265" rx="3" fill="#FFFFFF"/>
+    </g>
+    <rect x="16" y="352" width="324" height="48" rx="8" fill="#FF1E42"/>
+    <text x="178" y="383" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="22" fill="#FFFFFF">FOCUS INDEX: 0.00%</text>
+  </g>
+
+  <!-- BOUNCING DVD LOGO -->
+  <g class="dvd-x">
+    <g class="dvd-y">
+      <g>
+        <rect class="inv-bw" x="0" y="0" width="132" height="60" rx="12" stroke="#FF2E93" stroke-width="3"/>
+        <text class="dvd-fill" x="66" y="35" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="31" font-style="italic" stroke="#000000" stroke-width="1">DVD</text>
+        <ellipse class="dvd-fill" cx="66" cy="46" rx="46" ry="6"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- BOTTOM FULL-WIDTH CABLE BREAKING NEWS CHYRON -->
+  <g>
+    <rect x="0" y="940" width="1600" height="60" fill="#000000"/>
+    <rect x="0" y="936" width="1600" height="4" fill="#FFFFFF"/>
+    <rect x="12" y="947" width="184" height="44" rx="7" fill="#FF1E42"/>
+    <text x="104" y="976" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="20" fill="#FFFFFF" letter-spacing="1.2">BREAKING</text>
+    <g clip-path="url(#newsClip)">
+      <g class="ticker">
+        <text x="216" y="976" font-family="Impact, Arial Black, sans-serif" font-size="20" fill="#FFE600" letter-spacing="0.8">
+          +++ FULL-SCREEN BLACK &amp; WHITE EVERY 1.5 SECONDS +++ LIVE: DEVELOPER STILL UNSURE IF THIS IS AN AGENT HARNESS OR CHANNEL 404 +++ SUBWAY CODER JUST CLEARED 999K POINTS +++ STOCKS: $VIBE +420.69% ▲  $SLEEP -99.8% ▼ +++ FULL-SCREEN BLACK &amp; WHITE EVERY 1.5 SECONDS +++
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

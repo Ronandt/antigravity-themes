@@ -4,22 +4,27 @@ A collection of custom UI theme plugins for Google Antigravity, featuring custom
 
 ## Themes Included
 
-### 1. `kumo-desu-ga-pixel` — Kumo Labyrinth Pixel (Dark & Light)
+### 1. `kumo-desu-ga-pixel` — Kumo Labyrinth Pixel (Dark, Light & Puppeteer)
 Inspired by *Kumo desu ga, Nani ka? (So I'm a Spider, So What?)*:
-- **Dark (`kumo-labyrinth`) & Light (`kumo-shiraori-light`)** paired presets: Great Elroe Labyrinth & Shiraori Snow palettes.
-- Animated Shiraori Evil Eye & Goddess Sariel Home wallpapers (with glowing pixel-dissolve effects on Sariel's limbs).
-- Bioluminescent cavern Chat backgrounds and an animated Shiraori vs. Güliedistodiez (Gyuuri) Chat column scene.
+- **Dark (`kumo-labyrinth`), Puppeteer (`kumo-puppeteer`), & Light (`kumo-shiraori-light`)** presets: Great Elroe Labyrinth & Shiraori Snow palettes.
+- Animated Shiraori Evil Eye & Goddess Sariel Home wallpapers (with glowing pixel-dissolve effects on Sariel's limbs, plus the **Puppeteer** variant featuring Shiraori's porcelain hands spinning animated manipulation webs onto Sariel with breathing wings and rising M.A. embers).
+- Bioluminescent cavern Chat backgrounds (with smooth crystal-glow breathing) and an animated Shiraori vs. Güliedistodiez (Gyuuri) Chat column scene.
 
 ### 2. `shalltear-pixel` — Shalltear Crimson (Dark)
 Inspired by Shalltear Bloodfallen and the Great Tomb of Nazarick (*Overlord*):
 - Crimson & Silver gothic dark palette.
 - Animated crimson blood-moon & Nazarick magic-circle Home wallpaper.
-- Animated 32-bit pixel-art Ainz vs. Shalltear Chat arena.
+- Animated 32-bit pixel-art Ainz vs. Shalltear Chat arena with smoothly flickering side torches and candelabra.
 
 ### 3. `event-horizon-observatory` — Event Horizon Observatory (Dark & Light + Focus variants)
 Cosmic observatory UI themes with astrophysically inspired CSS-animated SVG wallpapers:
 - **Dark (Singularity)** & **Light (Celestial Star Atlas)** presets, plus Focus variants.
 - Einstein-lensed starfields, counter-rotating brass astrolabe rings, and spacetime-curved Chat column instrumentation.
+
+### 4. `overstimulation-tv` — Overstimulation TV (Dark, Max Chaos & Hypercolor B&W)
+Hyper-distracting multi-screen live broadcast dark theme plugin:
+- **Overstimulation TV**, **Max Chaos**, and **Hypercolor B&W** (full-screen 1.5s black-and-white flip) dark presets.
+- Animated Subway Coder endless runner, scrolling live stream chat, bouncing DVD/VHS logos, ball-escape & space-invaders mini-games, pumping `$VIBE` chart, breaking news tickers, and a fake 4K/8K video scrub bar.
 
 ## Installation
 

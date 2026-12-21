@@ -1,0 +1,62 @@
+{
+  "id": "overstimulation-max",
+  "label": "Overstimulation TV: Max Chaos",
+  "mode": "dark",
+  "seeds": {
+    "background": "#070411",
+    "foreground": "#FFFFFF",
+    "primary": "#FFE600",
+    "primaryForeground": "#090512",
+    "codeForeground": "#39FF14",
+    "sidebar": "#05020C",
+    "card": "#160B2E",
+    "homeGlow": "#FFE60048",
+    "border": "#FF2E934A",
+    "cardBorder": "#FFE60052",
+    "link": "#00F5FF",
+    "success": "#39FF14",
+    "warning": "#FFE600",
+    "error": "#FF3B5C",
+    "sidebarStrong": "#020107",
+    "cardStrong": "#201040",
+    "borderStrong": "#FF2E9382",
+    "cardBorderStrong": "#00F5FF7A"
+  },
+  "syntax": {
+    "comment": "#9D94C4",
+    "punctuation": "#C4B5FD",
+    "property": "#38F9FF",
+    "deleted": "#FF4D6D",
+    "inserted": "#39FF14",
+    "tag": "#FF3D9A",
+    "constant": "#FFE600",
+    "number": "#FF9F1C",
+    "string": "#5EEAD4",
+    "attrName": "#FFE600",
+    "builtin": "#00F5FF",
+    "operator": "#FF3D9A",
+    "variable": "#FFFFFF",
+    "attrValue": "#5EEAD4",
+    "keyword": "#D8B4FE",
+    "function": "#FFE600",
+    "className": "#00F5FF",
+    "regex": "#FF6B9D"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-broadcast.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-multiview-bg.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-unhinged-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

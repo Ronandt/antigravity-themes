@@ -30,13 +30,15 @@
 
   <style>
     @keyframes mTorchFlicker {
-      0%, 100% { opacity: 0.85; transform: translateY(0px); }
-      40% { opacity: 1; transform: translateY(-1px); }
-      75% { opacity: 0.72; transform: translateY(0px); }
+      0%, 100% { opacity: 0.78; transform: translateY(0px); }
+      32%      { opacity: 0.96; transform: translateY(-0.6px); }
+      58%      { opacity: 0.84; transform: translateY(-0.2px); }
+      82%      { opacity: 1;    transform: translateY(-0.9px); }
     }
     @keyframes mTorchGlowPulse {
-      0%, 100% { opacity: 0.55; }
-      50% { opacity: 0.92; }
+      0%, 100% { opacity: 0.34; transform: scale(0.92); }
+      45%      { opacity: 0.95; transform: scale(1.12); }
+      74%      { opacity: 0.62; transform: scale(1.0); }
     }
     @keyframes mEmberUp {
       0% { transform: translate(0px, 6px); opacity: 0; }
@@ -44,16 +46,17 @@
       80% { opacity: 0.35; }
       100% { transform: translate(3px, -46px); opacity: 0; }
     }
-    .m-flA   { animation: mTorchFlicker 0.55s steps(2) infinite; }
-    .m-flB   { animation: mTorchFlicker 0.7s steps(2) -0.25s infinite; }
-    .m-tglow { animation: mTorchGlowPulse 1.8s steps(3) infinite; }
-    .m-e1    { animation: mEmberUp 8s linear infinite; }
-    .m-e2    { animation: mEmberUp 10s linear -4s infinite; }
-    .m-e3    { animation: mEmberUp 9s linear -2s infinite; }
-    .m-e4    { animation: mEmberUp 11s linear -6s infinite; }
+    .m-flA    { animation: mTorchFlicker 2.4s ease-in-out infinite; }
+    .m-flB    { animation: mTorchFlicker 2.9s ease-in-out -1.1s infinite; }
+    .m-tglow  { transform-box: fill-box; transform-origin: center; animation: mTorchGlowPulse 3.6s ease-in-out infinite; }
+    .m-tglowB { transform-box: fill-box; transform-origin: center; animation: mTorchGlowPulse 4.2s ease-in-out -1.8s infinite; }
+    .m-e1     { animation: mEmberUp 8s linear infinite; }
+    .m-e2     { animation: mEmberUp 10s linear -4s infinite; }
+    .m-e3     { animation: mEmberUp 9s linear -2s infinite; }
+    .m-e4     { animation: mEmberUp 11s linear -6s infinite; }
 
     @media (prefers-reduced-motion: reduce) {
-      .m-flA, .m-flB, .m-tglow, .m-e1, .m-e2, .m-e3, .m-e4 {
+      .m-flA, .m-flB, .m-tglow, .m-tglowB, .m-e1, .m-e2, .m-e3, .m-e4 {
         animation: none;
       }
     }
@@ -98,7 +101,7 @@
       <rect x="11" y="47" width="4" height="20" fill="#3D1229" opacity="0.72"/>
       <rect x="17" y="47" width="4" height="20" fill="#3D1229" opacity="0.72"/>
       <rect x="14" y="23" width="4" height="4" fill="#E0B354" opacity="0.65"/>
-      <circle class="m-tglow" cx="16" cy="126" r="15" fill="url(#mTorchGlow)"/>
+      <circle class="m-tglowB" cx="16" cy="126" r="15" fill="url(#mTorchGlow)"/>
       <rect x="14" y="132" width="4" height="12" fill="#3A2520"/>
       <rect x="13" y="130" width="6" height="3" fill="#4A3B54"/>
       <g class="m-flB">

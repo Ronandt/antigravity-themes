@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="kumoBg" cx="50%" cy="46%" r="60%">
+      <stop offset="0%" stop-color="#2D0F38"/>
+      <stop offset="56%" stop-color="#160C22"/>
+      <stop offset="100%" stop-color="#0C0812"/>
+    </radialGradient>
+    <linearGradient id="kumoBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#FF70C2"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <radialGradient id="evilIris" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#FF6B9A"/>
+      <stop offset="34%" stop-color="#E6194B"/>
+      <stop offset="74%" stop-color="#960B32"/>
+      <stop offset="100%" stop-color="#2E0311"/>
+    </radialGradient>
+    <radialGradient id="sclera" cx="50%" cy="45%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#EDE4F5"/>
+      <stop offset="100%" stop-color="#B9A6CC"/>
+    </radialGradient>
+    <clipPath id="kumoEyeClip">
+      <path d="M 48,120 C 78,66 178,66 208,120 C 178,166 78,166 48,120 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Rounded Great Elroe Labyrinth badge with ~10% margin -->
+  <rect x="22" y="22" width="212" height="212" rx="46" fill="url(#kumoBg)" stroke="url(#kumoBorder)" stroke-width="5"/>
+
+  <!-- Delicate Luminous White Spiderweb behind the Evil Eye -->
+  <g fill="none" stroke="#F3EFF7" stroke-opacity="0.28" stroke-width="1.4">
+    <line x1="128" y1="30"  x2="128" y2="226"/>
+    <line x1="30"  y1="128" x2="226" y2="128"/>
+    <line x1="56"  y1="56"  x2="200" y2="200"/>
+    <line x1="200" y1="56"  x2="56"  y2="200"/>
+    <circle cx="128" cy="128" r="76" stroke-dasharray="18 8"/>
+    <circle cx="128" cy="128" r="94" stroke-opacity="0.16"/>
+  </g>
+
+  <!-- Shiraori's Iconic 5-Pupil Crimson Evil Eye -->
+  <g clip-path="url(#kumoEyeClip)">
+    <rect x="44" y="64" width="168" height="106" fill="url(#sclera)"/>
+    <circle cx="128" cy="118" r="38" fill="url(#evilIris)" stroke="#3B0314" stroke-width="2.5"/>
+    <circle cx="128" cy="118" r="31" fill="none" stroke="#FF8CB8" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <!-- Center main pupil -->
+    <circle cx="128" cy="118" r="9.5" fill="#120309"/>
+    <circle cx="128" cy="118" r="11.5" fill="none" stroke="#FF70C2" stroke-opacity="0.7" stroke-width="1.1"/>
+    <!-- 4 iconic surrounding Evil-Eye pupils -->
+    <circle cx="109" cy="100" r="5.2" fill="#120309"/>
+    <circle cx="147" cy="100" r="5.2" fill="#120309"/>
+    <circle cx="109" cy="136" r="5.2" fill="#120309"/>
+    <circle cx="147" cy="136" r="5.2" fill="#120309"/>
+    <!-- Crisp anime specular highlights -->
+    <circle cx="107.5" cy="98.5" r="1.6" fill="#FFFFFF"/>
+    <circle cx="145.5" cy="98.5" r="1.6" fill="#FFFFFF"/>
+    <ellipse cx="117" cy="108" rx="5.2" ry="3.2" fill="#FFFFFF" opacity="0.9" transform="rotate(-22 117 108)"/>
+  </g>
+
+  <!-- Snowy-White Anime Eyelashes framing Shiraori's Eye -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 44,122 C 76,62 180,62 212,122" stroke="#FFFFFF" stroke-width="5.5"/>
+    <path d="M 56,104 L 40,92 M 72,88 L 60,72 M 200,104 L 216,92 M 184,88 L 196,72" stroke="#FFFFFF" stroke-width="2.6"/>
+    <path d="M 58,128 C 86,166 170,166 198,128" stroke="#E5DDF0" stroke-opacity="0.75" stroke-width="2.4"/>
+  </g>
+
+  <!-- Cute Snowy-White Kumoko Spider dangling on silk below the Eye -->
+  <g>
+    <line x1="128" y1="158" x2="128" y2="184" stroke="#FAF7FC" stroke-width="1.5"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round">
+      <path d="M 118,188 Q 104,179 98,188"/>
+      <path d="M 116,193 Q 100,192 95,202"/>
+      <path d="M 118,198 Q 105,204 102,213"/>
+      <path d="M 138,188 Q 152,179 158,188"/>
+      <path d="M 140,193 Q 156,192 161,202"/>
+      <path d="M 138,198 Q 151,204 154,213"/>
+    </g>
+    <ellipse cx="128" cy="186" rx="10" ry="8" fill="#FFFFFF" stroke="#2D0F38" stroke-width="1.5"/>
+    <ellipse cx="128" cy="198" rx="13.5" ry="10.5" fill="#FFF7FC" stroke="#2D0F38" stroke-width="1.5"/>
+    <!-- Cute glowing ruby eyes -->
+    <circle cx="123" cy="199.5" r="2.6" fill="#FF1E56"/>
+    <circle cx="133" cy="199.5" r="2.6" fill="#FF1E56"/>
+    <circle cx="122.2" cy="198.7" r="0.9" fill="#FFFFFF"/>
+    <circle cx="132.2" cy="198.7" r="0.9" fill="#FFFFFF"/>
+  </g>
+</svg>

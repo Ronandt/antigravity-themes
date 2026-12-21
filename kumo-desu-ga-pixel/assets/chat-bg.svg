@@ -25,12 +25,14 @@
 
   <style>
     @keyframes crystalPulseA {
-      0%, 100% { opacity: 0.4; }
-      50% { opacity: 0.92; }
+      0%, 100% { opacity: 0.32; }
+      45%      { opacity: 0.94; }
+      72%      { opacity: 0.62; }
     }
     @keyframes crystalPulseB {
-      0%, 100% { opacity: 0.34; }
-      50% { opacity: 0.86; }
+      0%, 100% { opacity: 0.28; }
+      52%      { opacity: 0.88; }
+      78%      { opacity: 0.56; }
     }
     @keyframes rappelA {
       0%, 100% { transform: translateY(0px); }
@@ -83,8 +85,8 @@
       100% { transform: translate(-10px, -84px); opacity: 0; }
     }
 
-    .cA   { animation: crystalPulseA 3.6s steps(3) infinite; }
-    .cB   { animation: crystalPulseB 4.4s steps(3) -1.6s infinite; }
+    .cA   { animation: crystalPulseA 4.2s ease-in-out infinite; }
+    .cB   { animation: crystalPulseB 5.0s ease-in-out -1.9s infinite; }
     .rap1 { animation: rappelA 5.2s ease-in-out infinite; }
     .rap2 { animation: rappelB 6.8s ease-in-out -2.1s infinite; }
     .rap3 { animation: rappelC 5.8s ease-in-out -1.0s infinite; }
@@ -96,7 +98,7 @@
     .wr2  { animation: wallCrawlDown 15s linear -10s infinite; }
     .ww1  { animation: webWalk 9s ease-in-out infinite; }
     .d-egg{ animation: dPeek 18s ease-in-out infinite; }
-    .phone{ animation: phoneGlow 1.4s steps(2) infinite; }
+    .phone{ animation: phoneGlow 2.6s ease-in-out infinite; }
     @keyframes toxicPulse {
       0%, 100% { opacity: 0.65; transform: scaleY(0.88); }
       50%      { opacity: 1; transform: scaleY(1.16); }

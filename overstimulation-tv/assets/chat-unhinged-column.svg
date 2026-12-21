@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <linearGradient id="colScrimMax" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080613" stop-opacity="0"/>
+      <stop offset="8%" stop-color="#080613" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#080613" stop-opacity="0.28"/>
+      <stop offset="92%" stop-color="#080613" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#080613" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edgeL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="33%" stop-color="#FFE600"/>
+      <stop offset="66%" stop-color="#FF2E93"/>
+      <stop offset="100%" stop-color="#39FF14"/>
+    </linearGradient>
+    <linearGradient id="hypeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E93"/>
+      <stop offset="50%" stop-color="#FFE600"/>
+      <stop offset="100%" stop-color="#00F5FF"/>
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    @keyframes spinSlow  { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinRev   { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes blinkFast { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.12; } }
+    @keyframes chase     { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 96; } }
+    @keyframes eqA { 0%, 100% { transform: scaleX(0.2); } 50% { transform: scaleX(1); } }
+    @keyframes eqB { 0%, 100% { transform: scaleX(1); } 45% { transform: scaleX(0.18); } 80% { transform: scaleX(0.85); } }
+    @keyframes comboPop {
+      0%, 18%, 78%, 100% { transform: scale(0.4) rotate(-8deg); opacity: 0; }
+      24%                { transform: scale(1.16) rotate(4deg); opacity: 0.95; }
+      32%, 70%           { transform: scale(1) rotate(-3deg); opacity: 0.9; }
+    }
+    @keyframes dvdColX { from { transform: translateX(-240px); } to { transform: translateX(160px); } }
+    @keyframes dvdColY { from { transform: translateY(-260px); } to { transform: translateY(220px); } }
+    @keyframes dvdColHue {
+      0%, 100% { fill: #FFE600; }
+      33%      { fill: #00F5FF; }
+      66%      { fill: #FF2E93; }
+    }
+    @keyframes scrub { 0% { transform: scaleX(0.06); } 100% { transform: scaleX(0.98); } }
+    @keyframes head  { 0% { transform: translateX(0px); } 100% { transform: translateX(440px); } }
+    @keyframes rgbFlash {
+      0%, 91%, 100% { opacity: 0; }
+      93%           { opacity: 0.25; }
+      96%           { opacity: 0.12; }
+    }
+
+    .hypno-cw  { transform-box: fill-box; transform-origin: center; animation: spinSlow 16s linear infinite; }
+    .hypno-ccw { transform-box: fill-box; transform-origin: center; animation: spinRev 9.5s linear infinite; }
+    .blink     { animation: blinkFast 0.65s steps(1) infinite; }
+    .chase     { animation: chase 1.4s linear infinite; }
+    .eq-l1     { transform-box: fill-box; transform-origin: left;  animation: eqA 0.42s ease-in-out infinite; }
+    .eq-l2     { transform-box: fill-box; transform-origin: left;  animation: eqB 0.54s ease-in-out infinite; }
+    .eq-r1     { transform-box: fill-box; transform-origin: right; animation: eqB 0.46s ease-in-out infinite; }
+    .eq-r2     { transform-box: fill-box; transform-origin: right; animation: eqA 0.58s ease-in-out infinite; }
+    .combo     { transform-box: fill-box; transform-origin: center; animation: comboPop 6.5s ease-in-out infinite; }
+    .dvd-x     { animation: dvdColX 6.7s linear infinite alternate; }
+    .dvd-y     { animation: dvdColY 4.9s linear infinite alternate; }
+    .dvd-c     { animation: dvdColHue 4.9s steps(1) infinite; }
+    .scrub     { transform-box: fill-box; transform-origin: left; animation: scrub 18s linear infinite; }
+    .head      { animation: head 18s linear infinite; }
+    .rgb-hit   { animation: rgbFlash 5.7s linear infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hypno-cw, .hypno-ccw, .blink, .chase, .eq-l1, .eq-l2, .eq-r1, .eq-r2,
+      .combo, .dvd-x, .dvd-y, .dvd-c, .scrub, .head, .rgb-hit {
+        animation: none !important;
+      }
+    }
+  ]]></style>
+
+  <!-- Lighter scrim so maximum background madness shines through -->
+  <rect x="0%" y="0%" width="100%" height="100%" fill="url(#colScrimMax)"/>
+
+  <!-- CENTER HYPNOTIC VORTEX RIGHT BEHIND THE READING COLUMN -->
+  <svg x="50%" y="50%" width="1" height="1" overflow="visible">
+    <g opacity="0.20">
+      <g class="hypno-cw">
+        <circle r="290" fill="none" stroke="#FF2E93" stroke-width="6" stroke-dasharray="32 22"/>
+        <circle r="220" fill="none" stroke="#00F5FF" stroke-width="5" stroke-dasharray="24 18"/>
+        <circle r="150" fill="none" stroke="#FFE600" stroke-width="5" stroke-dasharray="18 14"/>
+        <circle r="85"  fill="none" stroke="#39FF14" stroke-width="4" stroke-dasharray="12 10"/>
+      </g>
+      <g class="hypno-ccw">
+        <polygon points="0,0 -22,-320 22,-320" fill="#FF2E93"/>
+        <polygon points="0,0 -22,-320 22,-320" fill="#00F5FF" transform="rotate(45)"/>
+        <polygon points="0,0 -22,-320 22,-320" fill="#FFE600" transform="rotate(90)"/>
+        <polygon points="0,0 -22,-320 22,-320" fill="#39FF14" transform="rotate(135)"/>
+        <polygon points="0,0 -22,-320 22,-320" fill="#FF2E93" transform="rotate(180)"/>
+        <polygon points="0,0 -22,-320 22,-320" fill="#00F5FF" transform="rotate(225)"/>
+        <polygon points="0,0 -22,-320 22,-320" fill="#FFE600" transform="rotate(270)"/>
+        <polygon points="0,0 -22,-320 22,-320" fill="#39FF14" transform="rotate(315)"/>
+      </g>
+    </g>
+
+    <!-- SECOND BOUNCING DVD LOGO TRAPPED INSIDE THE READING COLUMN -->
+    <g class="dvd-x">
+      <g class="dvd-y">
+        <g opacity="0.52">
+          <rect x="0" y="0" width="96" height="44" rx="9" fill="#090512" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.3"/>
+          <text class="dvd-c" x="48" y="26" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="22" font-style="italic" letter-spacing="1.5">DVD</text>
+          <ellipse class="dvd-c" cx="48" cy="34" rx="34" ry="4.5"/>
+          <ellipse cx="48" cy="34" rx="10" ry="1.8" fill="#090512"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+
+  <!-- CHASING NEON MARQUEE BORDERS -->
+  <svg x="0%" y="0%" width="100%" height="100%" viewBox="0 0 800 1000" preserveAspectRatio="none">
+    <line class="chase" x1="4"   y1="16" x2="4"   y2="984" stroke="url(#edgeL)" stroke-width="5" stroke-dasharray="16 14 6 12"/>
+    <line class="chase" x1="796" y1="16" x2="796" y2="984" stroke="url(#edgeL)" stroke-width="5" stroke-dasharray="16 14 6 12"/>
+    <rect class="rgb-hit" x="0" y="280" width="800" height="22" fill="#00F5FF"/>
+    <rect class="rgb-hit" x="0" y="640" width="800" height="16" fill="#FF2E93"/>
+  </svg>
+
+  <!-- LEFT & RIGHT EQUALIZERS -->
+  <svg x="8" y="26%" width="32" height="320" viewBox="0 0 32 320" overflow="visible">
+    <g opacity="0.88">
+      <rect class="eq-l1" x="0" y="0"   width="28" height="8" rx="3" fill="#FF2E93"/>
+      <rect class="eq-l2" x="0" y="16"  width="28" height="8" rx="3" fill="#FFE600"/>
+      <rect class="eq-l1" x="0" y="32"  width="28" height="8" rx="3" fill="#39FF14"/>
+      <rect class="eq-l2" x="0" y="48"  width="28" height="8" rx="3" fill="#00F5FF"/>
+      <rect class="eq-l1" x="0" y="64"  width="28" height="8" rx="3" fill="#A855F7"/>
+      <rect class="eq-l2" x="0" y="80"  width="28" height="8" rx="3" fill="#FF2E93"/>
+      <rect class="eq-l1" x="0" y="96"  width="28" height="8" rx="3" fill="#FFE600"/>
+      <rect class="eq-l2" x="0" y="112" width="28" height="8" rx="3" fill="#39FF14"/>
+      <rect class="eq-l1" x="0" y="128" width="28" height="8" rx="3" fill="#00F5FF"/>
+      <rect class="eq-l2" x="0" y="144" width="28" height="8" rx="3" fill="#FF2E93"/>
+      <rect class="eq-l1" x="0" y="160" width="28" height="8" rx="3" fill="#FFE600"/>
+      <rect class="eq-l2" x="0" y="176" width="28" height="8" rx="3" fill="#39FF14"/>
+      <rect class="eq-l1" x="0" y="192" width="28" height="8" rx="3" fill="#00F5FF"/>
+      <rect class="eq-l2" x="0" y="208" width="28" height="8" rx="3" fill="#A855F7"/>
+    </g>
+  </svg>
+  <svg x="100%" y="26%" width="1" height="320" overflow="visible">
+    <g transform="translate(-36, 0)" opacity="0.88">
+      <rect class="eq-r1" x="0" y="0"   width="28" height="8" rx="3" fill="#00F5FF"/>
+      <rect class="eq-r2" x="0" y="16"  width="28" height="8" rx="3" fill="#39FF14"/>
+      <rect class="eq-r1" x="0" y="32"  width="28" height="8" rx="3" fill="#FFE600"/>
+      <rect class="eq-r2" x="0" y="48"  width="28" height="8" rx="3" fill="#FF2E93"/>
+      <rect class="eq-r1" x="0" y="64"  width="28" height="8" rx="3" fill="#A855F7"/>
+      <rect class="eq-r2" x="0" y="80"  width="28" height="8" rx="3" fill="#00F5FF"/>
+      <rect class="eq-r1" x="0" y="96"  width="28" height="8" rx="3" fill="#39FF14"/>
+      <rect class="eq-r2" x="0" y="112" width="28" height="8" rx="3" fill="#FFE600"/>
+      <rect class="eq-r1" x="0" y="128" width="28" height="8" rx="3" fill="#FF2E93"/>
+      <rect class="eq-r2" x="0" y="144" width="28" height="8" rx="3" fill="#00F5FF"/>
+      <rect class="eq-r1" x="0" y="160" width="28" height="8" rx="3" fill="#39FF14"/>
+      <rect class="eq-r2" x="0" y="176" width="28" height="8" rx="3" fill="#FFE600"/>
+      <rect class="eq-r1" x="0" y="192" width="28" height="8" rx="3" fill="#FF2E93"/>
+      <rect class="eq-r2" x="0" y="208" width="28" height="8" rx="3" fill="#A855F7"/>
+    </g>
+  </svg>
+
+  <!-- TOP-LEFT LIVE BUG -->
+  <svg x="12" y="10" width="280" height="54" viewBox="0 0 280 54">
+    <rect x="6" y="8" width="76" height="26" rx="6" fill="#FF1E42"/>
+    <circle class="blink" cx="21" cy="21" r="5" fill="#FFFFFF"/>
+    <text x="32" y="27" font-family="Impact, Arial Black, sans-serif" font-size="15" fill="#FFFFFF" letter-spacing="1">LIVE</text>
+    <rect x="88" y="8" width="178" height="26" rx="6" fill="#170936" stroke="#FFE600" stroke-width="2"/>
+    <text x="98" y="26" font-family="Impact, Arial Black, sans-serif" font-size="14" fill="#FFE600" letter-spacing="0.8">MAX CHAOS • FOCUS: 0%</text>
+  </svg>
+
+  <!-- TOP-RIGHT POPPING ARCADE COMBO BADGE -->
+  <svg x="100%" y="12" width="1" height="80" overflow="visible">
+    <g transform="translate(-248, 0)">
+      <g class="combo">
+        <polygon points="10,4 228,0 236,48 0,52" fill="#FF2E93" stroke="#FFE600" stroke-width="3"/>
+        <text x="118" y="25" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="18" fill="#FFE600" letter-spacing="1">⚡ COMBO x999! ⚡</text>
+        <text x="118" y="42" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="bold" fill="#FFFFFF">ULTRA DISTRACTION STREAK</text>
+      </g>
+    </g>
+  </svg>
+
+  <!-- BOTTOM FAKE VIDEO PLAYER SCRUB BAR -->
+  <svg x="50%" y="100%" width="1" height="1" overflow="visible">
+    <g transform="translate(-310, -40)" opacity="0.9">
+      <rect x="0" y="0" width="620" height="32" rx="8" fill="#090512" fill-opacity="0.88" stroke="url(#hypeGrad)" stroke-width="1.6"/>
+      <polygon points="14,10 14,22 25,16" fill="#FFE600"/>
+      <rect x="38" y="13" width="442" height="5" rx="2.5" fill="#334155"/>
+      <rect class="scrub" x="38" y="13" width="442" height="5" rx="2.5" fill="#FF1E42"/>
+      <circle class="head" cx="42" cy="15.5" r="6" fill="#FFE600" stroke="#FF1E42" stroke-width="2"/>
+      <text x="492" y="20" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#00F5FF">99:99 / LIVE</text>
+      <rect x="576" y="7" width="34" height="18" rx="4" fill="#FF1E42"/>
+      <text x="593" y="20" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="11" fill="#FFFFFF">8K</text>
+    </g>
+  </svg>
+</svg>

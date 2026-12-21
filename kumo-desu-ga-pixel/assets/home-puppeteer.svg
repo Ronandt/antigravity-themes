@@ -1,0 +1,1134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Deep luminous abyssal void backdrop -->
+    <radialGradient id="voidBg" cx="50%" cy="22%" r="70%">
+      <stop offset="0%" stop-color="#320D36" stop-opacity="0.96"/>
+      <stop offset="36%" stop-color="#190C24" stop-opacity="0.97"/>
+      <stop offset="72%" stop-color="#110C19" stop-opacity="0.99"/>
+      <stop offset="100%" stop-color="#100D16" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Soft vertical transparency fade for Shiraori's Eyes & Face Contour -->
+    <linearGradient id="eyeVertFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="52%" stop-color="#FFFFFF" stop-opacity="0.54"/>
+      <stop offset="84%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="eyeFadeMask">
+      <rect x="0" y="20" width="1600" height="315" fill="url(#eyeVertFade)"/>
+    </mask>
+
+    <!-- Shiraori pale porcelain face contour & snowy-white hair strands -->
+    <radialGradient id="faceContour" cx="50%" cy="38%" r="54%">
+      <stop offset="0%" stop-color="#FAF7FC" stop-opacity="0.16"/>
+      <stop offset="58%" stop-color="#E5DDF0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#100D16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="whiteHair" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7FC" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#E8DFF2" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#100D16" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Crimson Evil Eye ambient aura -->
+    <radialGradient id="eyeHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF1E56" stop-opacity="0.46"/>
+      <stop offset="45%" stop-color="#B81248" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#100D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="rubyIris" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#FF6B9A"/>
+      <stop offset="30%" stop-color="#E6194B"/>
+      <stop offset="70%" stop-color="#960B32"/>
+      <stop offset="100%" stop-color="#2E0311"/>
+    </radialGradient>
+
+    <radialGradient id="scleraGrad" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFF7FB"/>
+      <stop offset="70%" stop-color="#EAE0F0"/>
+      <stop offset="100%" stop-color="#B9A6CC"/>
+    </radialGradient>
+
+    <linearGradient id="lidGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#150C1F"/>
+      <stop offset="80%" stop-color="#1D1128"/>
+      <stop offset="100%" stop-color="#2A183B"/>
+    </linearGradient>
+
+    <!-- Official Sariel System Core & Dual-Wing Gradients -->
+    <radialGradient id="sarielCoreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E879F9" stop-opacity="0.42"/>
+      <stop offset="34%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="66%" stop-color="#C026D3" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#100D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="sarielRedAbyss" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#7F1D1D" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#100D16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sarielCrossLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#FF70C2" stop-opacity="0.14"/>
+      <stop offset="76%" stop-color="#C084FC" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#100D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="upperWingBlade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#E2E8F0" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <linearGradient id="lowerWingL" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="76%" stop-color="#F97316" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <linearGradient id="lowerWingR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="76%" stop-color="#F97316" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <linearGradient id="bottomFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#100D16" stop-opacity="0"/>
+      <stop offset="72%" stop-color="#100D16" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#100D16" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Shiraori Porcelain Side Puppeteer Hand Gradients -->
+    <linearGradient id="handCupFill" x1="100%" y1="30%" x2="0%" y2="70%">
+      <stop offset="0%" stop-color="#E8DEF4"/>
+      <stop offset="30%" stop-color="#FAF3FC"/>
+      <stop offset="72%" stop-color="#FFF9FC"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="handCupShadow" x1="20%" y1="0%" x2="40%" y2="100%">
+      <stop offset="0%" stop-color="#EED2E8" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#D5B4DC" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#B68EC7" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="handFingerBack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBF3FA"/>
+      <stop offset="55%" stop-color="#EAE0F3"/>
+      <stop offset="100%" stop-color="#D3BCE0"/>
+    </linearGradient>
+    <radialGradient id="handPalmHollow" cx="46%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#D8A4CB" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#D6B0DC" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="handStrokeFade" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#2E163D" stop-opacity="0.52"/>
+      <stop offset="28%" stop-color="#2B1438" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#240F31" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="handClawFill" x1="0%" y1="25%" x2="100%" y2="75%">
+      <stop offset="0%" stop-color="#E5DAF2"/>
+      <stop offset="32%" stop-color="#FAF3FC"/>
+      <stop offset="74%" stop-color="#FFF9FC"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="sleeveSilk" x1="0%" y1="15%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#2B1942" stop-opacity="0.92"/>
+      <stop offset="48%" stop-color="#472E66" stop-opacity="0.88"/>
+      <stop offset="86%" stop-color="#DDD2EE" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#FAF5FF" stop-opacity="0.92"/>
+    </linearGradient>
+    <radialGradient id="handBlush" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#F9A8D4" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="handAura" cx="50%" cy="54%" r="50%">
+      <stop offset="0%" stop-color="#FF70C2" stop-opacity="0.28"/>
+      <stop offset="52%" stop-color="#C084FC" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#100D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Spider-Silk Manipulation Thread Gradients -->
+    <linearGradient id="silkBeamL" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="45%" stop-color="#FCE7F3" stop-opacity="0.80"/>
+      <stop offset="82%" stop-color="#F472B6" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#E879F9" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="silkBeamR" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="45%" stop-color="#FCE7F3" stop-opacity="0.80"/>
+      <stop offset="82%" stop-color="#F472B6" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#E879F9" stop-opacity="0.52"/>
+    </linearGradient>
+
+    <!-- One-shot Crimson Evil-Eye Glint & Sariel Boot Flash Gradients -->
+    <linearGradient id="crimsonGlint" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FF1E56" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#FF1E56" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="68%" stop-color="#FF1E56" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FF1E56" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sarielFlashGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="42%" stop-color="#F472B6" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#100D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sariel leg dissolution gradients -->
+    <linearGradient id="legFillL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="1"/>
+      <stop offset="48%" stop-color="#F8FAFC" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="legFillR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#F8FAFC" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="92%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="legStrokeFadeL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B2E" stop-opacity="1"/>
+      <stop offset="52%" stop-color="#1E1B2E" stop-opacity="0.85"/>
+      <stop offset="76%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="legStrokeFadeR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B2E" stop-opacity="1"/>
+      <stop offset="46%" stop-color="#1E1B2E" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="legDissolveHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#FCE7F3" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Sariel outstretched arm tip dissolution gradients -->
+    <linearGradient id="armFillL" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="1"/>
+      <stop offset="48%" stop-color="#F8FAFC" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="armFillR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="1"/>
+      <stop offset="48%" stop-color="#F8FAFC" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="armStrokeFadeL" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#1E1B2E" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#1E1B2E" stop-opacity="0.85"/>
+      <stop offset="76%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="armStrokeFadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1B2E" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#1E1B2E" stop-opacity="0.85"/>
+      <stop offset="76%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="leftEyeClip">
+      <path d="M 380,158 C 435,84 630,80 704,164 C 636,226 448,226 380,158 Z"/>
+    </clipPath>
+    <clipPath id="rightEyeClip">
+      <path d="M 1220,158 C 1165,84 970,80 896,164 C 964,226 1152,226 1220,158 Z"/>
+    </clipPath>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <image id="shiraoriHand" x="-10" y="362" width="560" height="272" href="data:image/webp;base64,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"/>
+    <linearGradient id="sarielHairBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="36%" stop-color="#38BDF8"/>
+      <stop offset="76%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="earWingL" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="42%" stop-color="#F97316"/>
+      <stop offset="72%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="earWingR" x1="100%" y1="0%" x2="20%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="42%" stop-color="#F97316"/>
+      <stop offset="72%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    @keyframes blinkUpper {
+      0%, 12%   { transform: translateY(0px); }
+      22%, 82%  { transform: translateY(-135px); }
+      90%, 100% { transform: translateY(0px); }
+    }
+    @keyframes blinkLower {
+      0%, 12%   { transform: translateY(0px); }
+      22%, 82%  { transform: translateY(95px); }
+      90%, 100% { transform: translateY(0px); }
+    }
+    @keyframes closedLashFade {
+      0%, 13%   { opacity: 0.85; }
+      20%, 84%  { opacity: 0; }
+      90%, 100% { opacity: 0.85; }
+    }
+    @keyframes irisFlare {
+      0%, 14%   { opacity: 0.3; }
+      24%, 80%  { opacity: 1; }
+      90%, 100% { opacity: 0.3; }
+    }
+    @keyframes pupilTL {
+      0%, 28%   { transform: translate(0px, 0px); }
+      40%       { transform: translate(-4px, -3px); }
+      54%       { transform: translate(3px, -5px); }
+      68%       { transform: translate(-3px, 3px); }
+      82%, 100% { transform: translate(0px, 0px); }
+    }
+    @keyframes pupilTR {
+      0%, 32%   { transform: translate(0px, 0px); }
+      46%       { transform: translate(5px, -3px); }
+      60%       { transform: translate(2px, 4px); }
+      74%       { transform: translate(-3px, -4px); }
+      84%, 100% { transform: translate(0px, 0px); }
+    }
+    @keyframes pupilBL {
+      0%, 30%   { transform: translate(0px, 0px); }
+      44%       { transform: translate(-5px, 3px); }
+      58%       { transform: translate(3px, 5px); }
+      72%       { transform: translate(-2px, -3px); }
+      82%, 100% { transform: translate(0px, 0px); }
+    }
+    @keyframes pupilBR {
+      0%, 34%   { transform: translate(0px, 0px); }
+      48%       { transform: translate(4px, 4px); }
+      64%       { transform: translate(-3px, 3px); }
+      76%       { transform: translate(3px, -3px); }
+      86%, 100% { transform: translate(0px, 0px); }
+    }
+    @keyframes hudGlitch {
+      0%, 18%   { opacity: 0; }
+      23%       { opacity: 0.36; }
+      26%       { opacity: 0.14; }
+      30%, 76%  { opacity: 0.28; }
+      82%, 100% { opacity: 0; }
+    }
+    /* Sariel gently sways pulled by the webs on both sides */
+    @keyframes sarielPuppetHover {
+      0%, 100%  { transform: translate(0px, 0px) rotate(0deg); }
+      25%       { transform: translate(-3px, -6px) rotate(-1.1deg); }
+      50%       { transform: translate(0px, -3px) rotate(0deg); }
+      75%       { transform: translate(3px, -6px) rotate(1.1deg); }
+    }
+    @keyframes maSpark {
+      0%, 100%  { opacity: 0.55; }
+      50%       { opacity: 1; }
+    }
+    @keyframes pixelDissolve {
+      0%        { transform: translateY(0px); opacity: 0.9; }
+      100%      { transform: translateY(48px); opacity: 0; }
+    }
+    @keyframes coreSpin {
+      from      { transform: rotate(0deg); }
+      to        { transform: rotate(360deg); }
+    }
+    @keyframes threadSway {
+      0%, 100%  { transform: translateY(0px); }
+      50%       { transform: translateY(14px); }
+    }
+    @keyframes spiderDropIn {
+      0%   { transform: translateY(-210px); opacity: 0; }
+      14%  { opacity: 1; }
+      74%  { transform: translateY(11px); opacity: 1; }
+      88%  { transform: translateY(-4px); opacity: 1; }
+      100% { transform: translateY(0px); opacity: 1; }
+    }
+    @keyframes webWeaveIn {
+      0%   { stroke-dashoffset: 420; opacity: 0; }
+      15%  { opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+    @keyframes puppetWebSpawn {
+      0%   { stroke-dashoffset: 520; opacity: 0; }
+      15%  { opacity: 0.92; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+    @keyframes crossWebFadeIn {
+      0%   { stroke-dashoffset: 220; opacity: 0; }
+      35%  { opacity: 0.72; }
+      100% { stroke-dashoffset: 0; opacity: 1; }
+    }
+    @keyframes webAccentsIn {
+      0%   { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes manaPulseFlow {
+      from { stroke-dashoffset: 260; }
+      to   { stroke-dashoffset: 0; }
+    }
+    @keyframes sarielBoot {
+      0%   { transform: scale(0.84); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    /* Two hands gliding smoothly in from LEFT & RIGHT sides of Sariel */
+    @keyframes handRiseRight {
+      0%   { transform: translate(340px, 24px) rotate(-3deg); opacity: 0; }
+      20%  { opacity: 0.94; }
+      100% { transform: translate(0px, 0px) rotate(0deg); opacity: 1; }
+    }
+    @keyframes handRiseLeft {
+      0%   { transform: translate(-340px, 24px) rotate(3deg); opacity: 0; }
+      20%  { opacity: 0.94; }
+      100% { transform: translate(0px, 0px) rotate(0deg); opacity: 1; }
+    }
+    @keyframes handPullRight {
+      0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+      25%      { transform: translate(-1.5px, 2.5px) rotate(-0.45deg); }
+      75%      { transform: translate(2.5px, -4.5px) rotate(0.75deg); }
+    }
+    @keyframes handPullLeft {
+      0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+      25%      { transform: translate(-2.5px, -4.5px) rotate(-0.75deg); }
+      75%      { transform: translate(1.5px, 2.5px) rotate(0.45deg); }
+    }
+    @keyframes silkTensionL {
+      0%, 100% { opacity: 0.80; transform: translateY(0px); }
+      25%      { opacity: 1;    transform: translateY(-4px); }
+      75%      { opacity: 0.68; transform: translateY(2px); }
+    }
+    @keyframes silkTensionR {
+      0%, 100% { opacity: 0.80; transform: translateY(0px); }
+      25%      { opacity: 0.68; transform: translateY(2px); }
+      75%      { opacity: 1;    transform: translateY(-4px); }
+    }
+    @keyframes sarielAppear {
+      0%   { transform: translateY(10px) scale(0.96); opacity: 0; }
+      100% { transform: translateY(0px) scale(1); opacity: 1; }
+    }
+    @keyframes shiraoriAppear {
+      0%   { transform: translateY(-10px) scale(0.93); opacity: 0; }
+      100% { transform: translateY(0px) scale(1); opacity: 1; }
+    }
+    @keyframes sarielFlash {
+      0%   { transform: scale(0.45); opacity: 0; }
+      32%  { transform: scale(1.15); opacity: 0.78; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+    @keyframes eyeGlintOnce {
+      0%   { transform: scaleX(0.08) scaleY(0.6); opacity: 0; }
+      28%  { transform: scaleX(1.05) scaleY(1.15); opacity: 0.95; }
+      65%  { transform: scaleX(1.35) scaleY(0.5); opacity: 0.42; }
+      100% { transform: scaleX(1.6) scaleY(0.1); opacity: 0; }
+    }
+    @keyframes silkMoteRise {
+      0%   { transform: translateY(0px); opacity: 0; }
+      20%  { opacity: 0.48; }
+      75%  { opacity: 0.34; }
+      100% { transform: translateY(-115px); opacity: 0; }
+    }
+    /* Independent Sariel wing breathing synced subtly with puppeteer pulls */
+    @keyframes wingUpperL {
+      0%, 100% { transform: rotate(0deg); }
+      25%      { transform: rotate(-4.2deg); }
+      52%      { transform: rotate(-0.8deg); }
+      75%      { transform: rotate(2.4deg); }
+    }
+    @keyframes wingUpperR {
+      0%, 100% { transform: rotate(0deg); }
+      25%      { transform: rotate(-2.4deg); }
+      52%      { transform: rotate(0.8deg); }
+      75%      { transform: rotate(4.2deg); }
+    }
+    @keyframes wingLowerL {
+      0%, 100% { transform: rotate(0deg); }
+      28%      { transform: rotate(-5.2deg); }
+      56%      { transform: rotate(-1.0deg); }
+      78%      { transform: rotate(3.2deg); }
+    }
+    @keyframes wingLowerR {
+      0%, 100% { transform: rotate(0deg); }
+      28%      { transform: rotate(-3.2deg); }
+      56%      { transform: rotate(1.0deg); }
+      78%      { transform: rotate(5.2deg); }
+    }
+    @keyframes crossLightBreathe {
+      0%, 100% { opacity: 0.58; transform: scale(0.95); }
+      50%      { opacity: 1;    transform: scale(1.08); }
+    }
+    @keyframes maEmberRiseA {
+      0%   { transform: translate(0px, 0px) scale(0.7); opacity: 0; }
+      16%  { opacity: 0.85; }
+      72%  { opacity: 0.52; }
+      100% { transform: translate(-18px, -210px) scale(0.35); opacity: 0; }
+    }
+    @keyframes maEmberRiseB {
+      0%   { transform: translate(0px, 0px) scale(0.75); opacity: 0; }
+      18%  { opacity: 0.88; }
+      74%  { opacity: 0.48; }
+      100% { transform: translate(22px, -235px) scale(0.3); opacity: 0; }
+    }
+
+    .lid-up   { animation: blinkUpper 13s ease-in-out infinite; }
+    .lid-dn   { animation: blinkLower 13s ease-in-out infinite; }
+    .cl-lash  { animation: closedLashFade 13s ease-in-out infinite; }
+    .flare    { animation: irisFlare 13s ease-in-out infinite; }
+    .p-tl     { animation: pupilTL 13s ease-in-out infinite; }
+    .p-tr     { animation: pupilTR 13s ease-in-out infinite; }
+    .p-bl     { animation: pupilBL 13s ease-in-out infinite; }
+    .p-br     { animation: pupilBR 13s ease-in-out infinite; }
+    .hud      { animation: hudGlitch 13s linear infinite; }
+    .sariel   { transform-origin: 800px 510px; animation: sarielPuppetHover 7.2s ease-in-out 2.5s infinite; }
+    .ma-bolt  { animation: maSpark 1.6s ease-in-out infinite; }
+    .px1      { animation: pixelDissolve 3.5s linear infinite; }
+    .px2      { animation: pixelDissolve 4.2s linear -1.4s infinite; }
+    .px3      { animation: pixelDissolve 3.8s linear -2.6s infinite; }
+    .core-rg  { transform-origin: 800px 500px; animation: coreSpin 72s linear infinite; }
+    .dangle1  { animation: threadSway 7s ease-in-out 2.5s infinite; }
+    .dangle2  { animation: threadSway 7.8s ease-in-out 2.9s infinite; }
+
+    .sp-drop-1       { animation: spiderDropIn 2.2s cubic-bezier(0.22, 0.92, 0.36, 1) 0.25s 1 both; }
+    .sp-drop-r       { animation: spiderDropIn 2.2s cubic-bezier(0.22, 0.92, 0.36, 1) 0.55s 1 both; }
+    .web-intro       { stroke-dasharray: 420; animation: webWeaveIn 1.7s cubic-bezier(0.2, 0.8, 0.3, 1) 0.05s 1 both; }
+    .sariel-boot     { transform-origin: 800px 500px; animation: sarielBoot 1.9s cubic-bezier(0.16, 0.86, 0.3, 1) 0.15s 1 both; }
+    .sariel-appear   { transform-origin: 800px 520px; animation: sarielAppear 1.5s cubic-bezier(0.16, 0.86, 0.3, 1) 0.15s 1 both; }
+    .shiraori-appear { transform-origin: 800px 158px; animation: shiraoriAppear 1.65s cubic-bezier(0.16, 0.88, 0.28, 1) 0.1s 1 both; }
+    .sariel-flash    { transform-origin: 800px 520px; opacity: 0; animation: sarielFlash 1.8s cubic-bezier(0.16, 0.84, 0.3, 1) 0.1s 1 both; }
+
+    .hand-intro-r    { transform-origin: 1580px 440px; animation: handRiseRight 1.65s cubic-bezier(0.16, 0.88, 0.28, 1) 0.55s 1 both; }
+    .hand-intro-l    { transform-origin: 20px 440px;   animation: handRiseLeft  1.65s cubic-bezier(0.16, 0.88, 0.28, 1) 0.55s 1 both; }
+    .hand-pull-r     { transform-origin: 1480px 440px; animation: handPullRight 7.2s ease-in-out 2.35s infinite; }
+    .hand-pull-l     { transform-origin: 120px 440px;  animation: handPullLeft  7.2s ease-in-out 2.35s infinite; }
+
+    .silk-spawn      { stroke-dasharray: 560; animation: puppetWebSpawn 1.55s cubic-bezier(0.2, 0.85, 0.3, 1) 1.95s 1 both; }
+    .cross-spawn     { stroke-dasharray: 220; animation: crossWebFadeIn 1.35s cubic-bezier(0.2, 0.85, 0.3, 1) 2.55s 1 both; }
+    .web-accents     { animation: webAccentsIn 0.85s ease-out 3.05s 1 both; }
+    .tip-wraps-in    { animation: webAccentsIn 0.55s ease-out 2.05s 1 both; }
+    .silk-l          { animation: silkTensionL 7.2s ease-in-out 2.5s infinite; }
+    .silk-r          { animation: silkTensionR 7.2s ease-in-out 2.5s infinite; }
+    .mana-flow       { stroke-dasharray: 18 242; animation: manaPulseFlow 3.2s linear 3.1s infinite; }
+    .mana-flow-2     { stroke-dasharray: 14 246; animation: manaPulseFlow 3.9s linear 3.5s infinite; }
+
+    .eye-glint-l     { transform-origin: 542px 158px; opacity: 0; animation: eyeGlintOnce 1.25s cubic-bezier(0.18, 0.86, 0.3, 1) 2.15s 1 both; }
+    .eye-glint-r     { transform-origin: 1058px 158px; opacity: 0; animation: eyeGlintOnce 1.25s cubic-bezier(0.18, 0.86, 0.3, 1) 2.15s 1 both; }
+    .sm1 { animation: silkMoteRise 9.5s ease-in-out -1.2s infinite; }
+    .sm2 { animation: silkMoteRise 11.3s ease-in-out -4.8s infinite; }
+    .sm3 { animation: silkMoteRise 10.1s ease-in-out -7.4s infinite; }
+    .sm4 { animation: silkMoteRise 12.7s ease-in-out -2.9s infinite; }
+    .sm5 { animation: silkMoteRise 8.9s ease-in-out -5.6s infinite; }
+    .wing-ul    { transform-origin: 776px 484px; animation: wingUpperL 7.2s ease-in-out 2.35s infinite; }
+    .wing-ur    { transform-origin: 824px 484px; animation: wingUpperR 7.2s ease-in-out 2.35s infinite; }
+    .wing-ll    { transform-origin: 774px 530px; animation: wingLowerL 7.2s ease-in-out 2.55s infinite; }
+    .wing-lr    { transform-origin: 826px 530px; animation: wingLowerR 7.2s ease-in-out 2.55s infinite; }
+    .cross-glow { transform-origin: 800px 510px; animation: crossLightBreathe 5.4s ease-in-out infinite; }
+    .em-a1 { animation: maEmberRiseA 6.4s ease-out -0.8s infinite; }
+    .em-a2 { animation: maEmberRiseA 7.8s ease-out -3.6s infinite; }
+    .em-a3 { animation: maEmberRiseA 8.9s ease-out -5.9s infinite; }
+    .em-b1 { animation: maEmberRiseB 6.9s ease-out -1.7s infinite; }
+    .em-b2 { animation: maEmberRiseB 8.2s ease-out -4.4s infinite; }
+    .em-b3 { animation: maEmberRiseB 9.4s ease-out -7.1s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .lid-up, .lid-dn, .cl-lash, .flare, .p-tl, .p-tr, .p-bl, .p-br,
+      .hud, .sariel, .ma-bolt, .px1, .px2, .px3, .core-rg, .dangle1, .dangle2,
+      .sp-drop-1, .sp-drop-r, .web-intro, .sariel-boot, .sariel-appear, .shiraori-appear, .sariel-flash,
+      .hand-intro-r, .hand-intro-l, .hand-pull-r, .hand-pull-l,
+      .silk-spawn, .cross-spawn, .web-accents, .tip-wraps-in, .silk-l, .silk-r, .mana-flow, .mana-flow-2,
+      .eye-glint-l, .eye-glint-r, .sm1, .sm2, .sm3, .sm4, .sm5,
+      .wing-ul, .wing-ur, .wing-ll, .wing-lr, .cross-glow,
+      .em-a1, .em-a2, .em-a3, .em-b1, .em-b2, .em-b3 {
+        animation: none !important;
+      }
+      .lid-up { transform: translateY(-135px); }
+      .lid-dn { transform: translateY(95px); }
+      .cl-lash { opacity: 0; }
+      .flare { opacity: 1; }
+      .hud { opacity: 0.25; }
+      .web-intro, .silk-spawn, .cross-spawn { stroke-dashoffset: 0; }
+      .sariel-flash, .eye-glint-l, .eye-glint-r { opacity: 0; }
+    }
+  ]]></style>
+
+  <!-- Deep luminous void backdrop -->
+  <rect width="1600" height="900" fill="url(#voidBg)"/>
+
+  <!-- Corner silk webs (EXACT same as original!) -->
+  <g class="web-intro" fill="none" stroke="#F3EFF7" stroke-opacity="0.18" stroke-width="1">
+    <line x1="0" y1="0" x2="360" y2="120"/>
+    <line x1="0" y1="0" x2="260" y2="290"/>
+    <path d="M 110 36 Q 86 85 38 124"/>
+    <path d="M 220 74 Q 172 168 76 246"/>
+    <line x1="1600" y1="0" x2="1240" y2="120"/>
+    <line x1="1600" y1="0" x2="1340" y2="290"/>
+    <path d="M 1490 36 Q 1514 85 1562 124"/>
+    <path d="M 1380 74 Q 1428 168 1524 246"/>
+  </g>
+
+  <!-- Roof-anchored dangling white spider on the left (EXACT same as original!) -->
+  <g class="sp-drop-1">
+    <g class="dangle1" opacity="0.64">
+      <line x1="232" y1="-240" x2="232" y2="142" stroke="#F3EFF7" stroke-opacity="0.72" stroke-width="1"/>
+      <g fill="none" stroke="#F3EFF7" stroke-width="1.1" stroke-linecap="round">
+        <path d="M 228,145 Q 220,139 217,144"/>
+        <path d="M 227,148 Q 219,147 216,153"/>
+        <path d="M 228,151 Q 221,154 219,160"/>
+        <path d="M 236,145 Q 244,139 247,144"/>
+        <path d="M 237,148 Q 245,147 248,153"/>
+        <path d="M 236,151 Q 243,154 245,160"/>
+      </g>
+      <ellipse cx="232" cy="142" rx="4.5" ry="3.8" fill="#FAF7FC"/>
+      <ellipse cx="232" cy="149" rx="6" ry="5" fill="#F3EFF7"/>
+      <circle cx="229.8" cy="150" r="1.25" fill="#FF1E56"/>
+      <circle cx="234.2" cy="150" r="1.25" fill="#FF1E56"/>
+    </g>
+  </g>
+
+  <!-- Matching roof-anchored dangling white spider on the top right (clear of HUD text!) -->
+  <g class="sp-drop-r">
+    <g class="dangle2" opacity="0.64">
+      <line x1="1340" y1="-240" x2="1340" y2="152" stroke="#F3EFF7" stroke-opacity="0.72" stroke-width="1"/>
+      <g fill="none" stroke="#F3EFF7" stroke-width="1.1" stroke-linecap="round">
+        <path d="M 1336,155 Q 1328,149 1325,154"/>
+        <path d="M 1335,158 Q 1327,157 1324,163"/>
+        <path d="M 1336,161 Q 1329,164 1327,170"/>
+        <path d="M 1344,155 Q 1352,149 1355,154"/>
+        <path d="M 1345,158 Q 1353,157 1356,163"/>
+        <path d="M 1344,161 Q 1351,164 1353,170"/>
+      </g>
+      <ellipse cx="1340" cy="152" rx="4.5" ry="3.8" fill="#FAF7FC"/>
+      <ellipse cx="1340" cy="159" rx="6" ry="5" fill="#F3EFF7"/>
+      <circle cx="1337.8" cy="160" r="1.25" fill="#FF1E56"/>
+      <circle cx="1342.2" cy="160" r="1.25" fill="#FF1E56"/>
+    </g>
+  </g>
+
+  <!-- Subtle drifting silk-dust motes -->
+  <g filter="url(#softGlow)">
+    <g class="sm1">
+      <line x1="176" y1="595" x2="176" y2="622" stroke="#F3EFF7" stroke-opacity="0.28" stroke-width="0.9"/>
+      <circle cx="176" cy="595" r="2.1" fill="#FAF7FC"/>
+    </g>
+    <g class="sm2">
+      <rect x="242" y="640" width="3.5" height="3.5" fill="#FF70C2" opacity="0.72"/>
+    </g>
+    <g class="sm3">
+      <line x1="1408" y1="548" x2="1408" y2="572" stroke="#C084FC" stroke-opacity="0.30" stroke-width="0.85"/>
+      <circle cx="1408" cy="548" r="1.8" fill="#F3EFF7"/>
+    </g>
+    <g class="sm4">
+      <rect x="138" y="420" width="3" height="3" fill="#FAF7FC" opacity="0.65"/>
+    </g>
+    <g class="sm5">
+      <circle cx="1364" cy="436" r="1.7" fill="#FF70C2" opacity="0.62"/>
+    </g>
+  </g>
+
+  <!-- Faint System / Appraisal HUD Glitch Flavor (EXACT same as original!) -->
+  <g class="hud" font-family="monospace" font-size="11" letter-spacing="1.4">
+    <text x="42" y="58" fill="#FF70C2">&lt;APPRAISAL: BLOCKED&gt;</text>
+    <text x="42" y="75" fill="#F3EFF7" opacity="0.75">TABOO LV 10 // PRIDE</text>
+    <text x="42" y="92" fill="#C084FC" opacity="0.65">EVIL EYE OF ANNIHILATION</text>
+
+    <text x="1558" y="58" text-anchor="end" fill="#7DD3FC">SYSTEM CORE: SARIEL</text>
+    <text x="1558" y="75" text-anchor="end" fill="#F5D487" opacity="0.8">M.A. ENERGY: CRITICAL</text>
+    <text x="1558" y="92" text-anchor="end" fill="#FF70C2" opacity="0.65">ADMIN_ID: D // SHIRAORI</text>
+  </g>
+
+  <!-- ==================== UPPER BAND: SHIRAORI'S FACE CONTOUR, WHITE HAIR STRANDS & EVIL EYES (EXACT SAME!) ==================== -->
+  <g class="shiraori-appear">
+  <g mask="url(#eyeFadeMask)">
+    <path d="M 310,0 C 310,210 470,320 800,335 C 1130,320 1290,210 1290,0 Z" fill="url(#faceContour)"/>
+    <path d="M 332,60 C 348,220 510,305 800,324 C 1090,305 1252,220 1268,60" fill="none" stroke="#FAF7FC" stroke-opacity="0.16" stroke-width="2"/>
+    <path d="M 792,188 Q 800,226 806,248" fill="none" stroke="#FAF7FC" stroke-opacity="0.15" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 240,0 Q 285,180 220,380 L 295,380 Q 345,190 310,0 Z" fill="url(#whiteHair)"/>
+    <path d="M 320,0 Q 350,140 315,280 L 352,280 Q 375,145 360,0 Z" fill="url(#whiteHair)"/>
+    <path d="M 762,0 Q 786,125 776,255 Q 804,135 828,0 Z" fill="url(#whiteHair)"/>
+    <path d="M 806,0 Q 818,110 830,215 Q 845,105 858,0 Z" fill="url(#whiteHair)"/>
+    <path d="M 1360,0 Q 1315,180 1380,380 L 1305,380 Q 1255,190 1290,0 Z" fill="url(#whiteHair)"/>
+    <path d="M 1280,0 Q 1250,140 1285,280 L 1248,280 Q 1225,145 1240,0 Z" fill="url(#whiteHair)"/>
+
+    <g class="flare">
+      <circle cx="542" cy="158" r="210" fill="url(#eyeHalo)"/>
+      <circle cx="1058" cy="158" r="210" fill="url(#eyeHalo)"/>
+    </g>
+
+    <g fill="none" stroke="#F5EFFA" stroke-linecap="round" opacity="0.68">
+      <path d="M 396,82 Q 528,46 694,92" stroke-width="4"/>
+      <path d="M 1204,82 Q 1072,46 906,92" stroke-width="4"/>
+    </g>
+
+    <!-- LEFT EYE -->
+    <g clip-path="url(#leftEyeClip)">
+      <rect x="370" y="72" width="350" height="165" fill="url(#scleraGrad)"/>
+      <path d="M 375,80 Q 542,122 715,104 L 715,72 L 375,72 Z" fill="#8C6DA8" opacity="0.28"/>
+      <g class="flare" filter="url(#softGlow)">
+        <circle cx="542" cy="158" r="66" fill="url(#rubyIris)"/>
+        <circle cx="542" cy="158" r="55" fill="none" stroke="#FF8CB8" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <circle cx="542" cy="158" r="66" fill="none" stroke="#3B0314" stroke-width="3"/>
+        <circle cx="542" cy="158" r="16.5" fill="#120309"/>
+        <circle cx="542" cy="158" r="19" fill="none" stroke="#FF6B9A" stroke-opacity="0.65" stroke-width="1.3"/>
+        <g class="p-tl">
+          <circle cx="507" cy="127" r="9" fill="#120309"/>
+          <circle cx="504" cy="124" r="2.5" fill="#FFF2F7" opacity="0.85"/>
+        </g>
+        <g class="p-tr">
+          <circle cx="577" cy="127" r="9" fill="#120309"/>
+          <circle cx="574" cy="124" r="2.5" fill="#FFF2F7" opacity="0.85"/>
+        </g>
+        <g class="p-bl">
+          <circle cx="507" cy="189" r="9" fill="#120309"/>
+          <circle cx="504" cy="186" r="2.5" fill="#FFF2F7" opacity="0.85"/>
+        </g>
+        <g class="p-br">
+          <circle cx="577" cy="189" r="9" fill="#120309"/>
+          <circle cx="574" cy="186" r="2.5" fill="#FFF2F7" opacity="0.85"/>
+        </g>
+        <ellipse cx="525" cy="140" rx="8" ry="5" fill="#FFFFFF" opacity="0.85" transform="rotate(-20 525 140)"/>
+      </g>
+      <rect class="lid-up" x="370" y="62" width="350" height="125" fill="url(#lidGrad)"/>
+      <rect class="lid-dn" x="370" y="172" width="350" height="72" fill="#130B1B"/>
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M 368,162 C 432,78 632,74 708,164" stroke="#FAF7FC" stroke-width="6.5"/>
+      <path d="M 390,142 L 360,126 M 412,122 L 385,100 M 444,104 L 424,80" stroke="#FAF7FC" stroke-width="2.8"/>
+      <path d="M 402,172 C 468,222 622,222 690,172" stroke="#E5DDF0" stroke-opacity="0.55" stroke-width="2.5"/>
+      <path class="cl-lash" d="M 380,162 C 462,188 618,188 702,164" stroke="#FAF7FC" stroke-width="5.2"/>
+    </g>
+
+    <!-- RIGHT EYE -->
+    <g clip-path="url(#rightEyeClip)">
+      <rect x="880" y="72" width="350" height="165" fill="url(#scleraGrad)"/>
+      <path d="M 885,104 Q 1058,122 1225,80 L 1225,72 L 885,72 Z" fill="#8C6DA8" opacity="0.28"/>
+      <g class="flare" filter="url(#softGlow)">
+        <circle cx="1058" cy="158" r="66" fill="url(#rubyIris)"/>
+        <circle cx="1058" cy="158" r="55" fill="none" stroke="#FF8CB8" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <circle cx="1058" cy="158" r="66" fill="none" stroke="#3B0314" stroke-width="3"/>
+        <circle cx="1058" cy="158" r="16.5" fill="#120309"/>
+        <circle cx="1058" cy="158" r="19" fill="none" stroke="#FF6B9A" stroke-opacity="0.65" stroke-width="1.3"/>
+        <g class="p-tr">
+          <circle cx="1023" cy="127" r="9" fill="#120309"/>
+          <circle cx="1020" cy="124" r="2.5" fill="#FFF2F7" opacity="0.85"/>
+        </g>
+        <g class="p-tl">
+          <circle cx="1093" cy="127" r="9" fill="#120309"/>
+          <circle cx="1090" cy="124" r="2.5" fill="#FFF2F7" opacity="0.85"/>
+        </g>
+        <g class="p-br">
+          <circle cx="1023" cy="189" r="9" fill="#120309"/>
+          <circle cx="1020" cy="186" r="2.5" fill="#FFF2F7" opacity="0.85"/>
+        </g>
+        <g class="p-bl">
+          <circle cx="1093" cy="189" r="9" fill="#120309"/>
+          <circle cx="1090" cy="186" r="2.5" fill="#FFF2F7" opacity="0.85"/>
+        </g>
+        <ellipse cx="1041" cy="140" rx="8" ry="5" fill="#FFFFFF" opacity="0.85" transform="rotate(-20 1041 140)"/>
+      </g>
+      <rect class="lid-up" x="880" y="62" width="350" height="125" fill="url(#lidGrad)"/>
+      <rect class="lid-dn" x="880" y="172" width="350" height="72" fill="#130B1B"/>
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M 1232,162 C 1168,78 968,74 892,164" stroke="#FAF7FC" stroke-width="6.5"/>
+      <path d="M 1210,142 L 1240,126 M 1188,122 L 1215,100 M 1156,104 L 1176,80" stroke="#FAF7FC" stroke-width="2.8"/>
+      <path d="M 1198,172 C 1132,222 978,222 910,172" stroke="#E5DDF0" stroke-opacity="0.55" stroke-width="2.5"/>
+      <path class="cl-lash" d="M 1220,162 C 1138,188 982,188 898,164" stroke="#FAF7FC" stroke-width="5.2"/>
+    </g>
+
+    <!-- One-shot Crimson Evil-Eye Glint -->
+    <g filter="url(#softGlow)">
+      <g class="eye-glint-l">
+        <ellipse cx="542" cy="158" rx="145" ry="3.2" fill="url(#crimsonGlint)"/>
+        <polygon points="542,140 544.5,155.5 560,158 544.5,160.5 542,176 539.5,160.5 524,158 539.5,155.5" fill="#FFFFFF" opacity="0.92"/>
+      </g>
+      <g class="eye-glint-r">
+        <ellipse cx="1058" cy="158" rx="145" ry="3.2" fill="url(#crimsonGlint)"/>
+        <polygon points="1058,140 1060.5,155.5 1076,158 1060.5,160.5 1058,176 1055.5,160.5 1040,158 1055.5,155.5" fill="#FFFFFF" opacity="0.92"/>
+      </g>
+    </g>
+  </g>
+  </g>
+
+  <!-- ==================== LOWER BAND: OFFICIAL LN GODDESS SARIEL (EXACT SAME POSITION!) ==================== -->
+  <g transform="translate(0, 88)" opacity="0.92">
+    <circle cx="800" cy="640" r="190" fill="url(#sarielRedAbyss)"/>
+    <circle cx="800" cy="495" r="255" fill="url(#sarielCoreGlow)"/>
+    <!-- Breathing cyan-magenta cross-lighting casting ambient glow across Sariel & the inner manipulation webs -->
+    <ellipse class="cross-glow" cx="800" cy="510" rx="410" ry="205" fill="url(#sarielCrossLight)"/>
+
+    <!-- Slow-rising luminous M.A. energy embers drifting up out of the crimson abyss below Sariel -->
+    <g filter="url(#softGlow)">
+      <rect class="em-a1" x="724" y="654" width="3.5" height="3.5" fill="#38BDF8"/>
+      <rect class="em-b1" x="866" y="646" width="3.5" height="3.5" fill="#FF70C2"/>
+      <circle class="em-a2" cx="688" cy="636" r="2.2" fill="#FDE68A"/>
+      <circle class="em-b2" cx="912" cy="642" r="2.1" fill="#38BDF8"/>
+      <rect class="em-a3" x="762" y="672" width="3" height="3" fill="#FFFFFF"/>
+      <rect class="em-b3" x="838" y="668" width="3" height="3" fill="#FF70C2"/>
+      <circle class="em-b1" cx="744" cy="628" r="1.8" fill="#E879F9"/>
+      <circle class="em-a1" cx="854" cy="626" r="1.8" fill="#FDE68A"/>
+    </g>
+
+    <!-- Vertical glowing pink-white System Energy Conduits & Cruciform Pillar behind Sariel -->
+    <g fill="none" stroke-linecap="round">
+      <rect x="780" y="295" width="40" height="165" fill="#94A3B8" opacity="0.22"/>
+      <line x1="762" y1="295" x2="762" y2="540" stroke="#F472B6" stroke-opacity="0.55" stroke-width="3"/>
+      <line x1="838" y1="295" x2="838" y2="540" stroke="#F472B6" stroke-opacity="0.55" stroke-width="3"/>
+      <line x1="744" y1="315" x2="744" y2="500" stroke="#E879F9" stroke-opacity="0.35" stroke-width="2"/>
+      <line x1="856" y1="315" x2="856" y2="500" stroke="#E879F9" stroke-opacity="0.35" stroke-width="2"/>
+      <g class="sariel-boot">
+        <g class="core-rg" stroke="#F472B6">
+          <circle cx="800" cy="500" r="168" stroke-opacity="0.42" stroke-width="3" stroke-dasharray="36 14 10 14"/>
+          <circle cx="800" cy="500" r="134" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="2"/>
+          <circle cx="670" cy="445" r="24" stroke-opacity="0.55" stroke-width="2.5"/>
+          <circle cx="930" cy="445" r="24" stroke-opacity="0.55" stroke-width="2.5"/>
+          <circle cx="695" cy="575" r="28" stroke-opacity="0.5" stroke-width="2.5"/>
+          <circle cx="905" cy="575" r="28" stroke-opacity="0.5" stroke-width="2.5"/>
+          <polygon points="800,348 932,576 668,576" stroke-opacity="0.28" stroke-width="2"/>
+          <polygon points="800,652 932,424 668,424" stroke-opacity="0.28" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+
+    <circle class="sariel-flash" cx="800" cy="520" r="175" fill="url(#sarielFlashGrad)"/>
+
+    <!-- GODDESS SARIEL (Official LN Design, gently swayed by the manipulation webs from both sides!) -->
+    <g class="sariel-appear">
+    <g class="sariel">
+      <!-- UPPER TALL GEOMETRIC WHITE MECHANICAL ANGEL WING BLADES (5 faceted blades per side, independently animated!) -->
+      <g fill="url(#upperWingBlade)" stroke="#1E1B2E" stroke-width="1.45" stroke-linejoin="round">
+        <g class="wing-ul">
+          <!-- Tall inner crown blade -->
+          <polygon points="786,462 764,332 744,384 772,474"/>
+          <line x1="764" y1="344" x2="774" y2="460" stroke="#94A3B8" stroke-width="0.9" opacity="0.7"/>
+          <!-- Second tall blade -->
+          <polygon points="776,468 730,348 708,408 762,480"/>
+          <line x1="731" y1="360" x2="762" y2="468" stroke="#94A3B8" stroke-width="0.9" opacity="0.7"/>
+          <!-- Third mid blade -->
+          <polygon points="766,476 692,374 674,432 754,488"/>
+          <line x1="695" y1="384" x2="752" y2="478" stroke="#94A3B8" stroke-width="0.85" opacity="0.65"/>
+          <!-- Fourth outer-mid blade -->
+          <polygon points="758,486 658,410 648,460 746,496"/>
+          <!-- Fifth lower outer blade -->
+          <polygon points="752,496 634,454 636,492 742,506"/>
+        </g>
+        <g class="wing-ur">
+          <!-- Tall inner crown blade -->
+          <polygon points="814,462 836,332 856,384 828,474"/>
+          <line x1="836" y1="344" x2="826" y2="460" stroke="#94A3B8" stroke-width="0.9" opacity="0.7"/>
+          <!-- Second tall blade -->
+          <polygon points="824,468 870,348 892,408 838,480"/>
+          <line x1="869" y1="360" x2="838" y2="468" stroke="#94A3B8" stroke-width="0.9" opacity="0.7"/>
+          <!-- Third mid blade -->
+          <polygon points="834,476 908,374 926,432 846,488"/>
+          <line x1="905" y1="384" x2="848" y2="478" stroke="#94A3B8" stroke-width="0.85" opacity="0.65"/>
+          <!-- Fourth outer-mid blade -->
+          <polygon points="842,486 942,410 952,460 854,496"/>
+          <!-- Fifth lower outer blade -->
+          <polygon points="848,496 966,454 964,492 858,506"/>
+        </g>
+      </g>
+
+      <!-- LOWER ICONIC CYAN-BLUE & SUNSET-ORANGE FEATHERED HIP WINGS (original silhouette + articulated dark mechanical bars!) -->
+      <g stroke="#0F172A" stroke-width="1.5">
+        <g class="wing-ll">
+          <path d="M 776,522 C 722,506 654,512 588,548 C 630,554 662,554 688,550 C 642,566 610,584 584,606 C 638,596 686,584 726,568 C 702,584 686,598 674,614 C 722,594 758,572 782,542 Z" fill="url(#lowerWingL)"/>
+          <!-- Mechanical articulated dark hip-wing bar & joint bolts -->
+          <path d="M 774,524 L 732,519 L 690,526 L 694,535 L 734,528 L 774,534 Z" fill="#1E293B"/>
+          <circle cx="732" cy="524" r="3.2" fill="#64748B" stroke="#0F172A" stroke-width="1"/>
+          <circle cx="696" cy="530" r="2.6" fill="#94A3B8" stroke="#0F172A" stroke-width="1"/>
+        </g>
+        <g class="wing-lr">
+          <path d="M 824,522 C 878,506 946,512 1012,548 C 970,554 938,554 912,550 C 958,566 990,584 1016,606 C 962,596 914,584 874,568 C 898,584 914,598 926,614 C 878,594 842,572 818,542 Z" fill="url(#lowerWingR)"/>
+          <!-- Mechanical articulated dark hip-wing bar & joint bolts -->
+          <path d="M 826,524 L 868,519 L 910,526 L 906,535 L 866,528 L 826,534 Z" fill="#1E293B"/>
+          <circle cx="868" cy="524" r="3.2" fill="#64748B" stroke="#0F172A" stroke-width="1"/>
+          <circle cx="904" cy="530" r="2.6" fill="#94A3B8" stroke="#0F172A" stroke-width="1"/>
+        </g>
+      </g>
+
+      <!-- Outstretched Crucified Mechanical Silver-White Arms dissolving into pure white light & pixels (exact original shape) -->
+      <g>
+        <ellipse cx="708" cy="469" rx="22" ry="14" fill="url(#legDissolveHalo)"/>
+        <ellipse cx="892" cy="469" rx="22" ry="14" fill="url(#legDissolveHalo)"/>
+        <path d="M 782,456 L 700,464 L 702,474 L 784,468 Z" fill="url(#armFillL)" stroke="url(#armStrokeFadeL)" stroke-width="1.5"/>
+        <path d="M 818,456 L 900,464 L 898,474 L 816,468 Z" fill="url(#armFillR)" stroke="url(#armStrokeFadeR)" stroke-width="1.5"/>
+        <path d="M 730,461 L 702,465 L 704,473 L 732,471 Z" fill="#FFFFFF" opacity="0.68" filter="url(#softGlow)"/>
+        <path d="M 870,461 L 898,465 L 896,473 L 868,471 Z" fill="#FFFFFF" opacity="0.68" filter="url(#softGlow)"/>
+        <g fill="#FFFFFF" filter="url(#softGlow)">
+          <rect x="708" y="458" width="4" height="4" opacity="0.85"/>
+          <rect x="698" y="465" width="4.5" height="4.5" opacity="0.9"/>
+          <rect x="704" y="475" width="3.5" height="3.5" fill="#FCE7F3" opacity="0.8"/>
+          <rect class="px2" x="692" y="462" width="4" height="4"/>
+          <rect class="px3" x="700" y="472" width="3.5" height="3.5" fill="#E0F2FE"/>
+          <rect x="888" y="458" width="4" height="4" opacity="0.85"/>
+          <rect x="898" y="465" width="4.5" height="4.5" opacity="0.9"/>
+          <rect x="892" y="475" width="3.5" height="3.5" fill="#FCE7F3" opacity="0.8"/>
+          <rect class="px1" x="904" y="462" width="4" height="4"/>
+          <rect class="px2" x="896" y="472" width="3.5" height="3.5" fill="#E0F2FE"/>
+        </g>
+      </g>
+
+      <!-- Slender Legs in White-Black Mechanical Suit dissolving into glowing white light & pixels (exact original shape) -->
+      <g>
+        <ellipse cx="788" cy="604" rx="14" ry="20" fill="url(#legDissolveHalo)"/>
+        <ellipse cx="808" cy="624" rx="16" ry="30" fill="url(#legDissolveHalo)"/>
+        <path d="M 784,548 L 796,548 L 794,584 L 791,616 L 782,614 L 782,584 Z" fill="url(#legFillL)" stroke="url(#legStrokeFadeL)" stroke-width="1.5"/>
+        <path d="M 804,548 L 816,548 L 816,588 L 812,648 L 804,648 L 804,588 Z" fill="url(#legFillR)" stroke="url(#legStrokeFadeR)" stroke-width="1.5"/>
+        <rect x="782" y="576" width="13" height="5" fill="#1E1B2E" opacity="0.92"/>
+        <rect x="805" y="578" width="12" height="5" fill="#1E1B2E" opacity="0.92"/>
+        <rect x="805" y="598" width="10" height="3.5" fill="#475569" opacity="0.32"/>
+        <path d="M 784,592 L 792,592 L 790,614 L 783,612 Z" fill="#FFFFFF" opacity="0.55" filter="url(#softGlow)"/>
+        <path d="M 806,596 L 814,596 L 810,646 L 805,646 Z" fill="#FFFFFF" opacity="0.72" filter="url(#softGlow)"/>
+      </g>
+
+      <!-- White-and-Black Paneled Cybernetic Angelic Bodysuit Torso (exact original shape) -->
+      <g stroke="#1E1B2E" stroke-width="1.6">
+        <path d="M 783,454 L 817,454 L 813,502 L 820,552 L 780,552 L 787,502 Z" fill="#F1F5F9"/>
+        <line x1="800" y1="478" x2="800" y2="552" stroke="#1E1B2E" stroke-width="1.8"/>
+        <line x1="788" y1="484" x2="812" y2="484" stroke="#1E1B2E" stroke-width="1.5"/>
+        <path d="M 786,456 L 792,502 L 786,548" fill="none" stroke="#334155" stroke-width="1.4"/>
+        <path d="M 814,456 L 808,502 L 814,548" fill="none" stroke="#334155" stroke-width="1.4"/>
+        <rect x="792" y="446" width="16" height="8" fill="#1E1B2E"/>
+      </g>
+
+      <!-- Bowed Head, Original Silvery-Gray Bangs, Original Turquoise Side Curls & Compact Orange-to-Blue Gradient Side Wing Hairpins! -->
+      <g>
+        <!-- Compact side feathered wing hairpins (same length as original, gradient from orange tip to cerulean blue base!) -->
+        <path d="M 776,431 L 762,424 L 766,432 L 763,437 L 778,439 Z" fill="url(#earWingL)" stroke="#0F172A" stroke-width="0.95" stroke-linejoin="round"/>
+        <path d="M 824,431 L 838,424 L 834,432 L 837,437 L 822,439 Z" fill="url(#earWingR)" stroke="#0F172A" stroke-width="0.95" stroke-linejoin="round"/>
+        <!-- Original Turquoise-Blue Side Hair Curls (exact same compact length!) -->
+        <path d="M 778,432 C 770,446 772,462 782,466 C 788,456 788,442 784,432 Z" fill="#38BDF8" stroke="#0369A1" stroke-width="1"/>
+        <path d="M 822,432 C 830,446 828,462 818,466 C 812,456 812,442 816,432 Z" fill="#38BDF8" stroke="#0369A1" stroke-width="1"/>
+        <!-- Original pale bowed face -->
+        <ellipse cx="800" cy="434" rx="14" ry="17" fill="#F8FAFC" stroke="#1E1B2E" stroke-width="1.4"/>
+        <!-- Original silvery-gray parted bangs shading eyes -->
+        <path d="M 782,430 C 782,406 818,406 818,430 L 820,442 L 812,432 L 806,440 L 800,432 L 794,440 L 788,432 L 780,442 Z" fill="#CBD5E1" stroke="#334155" stroke-width="1.2"/>
+      </g>
+
+      <!-- Glowing Silk Puppeteer Bindings wrapped around Sariel's wrists, shoulders & hip wings -->
+      <g fill="none" stroke="#FFFFFF" stroke-width="1.8" filter="url(#softGlow)" opacity="0.9">
+        <ellipse cx="716" cy="467" rx="5" ry="9" stroke="#FCE7F3"/>
+        <ellipse cx="884" cy="467" rx="5" ry="9" stroke="#FCE7F3"/>
+        <circle cx="716" cy="467" r="2.5" fill="#FFFFFF"/>
+        <circle cx="884" cy="467" r="2.5" fill="#FFFFFF"/>
+        <circle cx="696" cy="528" r="2.2" fill="#FF70C2"/>
+        <circle cx="904" cy="528" r="2.2" fill="#FF70C2"/>
+        <circle cx="778" cy="458" r="2" fill="#FCE7F3"/>
+        <circle cx="822" cy="458" r="2" fill="#FCE7F3"/>
+      </g>
+
+      <!-- Crackling Cyan-Blue M.A. Energy Wisps -->
+      <g class="ma-bolt" fill="none" stroke="#38BDF8" stroke-width="2.2" filter="url(#softGlow)">
+        <path d="M 776,456 Q 758,432 766,404"/>
+        <path d="M 824,456 Q 842,432 834,404"/>
+        <path d="M 778,566 Q 764,586 784,598"/>
+        <path d="M 822,566 Q 836,586 816,598"/>
+      </g>
+
+      <!-- Glowing Dissolving Digital Pixel Squares drifting down from Sariel's fading legs -->
+      <g fill="#FFFFFF" filter="url(#softGlow)">
+        <rect x="785" y="606" width="4" height="4" opacity="0.85"/>
+        <rect x="791" y="612" width="3.5" height="3.5" opacity="0.75"/>
+        <rect x="802" y="614" width="4" height="4" opacity="0.8"/>
+        <rect x="811" y="622" width="4" height="4" opacity="0.85"/>
+        <rect x="803" y="632" width="5" height="5" opacity="0.9"/>
+        <rect x="810" y="640" width="4" height="4" opacity="0.85"/>
+        <rect x="797" y="644" width="3.5" height="3.5" fill="#FCE7F3" opacity="0.75"/>
+        <rect class="px1" x="788" y="614" width="5" height="5"/>
+        <rect class="px2" x="806" y="624" width="6" height="6"/>
+        <rect class="px3" x="796" y="628" width="4" height="4" fill="#FCE7F3"/>
+        <rect class="px1" x="813" y="634" width="4.5" height="4.5" fill="#E0F2FE"/>
+        <rect class="px2" x="800" y="638" width="5.5" height="5.5"/>
+        <rect class="px3" x="786" y="636" width="4" height="4" fill="#F472B6"/>
+        <rect class="px1" x="805" y="646" width="5" height="5"/>
+        <rect class="px2" x="792" y="648" width="4" height="4" fill="#FFFFFF"/>
+        <rect class="px3" x="814" y="650" width="3.5" height="3.5" fill="#F472B6"/>
+      </g>
+    </g>
+    </g>
+  </g>
+
+  <!-- ==================== LEFT SIDE OF SARIEL: HAND + LOCKED UNEVEN ORGANIC SPIDER-SILK WEBS ==================== -->
+  <g opacity="0.97">
+    <g class="hand-pull-l">
+      <!-- Left Manipulation Webs nested INSIDE .hand-pull-l so they NEVER detach from fingertips! -->
+      <g fill="none" stroke-linecap="round">
+        <g class="silk-spawn" stroke="url(#silkBeamL)">
+          <!-- Uneven gossamer silk slung between left fingertips (tucked cleanly inside each fingertip pad!) -->
+          <path d="M 522,402 Q 512,452 473,484" stroke-width="0.7" stroke-opacity="0.52"/>
+          <path d="M 473,484 Q 446,526 408,531" stroke-width="1.05" stroke-opacity="0.64"/>
+          <path d="M 408,531 Q 368,568 329,542" stroke-width="0.6" stroke-opacity="0.46"/>
+          <path d="M 448,497 Q 426,518 408,531" stroke-width="0.55" stroke-opacity="0.42"/>
+
+          <!-- Index (522,402) -> main thick swooping strand to Sariel left shoulder (784,544) + wispy split to upper wing -->
+          <path d="M 522,402 C 594,474 676,536 784,544" stroke-width="1.85"/>
+          <path d="M 518,404 Q 638,448 746,478" stroke-width="0.7" stroke-opacity="0.54"/>
+          <path d="M 520,404 C 546,506 592,592 674,622" stroke-width="0.9" stroke-opacity="0.58"/>
+
+          <!-- Middle (473,484) -> slightly slack wavy strand to left wrist (718,555) + thin upper strand to hairpin -->
+          <path d="M 473,484 C 544,546 628,568 718,555" stroke-width="1.65"/>
+          <path d="M 472,482 Q 612,538 776,520" stroke-width="0.8" stroke-opacity="0.55"/>
+
+          <!-- Thumb (448,497) -> deeply sagging loose silk to Sariel lower torso/hip -->
+          <path d="M 448,497 C 516,584 624,606 784,586" stroke-width="0.85" stroke-opacity="0.52"/>
+
+          <!-- Ring (408,531) -> uneven heavy strand drooping down to left hip-wing hinge (696,616) -->
+          <path d="M 408,531 C 482,608 588,634 696,616" stroke-width="1.45"/>
+
+          <!-- Pinky (329,542) -> loose drifting outer cobweb S-strand + deep slung thread to Sariel's knee -->
+          <path d="M 329,542 C 296,628 342,704 288,815" stroke-width="1.1" stroke-opacity="0.58"/>
+          <path d="M 329,542 C 446,668 614,704 786,668" stroke-width="0.95" stroke-opacity="0.64"/>
+        </g>
+
+        <!-- Irregular, uneven organic cobweb cross-filaments, Y-forks & loose dangling wisps (Left) -->
+        <g class="cross-spawn" stroke="#F3EFF7" stroke-linecap="round">
+          <path d="M 564,442 Q 542,486 520,518" stroke-opacity="0.34" stroke-width="0.85"/>
+          <path d="M 508,512 Q 492,556 462,570" stroke-opacity="0.28" stroke-width="0.65"/>
+          <path d="M 462,570 Q 438,608 408,596" stroke-opacity="0.22" stroke-width="0.55"/>
+          <path d="M 622,486 Q 598,532 574,552" stroke-opacity="0.36" stroke-width="0.9"/>
+          <path d="M 604,548 Q 586,594 552,608" stroke-opacity="0.26" stroke-width="0.65"/>
+          <path d="M 552,608 Q 532,646 498,642" stroke-opacity="0.24" stroke-width="0.6"/>
+          <path d="M 684,522 Q 664,554 646,560" stroke-opacity="0.30" stroke-width="0.7"/>
+          <path d="M 642,562 Q 624,598 602,620" stroke-opacity="0.24" stroke-width="0.55"/>
+          <!-- Tiny loose broken cobweb wisps hanging freely off strands -->
+          <path d="M 588,554 Q 580,582 588,602" stroke-opacity="0.28" stroke-width="0.6"/>
+          <path d="M 442,576 Q 432,608 424,626" stroke-opacity="0.24" stroke-width="0.55"/>
+          <path d="M 314,622 Q 336,642 356,634" stroke-opacity="0.26" stroke-width="0.6"/>
+        </g>
+
+        <!-- Sparkling mana pulses gliding along the primary curved left strands (hidden until webs finish spawning!) -->
+        <g class="web-accents">
+          <g stroke="#FFFFFF" stroke-width="2.0" filter="url(#softGlow)">
+            <path class="mana-flow"   d="M 522,402 C 594,474 676,536 784,544"/>
+            <path class="mana-flow-2" d="M 473,484 C 544,546 628,568 718,555" stroke="#FF70C2"/>
+            <path class="mana-flow"   d="M 408,531 C 482,608 588,634 696,616" stroke="#FDE68A"/>
+          </g>
+
+          <!-- Scattered irregular silk-dew knots (Left) -->
+          <g fill="#FFFFFF" filter="url(#softGlow)" opacity="0.82">
+            <circle cx="622" cy="486" r="1.9"/>
+            <circle cx="574" cy="552" r="1.5"/>
+            <circle cx="552" cy="608" r="2.1"/>
+            <circle cx="462" cy="570" r="1.4"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- Left Porcelain Hand gliding in cleanly OVER the tucked string origins -->
+      <g class="hand-intro-l">
+        <ellipse cx="320" cy="488" rx="220" ry="118" fill="url(#handAura)"/>
+        <use href="#shiraoriHand"/>
+        <!-- Glowing Spider-Silk Loops wrapped physically OVER each fingertip pad (fade in as webs spawn!) -->
+        <g class="tip-wraps-in">
+          <g fill="none" stroke="#FFFFFF" stroke-width="1.6" filter="url(#softGlow)" opacity="0.92">
+            <path d="M 519,398 Q 526,406 531,401"/>
+            <path d="M 470,481 Q 475,489 481,486" stroke="#FCE7F3"/>
+            <path d="M 405,528 Q 410,536 415,532" stroke="#FF70C2"/>
+            <path d="M 326,540 Q 331,547 336,543"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT SIDE OF SARIEL: HAND + LOCKED ASYMMETRIC ORGANIC SPIDER-SILK WEBS ==================== -->
+  <g opacity="0.97">
+    <g class="hand-pull-r">
+      <!-- Right Manipulation Webs nested INSIDE .hand-pull-r (deliberately uneven & asymmetric vs Left!) -->
+      <g fill="none" stroke-linecap="round">
+        <g class="silk-spawn" stroke="url(#silkBeamR)">
+          <!-- Uneven gossamer silk slung between right fingertips (tucked cleanly inside each fingertip pad!) -->
+          <path d="M 1078,402 Q 1094,462 1127,484" stroke-width="0.9" stroke-opacity="0.58"/>
+          <path d="M 1127,484 Q 1164,518 1192,531" stroke-width="0.65" stroke-opacity="0.48"/>
+          <path d="M 1192,531 Q 1236,574 1271,542" stroke-width="0.95" stroke-opacity="0.56"/>
+
+          <!-- Index (1078,402) -> looser deep drape to Sariel right shoulder (816,544) + high delicate strand to head -->
+          <path d="M 1078,402 C 1018,492 924,548 816,544" stroke-width="1.55"/>
+          <path d="M 1080,404 Q 952,468 824,520" stroke-width="0.95" stroke-opacity="0.64"/>
+          <path d="M 1082,406 C 1062,518 1018,574 926,620" stroke-width="0.7" stroke-opacity="0.48"/>
+
+          <!-- Middle (1127,484) -> bold primary silk curving to right outstretched wrist (882,555) -->
+          <path d="M 1127,484 C 1054,536 968,576 882,555" stroke-width="1.9"/>
+
+          <!-- Thumb (1152,497) -> wispy double-draped silk to upper right wing & wrist -->
+          <path d="M 1152,497 Q 1022,526 854,480" stroke-width="0.65" stroke-opacity="0.48"/>
+          <path d="M 1152,497 C 1074,578 972,592 882,555" stroke-width="1.05" stroke-opacity="0.62"/>
+
+          <!-- Ring (1192,531) -> loose drooping arc to right hip-wing (904,616) + trailing fork to torso -->
+          <path d="M 1192,531 C 1106,624 1004,638 904,616" stroke-width="1.35"/>
+          <path d="M 1192,531 Q 1038,596 818,592" stroke-width="0.6" stroke-opacity="0.44"/>
+
+          <!-- Pinky (1271,542) -> loose drifting outer cobweb S-strand + wide slung thread to Sariel's right leg -->
+          <path d="M 1271,542 C 1312,616 1254,714 1316,818" stroke-width="0.95" stroke-opacity="0.54"/>
+          <path d="M 1271,542 C 1142,684 976,712 812,670" stroke-width="1.25" stroke-opacity="0.68"/>
+        </g>
+
+        <!-- Irregular, uneven organic cobweb cross-filaments, Y-forks & loose dangling wisps (Right - asymmetric!) -->
+        <g class="cross-spawn" stroke="#F3EFF7" stroke-linecap="round">
+          <path d="M 1044,448 Q 1068,488 1084,514" stroke-opacity="0.28" stroke-width="0.7"/>
+          <path d="M 1094,504 Q 1120,544 1154,562" stroke-opacity="0.34" stroke-width="0.85"/>
+          <path d="M 1146,566 Q 1178,614 1218,598" stroke-opacity="0.24" stroke-width="0.6"/>
+          <path d="M 992,482 Q 1014,522 1034,548" stroke-opacity="0.32" stroke-width="0.75"/>
+          <path d="M 1018,554 Q 1044,598 1076,612" stroke-opacity="0.36" stroke-width="0.9"/>
+          <path d="M 944,516 Q 964,552 982,566" stroke-opacity="0.26" stroke-width="0.65"/>
+          <path d="M 956,574 Q 982,618 1012,638" stroke-opacity="0.24" stroke-width="0.55"/>
+          <!-- Loose dangling cobweb wisps hanging off right strands -->
+          <path d="M 1064,578 Q 1074,612 1062,634" stroke-opacity="0.26" stroke-width="0.6"/>
+          <path d="M 1212,608 Q 1226,642 1218,664" stroke-opacity="0.22" stroke-width="0.55"/>
+          <path d="M 1286,634 Q 1262,658 1244,648" stroke-opacity="0.24" stroke-width="0.55"/>
+        </g>
+
+        <!-- Sparkling mana pulses gliding along the primary curved right strands (hidden until webs finish spawning!) -->
+        <g class="web-accents">
+          <g stroke="#FFFFFF" stroke-width="2.0" filter="url(#softGlow)">
+            <path class="mana-flow-2" d="M 1078,402 C 1018,492 924,548 816,544"/>
+            <path class="mana-flow"   d="M 1127,484 C 1054,536 968,576 882,555" stroke="#FF70C2"/>
+            <path class="mana-flow-2" d="M 1192,531 C 1106,624 1004,638 904,616" stroke="#FDE68A"/>
+          </g>
+
+          <!-- Scattered irregular silk-dew knots (Right - asymmetric!) -->
+          <g fill="#FFFFFF" filter="url(#softGlow)" opacity="0.82">
+            <circle cx="992"  cy="482" r="1.6"/>
+            <circle cx="1076" cy="612" r="2.0"/>
+            <circle cx="1154" cy="562" r="1.7"/>
+            <circle cx="944"  cy="516" r="1.4"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- Right Mirrored Porcelain Hand gliding in cleanly OVER the tucked string origins -->
+      <g class="hand-intro-r">
+        <g transform="translate(1600, 0) scale(-1, 1)">
+          <ellipse cx="320" cy="488" rx="220" ry="118" fill="url(#handAura)"/>
+          <use href="#shiraoriHand"/>
+          <!-- Glowing Spider-Silk Loops wrapped physically OVER each fingertip pad (fade in as webs spawn!) -->
+          <g class="tip-wraps-in">
+            <g fill="none" stroke="#FFFFFF" stroke-width="1.6" filter="url(#softGlow)" opacity="0.92">
+              <path d="M 519,398 Q 526,406 531,401"/>
+              <path d="M 470,481 Q 475,489 481,486" stroke="#FCE7F3"/>
+              <path d="M 405,528 Q 410,536 415,532" stroke="#FF70C2"/>
+              <path d="M 326,540 Q 331,547 336,543"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom fade pushed lower so Sariel stays glowing cleanly below Welcome Back -->
+  <rect x="0" y="720" width="1600" height="180" fill="url(#bottomFade)"/>
+</svg>

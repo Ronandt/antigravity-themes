@@ -1,0 +1,62 @@
+{
+  "id": "overstimulation-hypercolor",
+  "label": "Overstimulation TV: Hypercolor B&W",
+  "mode": "dark",
+  "seeds": {
+    "background": "#050507",
+    "foreground": "#FFFFFF",
+    "primary": "#00F5FF",
+    "primaryForeground": "#050507",
+    "codeForeground": "#FFE600",
+    "sidebar": "#030305",
+    "card": "#111118",
+    "homeGlow": "#FFFFFF38",
+    "border": "#FFFFFF42",
+    "cardBorder": "#00F5FF54",
+    "link": "#00F5FF",
+    "success": "#39FF14",
+    "warning": "#FFE600",
+    "error": "#FF3B5C",
+    "sidebarStrong": "#000000",
+    "cardStrong": "#1A1A24",
+    "borderStrong": "#FFFFFF80",
+    "cardBorderStrong": "#FF2E9382"
+  },
+  "syntax": {
+    "comment": "#A1A1AA",
+    "punctuation": "#D4D4D8",
+    "property": "#00F5FF",
+    "deleted": "#FF3B5C",
+    "inserted": "#39FF14",
+    "tag": "#FF2E93",
+    "constant": "#FFE600",
+    "number": "#FFB703",
+    "string": "#67E8F9",
+    "attrName": "#FFE600",
+    "builtin": "#39FF14",
+    "operator": "#FF2E93",
+    "variable": "#FFFFFF",
+    "attrValue": "#67E8F9",
+    "keyword": "#F472B6",
+    "function": "#FFE600",
+    "className": "#00F5FF",
+    "regex": "#A855F7"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-hypercolor.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-hypercolor-bg.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-hypercolor-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

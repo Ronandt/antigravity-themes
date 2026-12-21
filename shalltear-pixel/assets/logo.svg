@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="shBg" cx="50%" cy="44%" r="62%">
+      <stop offset="0%" stop-color="#330B1D"/>
+      <stop offset="58%" stop-color="#190A18"/>
+      <stop offset="100%" stop-color="#0E0710"/>
+    </radialGradient>
+    <radialGradient id="bloodMoon" cx="46%" cy="42%" r="54%">
+      <stop offset="0%" stop-color="#FF5C7C"/>
+      <stop offset="48%" stop-color="#C92242"/>
+      <stop offset="100%" stop-color="#5E081B"/>
+    </radialGradient>
+    <linearGradient id="goldRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0B8"/>
+      <stop offset="45%" stop-color="#E6BE6A"/>
+      <stop offset="100%" stop-color="#9A6B26"/>
+    </linearGradient>
+    <linearGradient id="lanceBlade" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="42%" stop-color="#FFF5F7"/>
+      <stop offset="72%" stop-color="#FF5C7C"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Nazarick crest backdrop with ~10% margin -->
+  <rect x="22" y="22" width="212" height="212" rx="46" fill="url(#shBg)" stroke="url(#goldRim)" stroke-width="5"/>
+  <rect x="30" y="30" width="196" height="196" rx="39" fill="none" stroke="#C92242" stroke-opacity="0.72" stroke-width="2.2"/>
+
+  <!-- Subtle Nazarick Golden Magic Circle -->
+  <g fill="none" stroke="#E6BE6A" stroke-opacity="0.58">
+    <circle cx="128" cy="128" r="76" stroke-width="1.8" stroke-dasharray="14 6 4 6"/>
+    <circle cx="128" cy="128" r="64" stroke-width="1.2" stroke-opacity="0.4"/>
+    <polygon points="128,54 192,165 64,165" stroke-width="1.3" stroke-opacity="0.38"/>
+    <polygon points="128,202 192,91 64,91" stroke-width="1.3" stroke-opacity="0.38"/>
+  </g>
+
+  <!-- Crimson Blood Moon -->
+  <circle cx="128" cy="124" r="50" fill="url(#bloodMoon)" stroke="#FF8AA1" stroke-opacity="0.65" stroke-width="2"/>
+  <!-- Crescent shadow bite for dramatic vampire silhouette -->
+  <circle cx="144" cy="114" r="38" fill="#1B0816" fill-opacity="0.46"/>
+
+  <!-- Gothic Crimson Vampire Bat Wings flanking the moon -->
+  <g fill="#2A0919" stroke="#E6BE6A" stroke-width="2" stroke-linejoin="round">
+    <path d="M 102,136 C 82,114 60,104 42,110 C 54,122 52,134 46,144 C 58,140 68,144 74,154 C 82,146 92,146 104,150 Z"/>
+    <path d="M 154,136 C 174,114 196,104 214,110 C 202,122 204,134 210,144 C 198,140 188,144 182,154 C 174,146 164,146 152,150 Z"/>
+  </g>
+
+  <!-- Shalltear's Iconic Spuit Lance slicing diagonally up-right -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Ornate crimson shaft -->
+    <line x1="68" y1="188" x2="152" y2="104" stroke="#E6BE6A" stroke-width="7"/>
+    <line x1="68" y1="188" x2="152" y2="104" stroke="#8C102B" stroke-width="3.6"/>
+    <!-- Pommel jewel -->
+    <circle cx="66" cy="190" r="6.5" fill="#E6BE6A" stroke="#2A0919" stroke-width="1.6"/>
+    <circle cx="66" cy="190" r="3" fill="#FF5C7C"/>
+    <!-- Barbed gothic crossguard -->
+    <path d="M 122,94 Q 142,114 162,134 L 152,142 Q 134,122 114,104 Z" fill="url(#goldRim)" stroke="#2A0919" stroke-width="1.8"/>
+    <!-- Spuit Lance conical crimson-silver blade -->
+    <polygon points="138,118 196,60 156,126" fill="url(#lanceBlade)" stroke="#2A0919" stroke-width="1.8"/>
+    <polygon points="130,100 196,60 138,118" fill="#FFF5F7" stroke="#2A0919" stroke-width="1.6"/>
+    <!-- Spiral energy rib on lance tip -->
+    <path d="M 144,106 L 166,94 M 154,92 L 176,82" stroke="#C92242" stroke-width="2.2"/>
+  </g>
+
+  <!-- Crimson Valkyrie Bow / Blood Drop Emblem at lower center -->
+  <g>
+    <path d="M 128,162 C 128,162 116,178 116,188 C 116,195 121.4,200 128,200 C 134.6,200 140,195 140,188 C 140,178 128,162 128,162 Z" fill="#E11D48" stroke="#FFF0B8" stroke-width="2"/>
+    <ellipse cx="124" cy="184" rx="2.8" ry="5" fill="#FFF5F7" opacity="0.72" transform="rotate(-15 124 184)"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "overstimulation-tv",
+  "displayName": "Overstimulation TV",
+  "version": "1.0.0",
+  "description": "Turns your workspace into a hyper-distracting multi-screen live broadcast with endless runner gameplay, scrolling stream chat, breaking news tickers, bouncing DVD logos, pachinko, and fake video player HUDs.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Dial the Overstimulation TV wallpaper opacity up or down",
+    "Add another live mini-game to the Overstimulation TV theme",
+    "Switch the breaking news ticker headlines to custom jokes"
+  ]
+}
